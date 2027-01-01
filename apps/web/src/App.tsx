@@ -67,6 +67,7 @@ export function App() {
       </button>
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
+          <img src="/favicon.svg" alt="" className="size-7" />
           <span className="text-xl font-medium text-foreground">Revlens</span>
           {meta.data?.mode === 'recorded' && (
             <span className="rounded-full border px-3 py-1 text-xs" data-testid="recorded">

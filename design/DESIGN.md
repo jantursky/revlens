@@ -51,4 +51,8 @@ Thin-stroke line icons (lucide, stroke 1.5).
 
 ## Logo
 
-Python colours, `#3776ab` and `#ffd43b`, used only by the mark. Not chosen yet.
+Two overlapping pages, the lower one with a cut corner, and a ring over the overlap: the one place in
+the layers that is in focus. Blues of its own, used only by the mark: `#3457ad`, `#4e83c7`,
+`#5487c7`, `#87bae3`, ring `#fafbfe`. On dark backgrounds the front page is `#4268c4`.
+
+Files: `apps/web/public/favicon.svg`, `apps/docs/public/{logo,icon,icon-dark}.svg`.

@@ -167,7 +167,7 @@ ring and no drop shadows, weights 400 and 500.
 - The source font (GT America) is commercial; use Inter (OFL).
 - The source has no dark mode and no status colors. Both will be derived. Findings need severity, so
   muted status colors are added, always with an icon and text.
-- Logo colors come from Python (`#3776ab`, `#ffd43b`); the mark is picked from several options.
+- The logo is described in `design/DESIGN.md`.
 
 ## 9. Decisions
 

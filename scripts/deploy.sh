@@ -10,8 +10,12 @@ export DOCS_URL="${DOCS_URL:-https://revlens-docs.vercel.app}"
 ./scripts/build-site.sh
 (cd apps/docs && bun install --frozen-lockfile && bun run build)
 
-vercel deploy apps/web/dist-site --prod
-vercel deploy apps/docs/dist --prod
+# The build folders are recreated each time, so each is linked to its project before the upload.
+# Without this Vercel would name the projects after the folders.
+vercel link --yes --project revlens --cwd apps/web/dist-site
+vercel deploy --prod --yes --cwd apps/web/dist-site
+vercel link --yes --project revlens-docs --cwd apps/docs/dist
+vercel deploy --prod --yes --cwd apps/docs/dist
 
 for url in "$SITE_URL/" "$SITE_URL/llms.txt" "$SITE_URL/robots.txt" "$SITE_URL/sitemap.xml" \
     "$SITE_URL/data/meta.json" "$DOCS_URL/" "$DOCS_URL/llms.txt" "$DOCS_URL/sitemap.xml"; do

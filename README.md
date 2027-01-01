@@ -1,3 +1,5 @@
+<img src="apps/docs/public/icon.svg" alt="" width="72">
+
 # Revlens
 
 Revlens is a Python library and web app that answers maintenance questions from machine manuals and
@@ -7,12 +9,7 @@ that cannot be decided, or sources conflict with no rule, it says so and gives n
 [Docs](https://revlens-docs.vercel.app) · [Demo](https://revlens.vercel.app) ·
 [PyPI](https://pypi.org/project/revlens/) · [Changelog](CHANGELOG.md)
 
-Version 1.0.0 is not on PyPI yet, and the docs and demo sites are not up. Until then, install from
-this repository:
-
-```sh
-pip install "revlens[local] @ git+https://github.com/jantursky/revlens#subdirectory=packages/revlens"
-```
+The docs and demo sites are not up yet.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/ask-dark.png">

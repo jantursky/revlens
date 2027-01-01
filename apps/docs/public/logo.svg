@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52.5 113 1015 1015">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .front { fill: #4268c4 }
+    }
+  </style>
+  <path fill="#87bae3" d="M393 113H792L1002 325V895A45 45 0 0 1 957 940H393A45 45 0 0 1 348 895V158A45 45 0 0 1 393 113Z"/>
+  <path fill="#5487c7" d="M792 113L1002 325H832A40 40 0 0 1 792 285Z"/>
+  <path class="front" fill="#3457ad" d="M163 300H540L774 534V1083A45 45 0 0 1 729 1128H163A45 45 0 0 1 118 1083V345A45 45 0 0 1 163 300Z"/>
+  <path fill="#4e83c7" d="M348 300H540L774 534V940H575L348 708Z"/>
+  <circle cx="561" cy="620" r="181.5" fill="#87bae3" stroke="#fafbfe" stroke-width="63"/>
+</svg>
