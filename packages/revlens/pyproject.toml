@@ -6,6 +6,11 @@ readme = "README.md"
 license = "MIT"
 authors = [{ name = "Jan Tursky", email = "jan.tursky@gmail.com" }]
 requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Typing :: Typed",
+]
 dependencies = ["httpx>=0.29", "numpy>=2.6", "pdfplumber>=0.11.11", "pint>=0.26", "pyyaml>=6.0"]
 
 [project.optional-dependencies]
