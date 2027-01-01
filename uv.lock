@@ -2090,7 +2090,7 @@ dependencies = [
 requires-dist = [
     { name = "fastapi", specifier = ">=0.170" },
     { name = "pgvector", specifier = ">=0.5" },
-    { name = "psycopg", extras = ["binary"], specifier = ">=3.3" },
+    { name = "psycopg", extras = ["binary"], specifier = ">=3.3.11" },
     { name = "revlens", editable = "packages/revlens" },
     { name = "uvicorn", specifier = ">=0.58" },
 ]
