@@ -6,10 +6,10 @@ Revlens is a Python library and web app that answers maintenance questions from 
 service bulletins using only the revision valid for a given machine and date, and shows why. When
 that cannot be decided, or sources conflict with no rule, it says so and gives no value.
 
-[Docs](https://revlens-docs.vercel.app) · [Demo](https://revlens.vercel.app) ·
+[Docs](https://revlens-docs.vercel.app) · [Demo](https://revlens-two.vercel.app) ·
 [PyPI](https://pypi.org/project/revlens/) · [Changelog](CHANGELOG.md)
 
-The docs and demo sites are not up yet.
+The docs site is not up yet.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/ask-dark.png">

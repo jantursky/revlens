@@ -4,7 +4,7 @@ Two Vercel projects, both static. Nothing runs on a server and there is no datab
 
 | Project | Source | Address (to confirm) |
 | --- | --- | --- |
-| revlens | `apps/web/dist-site`, made by `scripts/build-site.sh` | https://revlens.vercel.app |
+| revlens | `apps/web/dist-site`, made by `scripts/build-site.sh` | https://revlens-two.vercel.app |
 | revlens-docs | `apps/docs/dist` | https://revlens-docs.vercel.app |
 
 The demo answers only the sample questions. Every answer is computed beforehand, one per serial range

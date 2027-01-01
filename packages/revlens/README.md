@@ -29,7 +29,7 @@ print(answer.status, answer.quantity)
 ```
 
 [Documentation](https://revlens-docs.vercel.app) · [Source](https://github.com/jantursky/revlens) ·
-[Demo](https://revlens.vercel.app)
+[Demo](https://revlens-two.vercel.app)
 
 Tested on synthetic documents only. Read the limitations before you rely on it.
 

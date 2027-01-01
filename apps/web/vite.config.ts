@@ -7,7 +7,7 @@ import { defineConfig } from 'vitest/config'
 const { version } = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as {
   version: string
 }
-const site = process.env.SITE_URL ?? 'https://revlens.vercel.app'
+const site = process.env.SITE_URL ?? 'https://revlens-two.vercel.app'
 
 export default defineConfig({
   plugins: [

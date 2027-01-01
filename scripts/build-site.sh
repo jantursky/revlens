@@ -3,7 +3,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 
-SITE_URL="${SITE_URL:-https://revlens.vercel.app}"
+SITE_URL="${SITE_URL:-https://revlens-two.vercel.app}"
 DOCS_URL="${DOCS_URL:-https://revlens-docs.vercel.app}"
 
 (cd apps/web && bun install --frozen-lockfile && VITE_STATIC=1 SITE_URL="$SITE_URL" bunx vite build --outDir dist-site)
