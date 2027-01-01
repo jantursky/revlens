@@ -1,0 +1,26 @@
+# One command starts the demo: docker compose up --build
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    environment:
+      # No password to keep secret: the database is reachable only from the app on this network.
+      POSTGRES_HOST_AUTH_METHOD: trust
+    volumes:
+      - database:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 2s
+      retries: 30
+
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://postgres@db:5432/postgres
+    ports:
+      - "127.0.0.1:${REVLENS_PORT:-8000}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  database:

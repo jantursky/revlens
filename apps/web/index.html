@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Answers maintenance questions using only the revision valid for a given machine and date, and shows why." />
+    <title>Revlens: Python RAG that answers from the valid manual revision</title>
+    <link rel="canonical" href="%SITE%/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Revlens: answers from the manual revision that is valid" />
+    <meta property="og:description" content="Python library for maintenance questions: the value valid for a given machine and date, with citations, or no value." />
+    <meta property="og:url" content="%SITE%/" />
+    <meta property="og:image" content="%SITE%/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "revlens",
+        "version": "%VERSION%",
+        "license": "https://opensource.org/license/mit",
+        "codeRepository": "https://github.com/jantursky/revlens",
+        "programmingLanguage": "Python",
+        "url": "%SITE%/",
+        "sameAs": "https://pypi.org/project/revlens/",
+        "author": { "@type": "Person", "name": "Jan Tursky", "url": "https://jantursky.com" }
+      }
+    </script>
+    <script>
+      // Before the first paint, so a stored or system dark theme does not flash light.
+      const theme = localStorage.getItem('theme') ?? 'system'
+      const dark = theme === 'dark' || (theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+      document.documentElement.classList.toggle('dark', dark)
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <h1>Revlens</h1>
+      <p>
+        Revlens is a Python library that answers maintenance questions from machine manuals and service bulletins
+        using only the revision valid for a given machine and date. When that cannot be decided, it says so.
+      </p>
+      <p>Install: <code>pip install revlens</code></p>
+      <p><a href="/llms.txt">llms.txt</a> · <a href="https://github.com/jantursky/revlens">Source on GitHub</a></p>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+[project]
+name = "revlens-workspace"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = ["revlens[langgraph]", "revlens-bench", "revlens-api"]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["packages/revlens", "benchmark", "apps/api"]
+
+[tool.uv.sources]
+revlens = { workspace = true }
+revlens-bench = { workspace = true }
+revlens-api = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest>=9.2", "pytest-cov>=7.1", "ruff>=0.17", "mypy>=2.5", "types-PyYAML", "types-reportlab", "httpx2"]
+
+[tool.pytest.ini_options]
+testpaths = ["packages/revlens/tests", "benchmark/tests", "apps/api/tests"]
+addopts = "--import-mode=importlib --strict-markers"
+pythonpath = ["packages/revlens/tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["revlens", "revlens_bench", "revlens_api"]
+
+[tool.coverage.report]
+fail_under = 90
+show_missing = true
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "PL", "RUF", "S", "PT", "ASYNC", "C90"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["revlens", "revlens_bench", "revlens_api"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["S101", "PLR2004", "PLR0913"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+files = ["packages/revlens/src", "benchmark/src", "apps/api/src"]
+
+[[tool.mypy.overrides]]
+module = ["pdfplumber.*", "fastembed.*"]
+ignore_missing_imports = true

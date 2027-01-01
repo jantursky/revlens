@@ -1,0 +1,18 @@
+/* The tokens of design/DESIGN.md. */
+:root {
+  --blume-background: #f7f7f5;
+  --blume-foreground: #1b0624;
+  --blume-muted: #edece7;
+  --blume-muted-foreground: #6b6570;
+  --blume-border: #dddbd6;
+  --blume-accent-foreground: #ffffff;
+}
+
+:root[data-theme='dark'] {
+  --blume-background: #141110;
+  --blume-foreground: #f4f1ee;
+  --blume-muted: #27221f;
+  --blume-muted-foreground: #a49da7;
+  --blume-border: #3a3431;
+  --blume-accent-foreground: #160f0c;
+}

@@ -1,0 +1,25 @@
+[project]
+name = "revlens"
+version = "1.0.0"
+description = "Answers from machine manuals using only the revision valid for a given machine and date."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Jan Tursky", email = "jan.tursky@gmail.com" }]
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.29", "numpy>=2.6", "pdfplumber>=0.11.11", "pint>=0.26", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+local = ["fastembed>=0.10"]
+langgraph = ["langgraph>=1.3"]
+
+[project.urls]
+Documentation = "https://revlens-docs.vercel.app"
+Source = "https://github.com/jantursky/revlens"
+Changelog = "https://github.com/jantursky/revlens/blob/main/CHANGELOG.md"
+
+[project.scripts]
+revlens = "revlens.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

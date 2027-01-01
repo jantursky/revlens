@@ -1,0 +1,2378 @@
+{
+ "00056ed78389f1b9c95c5a2d6d384186a72122c610c4f5aeee9fa53824a4e7d2": {
+  "input_tokens": 4343,
+  "output_tokens": 25,
+  "seconds": 2.879486958,
+  "text": "{\"status\": \"answered\", \"value\": 87.8, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "0107d9650655e55e239013737f2780a4339237b5195fb7056d8ee44207ea7f13": {
+  "input_tokens": 1827,
+  "output_tokens": 22,
+  "seconds": 2.823436083,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "013c38bf5613610f7a5294843425df7d0acef505c9c3db4b31735758736189db": {
+  "input_tokens": 4182,
+  "output_tokens": 21,
+  "seconds": 2.818200041,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "01c817d39cfdbe69350b31b5a64b1eba2f6739a3e4d77a8493c97efbf23d5809": {
+  "input_tokens": 583,
+  "output_tokens": 21,
+  "seconds": 3.128289334,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "01d93beaff9cb10684c4e66819e3cdc822f186bbae20fa2bc0f8ff9af9e074c3": {
+  "input_tokens": 4327,
+  "output_tokens": 20,
+  "seconds": 3.236744042,
+  "text": "{\"status\": \"answered\", \"value\": 34, \"unit\": \"Nm\"}"
+ },
+ "01f11901d34e21263bbaf703f8f9108b26154690c4598e8f8629a4a43d5bbacf": {
+  "input_tokens": 2177,
+  "output_tokens": 22,
+  "seconds": 6.899918708,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "0214bde843842a93dc0eb23d7b6b147c4da11d9b448f9c2361bf66dc0d9d263a": {
+  "input_tokens": 917,
+  "output_tokens": 27,
+  "seconds": 4.893707708,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 1500,\n\"unit\": \"h\"\n}"
+ },
+ "022a7ea8f8fe49ced3cc0c116172f8130748feeae461c65dcb191ab7d6a41cc3": {
+  "input_tokens": 929,
+  "output_tokens": 25,
+  "seconds": 3.870255041,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 11,\n\"unit\": \"bar\"\n}"
+ },
+ "024e6e30fd99efe1f62bcc20b36681d667e6b2c18f35b44ea97b9c4fc27e2e2c": {
+  "input_tokens": 1132,
+  "output_tokens": 22,
+  "seconds": 4.773614125,
+  "text": "{\"status\": \"answered\", \"value\": 3000, \"unit\": \"h\"}"
+ },
+ "02872e81676181d9f2995294d9722f0c0596546047026c5840ddb8e071133b86": {
+  "input_tokens": 4389,
+  "output_tokens": 20,
+  "seconds": 12.098591542,
+  "text": "{\"status\": \"answered\", \"value\": 80, \"unit\": \"Nm\"}"
+ },
+ "02906dd3337130f91f7c51b90506a840cc0d667a1138b9561cc029d37c89776c": {
+  "input_tokens": 989,
+  "output_tokens": 27,
+  "seconds": 4.23389025,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 2000,\n\"unit\": \"h\"\n}"
+ },
+ "03834d211518cce2c9355af251732579237ad04d08c60d4d34a2c2f9c258f1d1": {
+  "input_tokens": 583,
+  "output_tokens": 22,
+  "seconds": 3.407458625,
+  "text": "{\n\"status\": \"not_found\",\n\"value\": null,\n\"unit\": null\n}"
+ },
+ "044d084b9888887fb60487d8cbf578bbb7313e119f1799d53df9c556589dcb1f": {
+  "input_tokens": 4374,
+  "output_tokens": 20,
+  "seconds": 11.99229275,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "045d081e81d8fab791ff3531785878cc60bbf29094f22d097016b83a9d7bf3b4": {
+  "input_tokens": 3968,
+  "output_tokens": 22,
+  "seconds": 11.074698125,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "0485808ce76397533e4f0c04f6357667a04ff192df4ee6757dcc23c28e6a2f30": {
+  "input_tokens": 3767,
+  "output_tokens": 18,
+  "seconds": 2.266750958,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "05987b8330c26b8181b9ec01e3bfacaacacfa24db9d33b7989d40b6af36fdca0": {
+  "input_tokens": 3912,
+  "output_tokens": 18,
+  "seconds": 10.658958833,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "0641e2f0a4c1d966c3763ff8738a3dc8d955912da4a4ecaaf10fdbcec3d8aca7": {
+  "input_tokens": 568,
+  "output_tokens": 22,
+  "seconds": 2.777329333,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "077f8b3904a42e76d3831a0efe99fd40df10b6ba28f8781f88cbf92f2e02af61": {
+  "input_tokens": 3814,
+  "output_tokens": 21,
+  "seconds": 10.246961125,
+  "text": "{\"status\": \"answered\", \"value\": 200, \"unit\": \"h\"}"
+ },
+ "07ce21053622de4957f441bebe077296f2e7beb8f847b5de678d55008e9a337b": {
+  "input_tokens": 767,
+  "output_tokens": 25,
+  "seconds": 3.372781,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 24,\n\"unit\": \"Nm\"\n}"
+ },
+ "07eb6c3f8a2ebefa20e3308165abf53e4fd77e2ffca257073ac041cccc053656": {
+  "input_tokens": 2186,
+  "output_tokens": 20,
+  "seconds": 6.492334792,
+  "text": "{\"status\": \"answered\", \"value\": 34, \"unit\": \"Nm\"}"
+ },
+ "0855a81894ed40b0eb98a4fad96a3b9b0eba1313bc1f497c68215d6fe4cc2107": {
+  "input_tokens": 597,
+  "output_tokens": 21,
+  "seconds": 2.364180459,
+  "text": "{\"status\": \"answered\", \"value\": 160, \"unit\": \"bar\"}"
+ },
+ "0a840d499e8bb59d547419ae87a650d1c046a780de3f936158249f24ee6b83f9": {
+  "input_tokens": 921,
+  "output_tokens": 20,
+  "seconds": 5.055858458,
+  "text": "{\"status\": \"answered\", \"value\": 95, \"unit\": \"Nm\"}"
+ },
+ "0a86893fd69ec008a9f81f5af9996546233949219db4431cf64eb18dadc5b023": {
+  "input_tokens": 3905,
+  "output_tokens": 21,
+  "seconds": 11.723398041,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "0ac02e39bf0e86ef466d9f75313c53bcb3fe2a3cdef16291c1f7a9e1ce4aa0d4": {
+  "input_tokens": 3802,
+  "output_tokens": 21,
+  "seconds": 10.675791667,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "0bc434034a0be9672087124540fcaced6892cbbe3e5c53d7f16ab21276d80586": {
+  "input_tokens": 3817,
+  "output_tokens": 22,
+  "seconds": 10.748013667,
+  "text": "{\"status\": \"answered\", \"value\": 1125, \"unit\": \"h\"}"
+ },
+ "0c3eaa293d081ecc2f15a37a5a2a8aaf6074067da354feaa243e7f9f5630bffd": {
+  "input_tokens": 1113,
+  "output_tokens": 19,
+  "seconds": 3.808879542,
+  "text": "{\"status\": \"answered\", \"value\": 8, \"unit\": \"bar\"}"
+ },
+ "0c4bd9169b7d2717d1776ff9b0ac66d43e9f1bd6195f70cce46754c846afca7b": {
+  "input_tokens": 4246,
+  "output_tokens": 19,
+  "seconds": 12.224889584,
+  "text": "{\"status\": \"answered\", \"value\": 8, \"unit\": \"bar\"}"
+ },
+ "0d0be5868d730f2ee3eaa35343f1f72b06130726ab8c11d2d29516e8647633f1": {
+  "input_tokens": 601,
+  "output_tokens": 20,
+  "seconds": 2.458428459,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ },
+ "0ed9afb7fff743922e5aa5fbced888918fc6a9c7adbdb6ecb2ed0fcea62dd6cb": {
+  "input_tokens": 928,
+  "output_tokens": 27,
+  "seconds": 3.727219125,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 2000,\n\"unit\": \"h\"\n}"
+ },
+ "0f5b6253a445775494ec18745b7b6093b98d14389c468ca29cfea0426fb62ca6": {
+  "input_tokens": 1185,
+  "output_tokens": 21,
+  "seconds": 4.164152833,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "10cb88f1bb94149887063b5389720933fcb1ca9797abe3d7216146feecb2a973": {
+  "input_tokens": 3977,
+  "output_tokens": 18,
+  "seconds": 10.613446209,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "10daef31d9bbe6d04c588fdde835175b741150dcaff22c85d901eb238eb1ff41": {
+  "input_tokens": 4343,
+  "output_tokens": 21,
+  "seconds": 2.692363875,
+  "text": "{\"status\": \"answered\", \"value\": 110, \"unit\": \"Nm\"}"
+ },
+ "1230b7f190c383bb643641d86bc809d0fff9a6c350746d685966c56d60712c64": {
+  "input_tokens": 4343,
+  "output_tokens": 25,
+  "seconds": 2.866030583,
+  "text": "{\"status\": \"answered\", \"value\": 87.8, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "125b1543cb7aefe73077fada8428fab73c19a4f1968b3001f30debc7899e94f4": {
+  "input_tokens": 790,
+  "output_tokens": 25,
+  "seconds": 3.375288708,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 52,\n\"unit\": \"Nm\"\n}"
+ },
+ "1385d5594e304ffacbc8212c67b17c1e8d0c70e7167f48a3f5f916b3c37a6b61": {
+  "input_tokens": 4331,
+  "output_tokens": 21,
+  "seconds": 2.605228958,
+  "text": "{\"status\": \"answered\", \"value\": 125, \"unit\": \"bar\"}"
+ },
+ "1435c7e11633a8f38491bb94cb03552aa4cf070fa09fff302658697965a57385": {
+  "input_tokens": 568,
+  "output_tokens": 22,
+  "seconds": 2.923076083,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "1452fe30d292e15fc1329ddb89bb50396252b1d26a2d8214b6aa78f3e2230d30": {
+  "input_tokens": 1145,
+  "output_tokens": 20,
+  "seconds": 3.933418917,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "14c28d820282f505ca550af170e817dc44608aa30eeb61d2977f664971f46cdc": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 3.113291084,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "1521e01ff6712f431db33c2e6dbbfb8f6cfa7cffeb7b2c29db5cddef00eb83d7": {
+  "input_tokens": 2011,
+  "output_tokens": 21,
+  "seconds": 7.623770709,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "169391c68b509551da4131b66adb6fd44b302b50ab2b98b04c0b169eaea4eeb5": {
+  "input_tokens": 598,
+  "output_tokens": 21,
+  "seconds": 2.528337417,
+  "text": "{\"status\": \"answered\", \"value\": 185, \"unit\": \"bar\"}"
+ },
+ "16a5d2f4498e298189464be028d72d838b8a99a04695a7fd744261392306211e": {
+  "input_tokens": 4009,
+  "output_tokens": 22,
+  "seconds": 11.203406666,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "18e4897bd7bfa2acb7ce1fa43e5990fc3511f39d936de17bb8176ad35cfebbb2": {
+  "input_tokens": 2097,
+  "output_tokens": 18,
+  "seconds": 6.988117833,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "196b79a928d1e4b2845e5f7353ae41df00d5936026b8ad2cac46f510097a6a7e": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.290994458,
+  "text": "{\"status\": \"answered\", \"value\": 600, \"unit\": \"h\"}"
+ },
+ "1a41b7bc5db571f6a601ba85590edba050fe6790fdfffc2cf46efb7e54a2a063": {
+  "input_tokens": 3890,
+  "output_tokens": 22,
+  "seconds": 10.986923333,
+  "text": "{\n\"status\": \"not_found\",\n\"value\": null,\n\"unit\": null\n}"
+ },
+ "1a7acaba99511d66d3c67ea6effe7a2c4a575a7e23b337e199e33c1dd52f7af5": {
+  "input_tokens": 4331,
+  "output_tokens": 21,
+  "seconds": 11.978704417,
+  "text": "{\"status\": \"answered\", \"value\": 125, \"unit\": \"bar\"}"
+ },
+ "1c1322128882365fab1c5ff340968e1ce23923b625de8ebcfca8cc37966a5f7a": {
+  "input_tokens": 3841,
+  "output_tokens": 21,
+  "seconds": 10.904845792,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "1c18e7b5928aab72b06338ac04d46fab27569f8c87e5177338c2a780ae26412b": {
+  "input_tokens": 4327,
+  "output_tokens": 20,
+  "seconds": 11.714208375,
+  "text": "{\"status\": \"answered\", \"value\": 30, \"unit\": \"Nm\"}"
+ },
+ "1c4eb001cb3c0f31ca7084f1f3877da9af08d5761a04a61bfac3f248e7e3e2dc": {
+  "input_tokens": 4357,
+  "output_tokens": 21,
+  "seconds": 13.723856625,
+  "text": "{\"status\": \"answered\", \"value\": 160, \"unit\": \"bar\"}"
+ },
+ "1c569ebcfe7d69343f9a084840805556741c9888ac3395158e56bcc98d042d8b": {
+  "input_tokens": 1180,
+  "output_tokens": 21,
+  "seconds": 4.046260334,
+  "text": "{\"status\": \"answered\", \"value\": 185, \"unit\": \"bar\"}"
+ },
+ "1c688b4f01efef0c77a31c2132ba094e3d449e1d6758afff6218853f59a5d471": {
+  "input_tokens": 3798,
+  "output_tokens": 18,
+  "seconds": 10.566094625,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "1c8ce78fb915da95298cb4217de9fef2fb6c7d4a5bc44b5bbc070cb717a24627": {
+  "input_tokens": 1146,
+  "output_tokens": 25,
+  "seconds": 4.77599125,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 69,\n\"unit\": \"Nm\"\n}"
+ },
+ "1ccf2504f8b9c5571a6dff5e36139b62576f9fc358eb61ae0e8d3f8bcd1c959e": {
+  "input_tokens": 1185,
+  "output_tokens": 21,
+  "seconds": 4.093590875,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "1d159fce574806646128407c61b8a047ce1fb9bc73965720073fea43bed9f590": {
+  "input_tokens": 4011,
+  "output_tokens": 18,
+  "seconds": 11.039451417,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "1d99e0cac351f017970396077759c0d96cc621c101a75fab711e858d97aa6bef": {
+  "input_tokens": 943,
+  "output_tokens": 26,
+  "seconds": 3.674127959,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 750,\n\"unit\": \"h\"\n}"
+ },
+ "1dc5d01879c4786e578ebe2b9a0e1cc5303e22b2dc6eaab1264a954a9734ddc2": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.283448292,
+  "text": "{\"status\": \"answered\", \"value\": 450, \"unit\": \"h\"}"
+ },
+ "1dfbfb22e5407d95abde238d84712f14498c7f2bec7a2cad646f397f74d6481c": {
+  "input_tokens": 1113,
+  "output_tokens": 27,
+  "seconds": 3.545742375,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 4000,\n\"unit\": \"h\"\n}"
+ },
+ "1e2cc0dc467803e7256b8844074a876fc4c671c3d4ada07ab5d5913cb4904c5a": {
+  "input_tokens": 4009,
+  "output_tokens": 22,
+  "seconds": 11.317289666,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "2086a0fd3e0b5336207d0f0545211f2898ebeca1ecf8e149452193201cc4fbdd": {
+  "input_tokens": 1911,
+  "output_tokens": 20,
+  "seconds": 6.112931125,
+  "text": "{\"status\": \"answered\", \"value\": 28, \"unit\": \"Nm\"}"
+ },
+ "20bc15373e1def373e7d01e1cc767f7de1c2261ae4cc096b8ef59ec0b7993012": {
+  "input_tokens": 2023,
+  "output_tokens": 22,
+  "seconds": 7.639055167,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "214d72c025be411856618a3e647b35d9b2f9933eeee1065c99038788a9b9bb5d": {
+  "input_tokens": 4246,
+  "output_tokens": 20,
+  "seconds": 11.853662208,
+  "text": "{\"status\": \"answered\", \"value\": 10, \"unit\": \"bar\"}"
+ },
+ "2246974ab7d66a7a2524347bba17fcda1e43db9b51bf5cd4db2e06d27d23ea86": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 10.436888209,
+  "text": "{\"status\": \"answered\", \"value\": 3000, \"unit\": \"h\"}"
+ },
+ "22c3dc2b96254b7645295f4413ebc8c955105a6389c2747dc0a6f4962af3c50a": {
+  "input_tokens": 4328,
+  "output_tokens": 21,
+  "seconds": 2.725613208,
+  "text": "{\"status\": \"answered\", \"value\": 190, \"unit\": \"bar\"}"
+ },
+ "233a06701f076a444c859c1a8b60befb691b7a4912bc0ae3baa6d26da6405d9c": {
+  "input_tokens": 4357,
+  "output_tokens": 21,
+  "seconds": 13.300006583,
+  "text": "{\"status\": \"answered\", \"value\": 181, \"unit\": \"bar\"}"
+ },
+ "2434e3a20de83ae83af998653d4f11a514b6504b534c833777e13f131627df5f": {
+  "input_tokens": 928,
+  "output_tokens": 27,
+  "seconds": 3.580058708,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 4000,\n\"unit\": \"h\"\n}"
+ },
+ "247d396effe50ff4fb1b0971429d1a5fd2de14ebd9964dfb43d1ecc330c6bbe8": {
+  "input_tokens": 2107,
+  "output_tokens": 22,
+  "seconds": 6.696792583,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "255dcc4dfe8f2123e2acd8e7f127f5202cea5f822cb22df292be0f248cf69773": {
+  "input_tokens": 980,
+  "output_tokens": 20,
+  "seconds": 2.970343625,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "25e386cc1be4f324269455b3e2f580625037a349529844fb412b4af424a32284": {
+  "input_tokens": 3968,
+  "output_tokens": 22,
+  "seconds": 11.013837,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "2620dfbdfcff3f95a5764b7472762bce050ff99052fa088555c885f2d7c9737c": {
+  "input_tokens": 4343,
+  "output_tokens": 20,
+  "seconds": 3.912650459,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "26a942d40f04624857ab88bc8efcc7e9c7a3ae866b71eb76f9626dbbefc0fa2b": {
+  "input_tokens": 3802,
+  "output_tokens": 21,
+  "seconds": 10.641991083,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "2842bf64dc49bc2ac4420ce0a3af41070b2498cf41ad65ab6846944169ea2c1e": {
+  "input_tokens": 953,
+  "output_tokens": 27,
+  "seconds": 4.182057167,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 3000,\n\"unit\": \"h\"\n}"
+ },
+ "28482db599392ef15c6bcc37558d847a7904afc2a504f557468569b137f217a4": {
+  "input_tokens": 2183,
+  "output_tokens": 21,
+  "seconds": 6.605238833,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "29243699790262e7a25aa658b916fa64700b324c75057b9c47ff6ba9667311f4": {
+  "input_tokens": 4009,
+  "output_tokens": 22,
+  "seconds": 11.477325583,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "29b03b5a52504635f6463b8c7bfdbed32b4ebdcd42658dfbe56d3e3c3399edac": {
+  "input_tokens": 1136,
+  "output_tokens": 21,
+  "seconds": 4.124158792,
+  "text": "{\"status\": \"answered\", \"value\": 110, \"unit\": \"Nm\"}"
+ },
+ "2a266c58efd61138aa6de89364ec32e513431c20c9a1eab2f87799ed58705d74": {
+  "input_tokens": 4284,
+  "output_tokens": 20,
+  "seconds": 13.38519075,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "2a9f1960f38120f925c6b394037ec4d2c913e0dc85ba1d33f7ee95ef4aea8fcb": {
+  "input_tokens": 917,
+  "output_tokens": 18,
+  "seconds": 3.491287334,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "2adac80a37eb24d32fe7aa8058429432ebf7e2eaaf170f07462381187f2a2b8f": {
+  "input_tokens": 1117,
+  "output_tokens": 25,
+  "seconds": 4.237342375,
+  "text": "{\"status\": \"answered\", \"value\": 76.7, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "2c13547df0307fec381b1be7140f30494548c8a9a9c73dbcbc758db8ce860c09": {
+  "input_tokens": 764,
+  "output_tokens": 27,
+  "seconds": 3.826299333,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 3000,\n\"unit\": \"h\"\n}"
+ },
+ "2cddea034aa6a558f4e9f5a964553eb0d27809109f3d560f7fc5427450a22a03": {
+  "input_tokens": 993,
+  "output_tokens": 20,
+  "seconds": 3.352211083,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "2d670086bda2579c0b36a49e08749ee9754ff5b9ab07741fc263399c8f710866": {
+  "input_tokens": 1830,
+  "output_tokens": 20,
+  "seconds": 5.761179625,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "312999cfafd3e48fb2b4e889c29da253b17614c2adf8d579a2328bdd8e5f50a1": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.245785666,
+  "text": "{\"status\": \"answered\", \"value\": 600, \"unit\": \"h\"}"
+ },
+ "31897ada0567cfaac053f0be91cc42e47dd9177767ab231b1bb8b6785ad08540": {
+  "input_tokens": 569,
+  "output_tokens": 20,
+  "seconds": 2.696443417,
+  "text": "{\"status\": \"answered\", \"value\": 11, \"unit\": \"bar\"}"
+ },
+ "3224f81c17ba5f40c41f649a69514e71e43d323c32c8153adbb31d4ae3f8d133": {
+  "input_tokens": 597,
+  "output_tokens": 22,
+  "seconds": 3.654084125,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "329b99854459a81daef914275d0cda005d8dc04313b436f65f5be06ab6ca5833": {
+  "input_tokens": 4343,
+  "output_tokens": 20,
+  "seconds": 12.163489042,
+  "text": "{\"status\": \"answered\", \"value\": 69, \"unit\": \"Nm\"}"
+ },
+ "3344b9a362018c83244ee98943d3ac293da49eed0afe7a9225b749a2eded611f": {
+  "input_tokens": 3890,
+  "output_tokens": 22,
+  "seconds": 2.838377167,
+  "text": "{\n\"status\": \"not_found\",\n\"value\": null,\n\"unit\": null\n}"
+ },
+ "3413d5e770a3fbb7b7aff4735b1b2eb61eb84e375200cf1da4aa321b1e7a899d": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.2845255,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "34cbb7803539305e79c3124d26c6657203d5136df94db7102015a84282b8cdcc": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 10.6615125,
+  "text": "{\"status\": \"answered\", \"value\": 3000, \"unit\": \"h\"}"
+ },
+ "353a8a63defde4349e34175402abb4d5f485051d7f8eb07157cce8aedd2019c3": {
+  "input_tokens": 1831,
+  "output_tokens": 20,
+  "seconds": 5.563194583,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ },
+ "357cd0c0d47833e85a7e6853c993de165ac57a2dbd7f8c5f8772484e7fea7113": {
+  "input_tokens": 597,
+  "output_tokens": 21,
+  "seconds": 2.810859584,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "37516baad8e0bdc68f24613ee3a2b5401e631bec6f3408bdfbd09d786f97ae38": {
+  "input_tokens": 764,
+  "output_tokens": 20,
+  "seconds": 3.146242833,
+  "text": "{\"status\": \"answered\", \"value\": 90, \"unit\": \"bar\"}"
+ },
+ "380be0110e83ae2daec75a4ac6380c63db8c23d7d11b071daa66a14a7c997c05": {
+  "input_tokens": 4343,
+  "output_tokens": 25,
+  "seconds": 2.936210042,
+  "text": "{\"status\": \"answered\", \"value\": 87.8, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "395860f19911da9d37efd872feee2e44e08cf4ffdbad4e5c02b3eac396ee1264": {
+  "input_tokens": 1908,
+  "output_tokens": 22,
+  "seconds": 5.865698708,
+  "text": "{\"status\": \"answered\", \"value\": 1125, \"unit\": \"h\"}"
+ },
+ "399d98f29c41904e73dec9534b1896693e4f0a7fb953bc4c211d238fdf5663fb": {
+  "input_tokens": 568,
+  "output_tokens": 18,
+  "seconds": 2.848423125,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "39f4cbdd67cf330935fcbd8321bf8c5af14ca5042dd6d3647a3fa6a55cc34bc6": {
+  "input_tokens": 921,
+  "output_tokens": 20,
+  "seconds": 3.3581,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ },
+ "3b59bfcc1a04f911dc3270e87e560937f427e78b6b355fbab49219640d0788b4": {
+  "input_tokens": 1132,
+  "output_tokens": 21,
+  "seconds": 4.356569417,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "3bba4e1fb38d50ffdc1b63d3bf7a6a5deca50af04faabd800b9a6aefc2c8d6bb": {
+  "input_tokens": 587,
+  "output_tokens": 21,
+  "seconds": 2.730235208,
+  "text": "{\"status\": \"answered\", \"value\": 110, \"unit\": \"Nm\"}"
+ },
+ "3becf16f0b7d14ab3f9d7d7c29666726c7ec0a5b50201cc0198d58c7e6be3619": {
+  "input_tokens": 568,
+  "output_tokens": 22,
+  "seconds": 2.549520125,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "3dd6b11e10eb6d4b181cdab1b1293577a01a10e0216c30d4296ef617a1ba1bf1": {
+  "input_tokens": 764,
+  "output_tokens": 20,
+  "seconds": 2.909597166,
+  "text": "{\"status\": \"answered\", \"value\": 90, \"unit\": \"bar\"}"
+ },
+ "401e710ccada5ceb95cfa6aeded391f260ae50f0c3646ee3985f05db47430a77": {
+  "input_tokens": 4343,
+  "output_tokens": 25,
+  "seconds": 12.570917709,
+  "text": "{\"status\": \"answered\", \"value\": 87.8, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "41776e9918b8cc06e4d72a937fff53be481e4c6f8e590a03dc7a54ac63868dfa": {
+  "input_tokens": 1974,
+  "output_tokens": 21,
+  "seconds": 6.425152084,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "42221aeb3dba9b65a7de1777dbaf6fc1622e1864d80860565c9c9cb7aa14e079": {
+  "input_tokens": 764,
+  "output_tokens": 27,
+  "seconds": 3.440821917,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 1500,\n\"unit\": \"h\"\n}"
+ },
+ "4387825314bd6a4da71a79d92fdd89f8bf6229a6c257cf64d5aba8920a1059e0": {
+  "input_tokens": 2177,
+  "output_tokens": 18,
+  "seconds": 6.746519083,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "43e36169cef583c8a0b4db05bbf11c6ddc9ce18c280612287582aeb7c00222f5": {
+  "input_tokens": 4337,
+  "output_tokens": 21,
+  "seconds": 12.582151875,
+  "text": "{\"status\": \"answered\", \"value\": 181, \"unit\": \"bar\"}"
+ },
+ "445ac88cb88efb2b295b371b3365e762f499d992fb3e829b6bf302946cf641ba": {
+  "input_tokens": 4327,
+  "output_tokens": 20,
+  "seconds": 2.537273167,
+  "text": "{\"status\": \"answered\", \"value\": 30, \"unit\": \"Nm\"}"
+ },
+ "44684265239fbe9236e61b97473660e1dd39e55dcb2b773c6b0d64d99046e019": {
+  "input_tokens": 787,
+  "output_tokens": 21,
+  "seconds": 2.983073375,
+  "text": "{\"status\": \"answered\", \"value\": 185, \"unit\": \"bar\"}"
+ },
+ "45253a8a21be8078a19afbce895f6b669c099be477f11a0cbf989d1cccf812db": {
+  "input_tokens": 4000,
+  "output_tokens": 22,
+  "seconds": 11.079449166,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "45f750a34100cdc057e92da9fd341aad060d70b37df28187c77a29f037ef496f": {
+  "input_tokens": 1113,
+  "output_tokens": 18,
+  "seconds": 3.292349875,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "4665d9ea8202c3a998dc0f61b118ac2fe397e832147a9b6dc4764328742a0563": {
+  "input_tokens": 4374,
+  "output_tokens": 20,
+  "seconds": 11.846211709,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "46d0dfc37e9cde96596d22b65f17e8534a3c7efcb3087412f843c4bc00e5f13d": {
+  "input_tokens": 4374,
+  "output_tokens": 20,
+  "seconds": 2.071266125,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "46f26b7062f24159935ce01be88e9fe42905cf1065e031f32f3d10dc252439ba": {
+  "input_tokens": 4258,
+  "output_tokens": 20,
+  "seconds": 3.714766416,
+  "text": "{\"status\": \"answered\", \"value\": 28, \"unit\": \"Nm\"}"
+ },
+ "47418dc254d83c2091bb73edbf05c9394306824315be70fdb0a16757689e7906": {
+  "input_tokens": 4328,
+  "output_tokens": 21,
+  "seconds": 2.77468575,
+  "text": "{\"status\": \"answered\", \"value\": 185, \"unit\": \"bar\"}"
+ },
+ "47be51ed57de21014586f6572e78b072e0eb3ea85d6a6d1d8a79d21760897e1a": {
+  "input_tokens": 1827,
+  "output_tokens": 22,
+  "seconds": 5.159975083,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "49133fae222fdcede9e80094e55b4a75896136eb31d9101c3bbd984baeb1c8fc": {
+  "input_tokens": 2015,
+  "output_tokens": 20,
+  "seconds": 6.401680333,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ },
+ "4939966a1919fe6f81630b81fb4d8ea5d352dcb6a48541ec2dccb9364843b10d": {
+  "input_tokens": 3730,
+  "output_tokens": 21,
+  "seconds": 10.348007041,
+  "text": "{\"status\": \"answered\", \"value\": 200, \"unit\": \"h\"}"
+ },
+ "49d6f3a3d104ba8cddfa6e3e4d88306b3516becc2e32f0348f68f876c1f7379a": {
+  "input_tokens": 3730,
+  "output_tokens": 21,
+  "seconds": 11.678858625,
+  "text": "{\"status\": \"answered\", \"value\": 200, \"unit\": \"h\"}"
+ },
+ "4b0d0904025e31f3809a3a1d97674ba21261aa16f8e14a683e364fdea86275dc": {
+  "input_tokens": 4011,
+  "output_tokens": 18,
+  "seconds": 11.277282541,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "4b9b4dd119b05d7f98fb9538722ca3a3dcacd55245dc5b167c2f0f7aa62ab3ac": {
+  "input_tokens": 4277,
+  "output_tokens": 20,
+  "seconds": 11.701667333,
+  "text": "{\"status\": \"answered\", \"value\": 38, \"unit\": \"Nm\"}"
+ },
+ "4ca130d4b4916ff01649a74bf3826c39b2c9eb6102d3dc69d2bfe4c17c0d6aec": {
+  "input_tokens": 597,
+  "output_tokens": 21,
+  "seconds": 2.524223958,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "4d009dd49d02314ce6a162061e585f052bf63430b662dd1d0f056d4adf80d6e0": {
+  "input_tokens": 2023,
+  "output_tokens": 18,
+  "seconds": 6.462239583,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "4d7c29a202c0e9fc0c12795ac9761e3476e065204a6747a8fa5b4290a16444ee": {
+  "input_tokens": 3820,
+  "output_tokens": 18,
+  "seconds": 2.36956325,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "4e2a607e3a0d272ed357090a1e22987ddd10e6ff1c4b1d2cc883b357ad7f4ac1": {
+  "input_tokens": 597,
+  "output_tokens": 22,
+  "seconds": 3.205895792,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "4ecb46aea8d5726bd2d87e57a7aad4146a13132de4350d78507c247fd4c5c4d0": {
+  "input_tokens": 4182,
+  "output_tokens": 21,
+  "seconds": 12.279571125,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "4f134aa3f00f159129dbce9293f0f6d1977824b41ba670372d7aa4a81994dbc8": {
+  "input_tokens": 4256,
+  "output_tokens": 21,
+  "seconds": 12.242859292,
+  "text": "{\"status\": \"answered\", \"value\": 102, \"unit\": \"bar\"}"
+ },
+ "5122ea2c56c1d5abc60a1093fabb780b40a33ab6352490e1d2cfb22685e3476c": {
+  "input_tokens": 786,
+  "output_tokens": 21,
+  "seconds": 3.643860625,
+  "text": "{\"status\": \"answered\", \"value\": 160, \"unit\": \"bar\"}"
+ },
+ "517eecfcc682900be44d246eb2775b4c80e77020a4ac1246b2b0cd299d7ebe48": {
+  "input_tokens": 3802,
+  "output_tokens": 21,
+  "seconds": 10.6615945,
+  "text": "{\"status\": \"answered\", \"value\": 200, \"unit\": \"h\"}"
+ },
+ "51a5293b3e4b19ff96c73a7efa8ab5217c189eb7c4e9a54df93f9ef2fde9ee05": {
+  "input_tokens": 745,
+  "output_tokens": 20,
+  "seconds": 3.277348708,
+  "text": "{\"status\": \"answered\", \"value\": 11, \"unit\": \"bar\"}"
+ },
+ "531ffc77e5b3f25e35bb5784207338bb1ba1f7f9ad54257b28e5912311438bc3": {
+  "input_tokens": 3727,
+  "output_tokens": 22,
+  "seconds": 3.346553167,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "53fa61b70459aa0a5244ba8274f1b3a4385fcfa19b04f0242c0001dfb4fc8d15": {
+  "input_tokens": 4374,
+  "output_tokens": 20,
+  "seconds": 10.916278667,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "55ef5b1be2bd405e349a309b8b964b01e79856465f360e0016ac3580251debef": {
+  "input_tokens": 3921,
+  "output_tokens": 22,
+  "seconds": 11.031503958,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "57d7892a17302d1b0a9de1d6e25abdee1106b5f67d5c37057f80fac9276b4784": {
+  "input_tokens": 2183,
+  "output_tokens": 18,
+  "seconds": 6.696308166,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "58d8b82076e48ce4fd200be509bb5ee9cb487ae5018507bf6a68461cfa79871c": {
+  "input_tokens": 764,
+  "output_tokens": 22,
+  "seconds": 3.673956666,
+  "text": "{\n\"status\": \"not_found\",\n\"value\": null,\n\"unit\": null\n}"
+ },
+ "5a17cdccb12558766dee62f06b89b67975840664c685da74f0ce973c20c5f9e7": {
+  "input_tokens": 4277,
+  "output_tokens": 20,
+  "seconds": 11.488402958,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ },
+ "5a22a13441f27c7626ea9686d50b16f14d9788de8b84929a8564deebddc5ad19": {
+  "input_tokens": 2097,
+  "output_tokens": 22,
+  "seconds": 6.991449042,
+  "text": "{\"status\": \"answered\", \"value\": 1125, \"unit\": \"h\"}"
+ },
+ "5b30db744df90b781fce8e7076b613bfe464b15d4826959d798f3a5e16c68995": {
+  "input_tokens": 1189,
+  "output_tokens": 20,
+  "seconds": 3.881346292,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "5b858181b4db5a111f0721406697590f1721aea1517cffb36b1aa4960cbd417a": {
+  "input_tokens": 4328,
+  "output_tokens": 21,
+  "seconds": 2.742071708,
+  "text": "{\"status\": \"answered\", \"value\": 190, \"unit\": \"bar\"}"
+ },
+ "5ba96b5314b850a17debc24113d0760124bc4146794f7780408fd04ee3506a59": {
+  "input_tokens": 1113,
+  "output_tokens": 21,
+  "seconds": 4.4211295,
+  "text": "{\"status\": \"answered\", \"value\": 250, \"unit\": \"h\"}"
+ },
+ "5d1e6851af05c3103dfd00a90b221a40437b3614ead37f1c77940a82ad5fd555": {
+  "input_tokens": 3713,
+  "output_tokens": 18,
+  "seconds": 10.013167584,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "5d3bafe717dd23071d8bb2679c0a4a2849de01805cef8137337bd32258b85544": {
+  "input_tokens": 3794,
+  "output_tokens": 18,
+  "seconds": 10.182370459,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "5fc739d7374747ef2443d8c1c3d49e775641e2865d1af6db09177e81d9695b3c": {
+  "input_tokens": 2187,
+  "output_tokens": 25,
+  "seconds": 6.318040834,
+  "text": "{\"status\": \"answered\", \"value\": 65.6, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "60decffcfc53f96f68599334e096f6b7d5d0c0e495d5612af1be0eed3a81dfcf": {
+  "input_tokens": 4328,
+  "output_tokens": 21,
+  "seconds": 12.606535542,
+  "text": "{\"status\": \"answered\", \"value\": 185, \"unit\": \"bar\"}"
+ },
+ "6144cb92aad8fe3bdc5b77014a9ddb93f82cb8c0ec1dc3282685cb81681b6538": {
+  "input_tokens": 1908,
+  "output_tokens": 20,
+  "seconds": 5.837078334,
+  "text": "{\"status\": \"answered\", \"value\": 90, \"unit\": \"bar\"}"
+ },
+ "63746482ea58b239e4c44eb25ff428cd632ec84cd3b5cb106b139d5a19af9d7a": {
+  "input_tokens": 1102,
+  "output_tokens": 20,
+  "seconds": 3.909351541,
+  "text": "{\"status\": \"answered\", \"value\": 11, \"unit\": \"bar\"}"
+ },
+ "63ac9fccf3ac60bab3f9cd8064ad6d6e896cf8236d5bb08ab736e035574f85c4": {
+  "input_tokens": 586,
+  "output_tokens": 20,
+  "seconds": 2.672408416,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "6529ad46ad541123e922d2cabf375519c9fe5161457d176c62b938561e276a7e": {
+  "input_tokens": 1182,
+  "output_tokens": 20,
+  "seconds": 4.03155625,
+  "text": "{\"status\": \"answered\", \"value\": 30, \"unit\": \"Nm\"}"
+ },
+ "65fc4e26d1dcbfbe01de3273f19901c31a06eccdf67cc3e1e88c70f45329b57d": {
+  "input_tokens": 4256,
+  "output_tokens": 21,
+  "seconds": 11.907791833,
+  "text": "{\"status\": \"answered\", \"value\": 102, \"unit\": \"bar\"}"
+ },
+ "66269c636c2922a4cd1beb3d7981f6031e90e3ce2bebe9bd8b40400334e5198c": {
+  "input_tokens": 597,
+  "output_tokens": 22,
+  "seconds": 2.922093375,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "6730a49b03226cd58987137de6fe0a05288341240fd5f6a4f979fdca02e15a6f": {
+  "input_tokens": 1179,
+  "output_tokens": 22,
+  "seconds": 4.352330417,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "673436048a6eb2855117d54516ffcb4345be87bd59255f82a105c3b020251e3b": {
+  "input_tokens": 4389,
+  "output_tokens": 20,
+  "seconds": 11.794818875,
+  "text": "{\"status\": \"answered\", \"value\": 80, \"unit\": \"Nm\"}"
+ },
+ "68290b04a601d60bd8bcda683782eb6e46b5bf6de4668c7649fafe89e386fec9": {
+  "input_tokens": 1142,
+  "output_tokens": 27,
+  "seconds": 4.649900291,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 3000,\n\"unit\": \"h\"\n}"
+ },
+ "683914492cf6ec1547730d186cdfb2f04492eb0c48d6d624bd9f86a05c6dcf1f": {
+  "input_tokens": 2100,
+  "output_tokens": 20,
+  "seconds": 6.490195917,
+  "text": "{\"status\": \"answered\", \"value\": 28, \"unit\": \"Nm\"}"
+ },
+ "683bfc3177ad3e3f63bde5f3269481735a76b7fd14af27b8084f79fda1893591": {
+  "input_tokens": 3921,
+  "output_tokens": 22,
+  "seconds": 11.022173666,
+  "text": "{\"status\": \"answered\", \"value\": 1125, \"unit\": \"h\"}"
+ },
+ "68482ddf6de4448fadb6d51255ca4aa75914e958b5f3208d4fb0e525122abb45": {
+  "input_tokens": 4374,
+  "output_tokens": 20,
+  "seconds": 2.102332208,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "6854fd59810eae0fb48a5a596cb54f23e2f288fd7abcceab8c385dff6dc0a5a5": {
+  "input_tokens": 572,
+  "output_tokens": 20,
+  "seconds": 3.033923542,
+  "text": "{\"status\": \"answered\", \"value\": 38, \"unit\": \"Nm\"}"
+ },
+ "68b0d1fab28bade8c6ec739b01ebe5bb03e2fe251e4f1626b188ff0aafb6478c": {
+  "input_tokens": 4256,
+  "output_tokens": 21,
+  "seconds": 12.672125834,
+  "text": "{\"status\": \"answered\", \"value\": 102, \"unit\": \"bar\"}"
+ },
+ "68c1159b9cb0f241a52f8d9967cb64c9f844e522114c57c6dcee4f8c4fb18d5e": {
+  "input_tokens": 2023,
+  "output_tokens": 21,
+  "seconds": 7.387083,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "6a4b93b1a6aa4cce0b4e2721323aad7837f4c4cc8e22f8fb4f3b714ca27935fc": {
+  "input_tokens": 943,
+  "output_tokens": 27,
+  "seconds": 4.733800125,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 3000,\n\"unit\": \"h\"\n}"
+ },
+ "6a81a09501d42e32c11fb35ee96ba4a2f09d7808eb2a12d69a506585452175dc": {
+  "input_tokens": 3727,
+  "output_tokens": 18,
+  "seconds": 10.027852833,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "6aa678ee70abef18e04d930adac2351a380fdda2d72e7ee96a4e07223c0a855d": {
+  "input_tokens": 568,
+  "output_tokens": 22,
+  "seconds": 2.893221875,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "6ceefaa29d49b676289768978d53c312ef0fbcb9a8cf3d2f4a101dbac72dd191": {
+  "input_tokens": 572,
+  "output_tokens": 20,
+  "seconds": 2.668980666,
+  "text": "{\"status\": \"answered\", \"value\": 38, \"unit\": \"Nm\"}"
+ },
+ "6dbfb2f95a1c97ebe2b39d2df936ad94c058d7672a2e9b167d256b557de3018b": {
+  "input_tokens": 4284,
+  "output_tokens": 20,
+  "seconds": 11.996717709,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "6f5a8169c591a1d595c11bec25d0963e42162e314588114fc93c0640f68bd1d8": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.514391875,
+  "text": "{\"status\": \"answered\", \"value\": 450, \"unit\": \"h\"}"
+ },
+ "70b34f6f06276cd15c74696b372bed04ef909745decd5b45d166a30482845ab1": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.614636917,
+  "text": "{\"status\": \"answered\", \"value\": 600, \"unit\": \"h\"}"
+ },
+ "71dc8a6613e53c50c1d1e6708d9b401790c225f606feea1a34aa3ea84a7c9e80": {
+  "input_tokens": 4343,
+  "output_tokens": 20,
+  "seconds": 11.93526725,
+  "text": "{\"status\": \"answered\", \"value\": 69, \"unit\": \"Nm\"}"
+ },
+ "72b85a45ffb772f0f9a7f28c38b5ff258890c4d3243b2be82b004816e0763046": {
+  "input_tokens": 3968,
+  "output_tokens": 22,
+  "seconds": 11.049686125,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "72d3c33b8f142db2ba85c5e4b261459849dc1a3fe4da3619f8bdc23a2ab85b39": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 10.314511166,
+  "text": "{\"status\": \"answered\", \"value\": 3000, \"unit\": \"h\"}"
+ },
+ "747da7194f9cace8fde15495e5135dcd62499ac9fd3dc70eb8d28ea9e2059f6a": {
+  "input_tokens": 4389,
+  "output_tokens": 20,
+  "seconds": 12.03240425,
+  "text": "{\"status\": \"answered\", \"value\": 80, \"unit\": \"Nm\"}"
+ },
+ "74d11bbaea7bda5ce4ae13532f28f89c063c7d05183dca7e60adedbd0f0b159d": {
+  "input_tokens": 2180,
+  "output_tokens": 20,
+  "seconds": 6.580229708,
+  "text": "{\"status\": \"answered\", \"value\": 34, \"unit\": \"Nm\"}"
+ },
+ "74d406ebf5a3dcdc5d1c6160f18d34497a36fd77ea52016c869a94a207768aac": {
+  "input_tokens": 2011,
+  "output_tokens": 22,
+  "seconds": 7.622166583,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "74f7c7ac3daeeb5aaf76b00e2530919a52fc8588abd117c381019fc393aa0a27": {
+  "input_tokens": 583,
+  "output_tokens": 21,
+  "seconds": 2.84845625,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "75871b049ece3495687f804c946cae3bc2d12fe238e41123b75900032fe6d0cf": {
+  "input_tokens": 571,
+  "output_tokens": 20,
+  "seconds": 2.582599541,
+  "text": "{\"status\": \"answered\", \"value\": 20, \"unit\": \"Nm\"}"
+ },
+ "76325c4f0be9747c037c9029b79b846f7835b2232a1af93e28f33f074b402006": {
+  "input_tokens": 4331,
+  "output_tokens": 21,
+  "seconds": 2.612472,
+  "text": "{\"status\": \"answered\", \"value\": 125, \"unit\": \"bar\"}"
+ },
+ "7683aca811a2726bd01e56815e6db6967c3ba806ff12a3b94261fa31cb2ab0d6": {
+  "input_tokens": 3841,
+  "output_tokens": 21,
+  "seconds": 2.858053125,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "772b3fbfd00e8c759be86553667b888161adc3143fc13dfcecc835d3383d3299": {
+  "input_tokens": 764,
+  "output_tokens": 27,
+  "seconds": 3.439055541,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 1500,\n\"unit\": \"h\"\n}"
+ },
+ "78e21a41688f058fbe66aea05cc7181d51f0b409cb045ac2c4d684bd232273bf": {
+  "input_tokens": 3905,
+  "output_tokens": 21,
+  "seconds": 2.5129075,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "78fdbf8aa72caf39693b265644638d4eeeafc918e00203c80d7336f048998933": {
+  "input_tokens": 4000,
+  "output_tokens": 22,
+  "seconds": 11.384351833,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "792c47e97aecd1330ba0f868d3291c7eae0e3e59e0721a2c7c169d10558b1bb6": {
+  "input_tokens": 601,
+  "output_tokens": 20,
+  "seconds": 2.352518208,
+  "text": "{\"status\": \"answered\", \"value\": 80, \"unit\": \"Nm\"}"
+ },
+ "79c1f911da737c60e1e48fe8bed7a2d6973724da68488fd7238bd1e41101046d": {
+  "input_tokens": 1909,
+  "output_tokens": 21,
+  "seconds": 6.289038167,
+  "text": "{\"status\": \"answered\", \"value\": 125, \"unit\": \"bar\"}"
+ },
+ "7a0e8471120281be28effae6bebf6705fb6eb4f4690f60c83367175379d917bd": {
+  "input_tokens": 3727,
+  "output_tokens": 22,
+  "seconds": 2.538910334,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "7a2087cee5604007071fb36e87f225aad927cce8c2acf0eba8a5d1046c48b2df": {
+  "input_tokens": 2178,
+  "output_tokens": 21,
+  "seconds": 7.577664959,
+  "text": "{\"status\": \"answered\", \"value\": 190, \"unit\": \"bar\"}"
+ },
+ "7b5a654a5da00dd88b199584f5353b1788166206982aa754a35968c3d716222c": {
+  "input_tokens": 4389,
+  "output_tokens": 25,
+  "seconds": 12.170762666,
+  "text": "{\"status\": \"answered\", \"value\": 65.6, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "7b5b1c286f8121382b38ef0a0aaf3fa2d83dfec05b9cafd405b060c995d67fb9": {
+  "input_tokens": 2107,
+  "output_tokens": 21,
+  "seconds": 6.14753975,
+  "text": "{\"status\": \"answered\", \"value\": 450, \"unit\": \"h\"}"
+ },
+ "7ba749586ab70abe22d6e4bd8ff2ad8e09a196cbacb4f404be6a40d137f7581a": {
+  "input_tokens": 4265,
+  "output_tokens": 20,
+  "seconds": 11.938052,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "7c12c2f70333c18a39f0b2a1feae884e45ff25309ea7c9fd186412c6a6feb76c": {
+  "input_tokens": 3735,
+  "output_tokens": 21,
+  "seconds": 10.313704917,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "7d0109a31ef8d685617c54bc76adf0e1f04acf9fac7de5bd37021798f871d9d5": {
+  "input_tokens": 1974,
+  "output_tokens": 22,
+  "seconds": 6.132571167,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "7d52a7ab6e79fa1947cefbf0e96d1d06c805f8529402dd3e03c90a40e8951eda": {
+  "input_tokens": 764,
+  "output_tokens": 26,
+  "seconds": 3.454242666,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 750,\n\"unit\": \"h\"\n}"
+ },
+ "7d5b5a2a7c146b7f2d212bd2f0ce39122f611bc6edd618753828366d0148cb4e": {
+  "input_tokens": 3713,
+  "output_tokens": 18,
+  "seconds": 2.467660208,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "7db73c91ae3300fa00d83b586cd7aa3083c2e7c90754ecf0a2134f35b80d33f5": {
+  "input_tokens": 568,
+  "output_tokens": 19,
+  "seconds": 2.740907166,
+  "text": "{\"status\": \"answered\", \"value\": 8, \"unit\": \"bar\"}"
+ },
+ "7df780ea747422cbb79e3ab1c6a3281b50a3de5ae93e10fd99134c99d615916b": {
+  "input_tokens": 4182,
+  "output_tokens": 21,
+  "seconds": 12.947641584,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "7e11c01ced88c8a3a66b071bb4b1c7f8432df2886f4565bb3e1484c4bb538427": {
+  "input_tokens": 2183,
+  "output_tokens": 22,
+  "seconds": 6.699005375,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "7e910e81c82a5336ae41f39f329cd5c44f488f9da4c158d6a01d3b71e7a937b4": {
+  "input_tokens": 990,
+  "output_tokens": 21,
+  "seconds": 3.567032459,
+  "text": "{\"status\": \"answered\", \"value\": 185, \"unit\": \"bar\"}"
+ },
+ "7ec7112b973ad727ccdc8116d4c0ccf2b6ec5346b1d022026b1039c5fbb76f8f": {
+  "input_tokens": 1908,
+  "output_tokens": 21,
+  "seconds": 5.966700083,
+  "text": "{\"status\": \"answered\", \"value\": 450, \"unit\": \"h\"}"
+ },
+ "8007ada003dfbc6e05fa46b84814f08148965316ef7b376cd221d3548d1c1c8e": {
+  "input_tokens": 976,
+  "output_tokens": 22,
+  "seconds": 3.56808925,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "80ad72156d1ac719ce5cc44b1652090c0069183b4c1458ce78421f6074d54939": {
+  "input_tokens": 748,
+  "output_tokens": 20,
+  "seconds": 3.137200709,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ },
+ "8155c033ed327e9b9393fae2aa7281e866545c3cbacbf1278b420675b5942a57": {
+  "input_tokens": 3802,
+  "output_tokens": 21,
+  "seconds": 11.501463792,
+  "text": "{\"status\": \"answered\", \"value\": 200, \"unit\": \"h\"}"
+ },
+ "8160963365c6528698ff06d24e4a7a7028ff69b5e1d22d3a26cdf47e05ac35a5": {
+  "input_tokens": 918,
+  "output_tokens": 20,
+  "seconds": 3.788195,
+  "text": "{\"status\": \"answered\", \"value\": 11, \"unit\": \"bar\"}"
+ },
+ "8272c9c319ca126b006b7447a03ca4f0a10f599d68dac267666d5c3a4757de00": {
+  "input_tokens": 4286,
+  "output_tokens": 20,
+  "seconds": 2.654777166,
+  "text": "{\"status\": \"answered\", \"value\": 95, \"unit\": \"Nm\"}"
+ },
+ "827f7c5c34515aabb01cb429093f83c2e0c6b4067430d648a707fe3da2d8c656": {
+  "input_tokens": 568,
+  "output_tokens": 21,
+  "seconds": 2.482974,
+  "text": "{\"status\": \"answered\", \"value\": 250, \"unit\": \"h\"}"
+ },
+ "82ba308d8ab9a4943eee0e22e102a6fd06bf962e8ddaf4e78c746f22dcd8680d": {
+  "input_tokens": 3794,
+  "output_tokens": 22,
+  "seconds": 10.634860583,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "82c5caf32c9799a74b027c6e62d9e63527eca145b7181e03fb424adb21814dc8": {
+  "input_tokens": 3727,
+  "output_tokens": 22,
+  "seconds": 10.346155292,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "834fa1cbb509d503b47ff77f51c3eebe411c02da0abaf2c9aa06523ec5f80af8": {
+  "input_tokens": 957,
+  "output_tokens": 26,
+  "seconds": 3.768546917,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 110,\n\"unit\": \"Nm\"\n}"
+ },
+ "837dfba702208dd87f60365ab5878e67cb855c34475ef27c6beea0631be80259": {
+  "input_tokens": 568,
+  "output_tokens": 18,
+  "seconds": 2.648521916,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "83a0654adfe50fd1a12eee439c4d08f32cda073239d9ae30f513f952518ff7d9": {
+  "input_tokens": 928,
+  "output_tokens": 26,
+  "seconds": 3.724534042,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 250,\n\"unit\": \"h\"\n}"
+ },
+ "842d6d9f9a4a4ec5022e4cdd9879981c2acd3575768ea2357554e62438dd502b": {
+  "input_tokens": 3814,
+  "output_tokens": 21,
+  "seconds": 11.40842875,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "8499d577376466bb67bdf1146d0cdcd2581c6ea3f4eff470fa36a762eef77139": {
+  "input_tokens": 4331,
+  "output_tokens": 21,
+  "seconds": 12.0201725,
+  "text": "{\"status\": \"answered\", \"value\": 125, \"unit\": \"bar\"}"
+ },
+ "849b32d97e2385377c655c16a0dd3e37d6cc03cd75f75353c274e5f713bd125a": {
+  "input_tokens": 953,
+  "output_tokens": 26,
+  "seconds": 3.811747833,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 102,\n\"unit\": \"bar\"\n}"
+ },
+ "84e500dccceb4df06b3df6cb2fc7dd2e27dd2b192fa6e5b0862a3fec5c77897a": {
+  "input_tokens": 4343,
+  "output_tokens": 20,
+  "seconds": 13.199771666,
+  "text": "{\"status\": \"answered\", \"value\": 69, \"unit\": \"Nm\"}"
+ },
+ "86580739ea9479a5d73474fc14398411150888a443f4ff29506db2a1ccb0366e": {
+  "input_tokens": 2101,
+  "output_tokens": 21,
+  "seconds": 6.271065417,
+  "text": "{\"status\": \"answered\", \"value\": 110, \"unit\": \"Nm\"}"
+ },
+ "86d71a0eb89afb634ddac2c6576f220c69f55be73483e3e657d03fbbe1cc0b60": {
+  "input_tokens": 4031,
+  "output_tokens": 18,
+  "seconds": 10.94612375,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "87aa7f95d6903a0acba3dbc3b9dbe8ce81efd8a87bb68a1f1a0fdda1f177a550": {
+  "input_tokens": 568,
+  "output_tokens": 21,
+  "seconds": 2.595513458,
+  "text": "{\"status\": \"answered\", \"value\": 250, \"unit\": \"h\"}"
+ },
+ "885d357b4d0d732561737b287591a3ab3c161233392152acb2903f5a01b6a803": {
+  "input_tokens": 744,
+  "output_tokens": 27,
+  "seconds": 3.318885333,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 4000,\n\"unit\": \"h\"\n}"
+ },
+ "89317985d77cd388b27a78a4d4b921dd44bb43a1e232f03b53088f7ca66dce6e": {
+  "input_tokens": 4286,
+  "output_tokens": 25,
+  "seconds": 12.763494792,
+  "text": "{\"status\": \"answered\", \"value\": 76.7, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "8a0623288d85caf1c6aac3abda9e35b89abeed203235589977e6cb6d8418e457": {
+  "input_tokens": 786,
+  "output_tokens": 21,
+  "seconds": 3.062732458,
+  "text": "{\"status\": \"answered\", \"value\": 160, \"unit\": \"bar\"}"
+ },
+ "8b3b9509c13ee885a642dd571834c07bd34de1b574c9191544fc38c7188e4378": {
+  "input_tokens": 2023,
+  "output_tokens": 22,
+  "seconds": 8.509896916,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "8ceed6eefa30cbfd69774f4a37580936ebacd5d64b18c647d455faa691838317": {
+  "input_tokens": 4343,
+  "output_tokens": 20,
+  "seconds": 2.733710292,
+  "text": "{\"status\": \"answered\", \"value\": 69, \"unit\": \"Nm\"}"
+ },
+ "8e215e2e2b58fc98b1ef9cb61be098b9600498b7845d2c7f0f5d41c97363f15d": {
+  "input_tokens": 1142,
+  "output_tokens": 22,
+  "seconds": 5.028148042,
+  "text": "{\n\"status\": \"not_found\",\n\"value\": null,\n\"unit\": null\n}"
+ },
+ "8eaa118883c2b38399d3a073db735603bbad8f2358e1da4c78a94bdcae9e675c": {
+  "input_tokens": 3814,
+  "output_tokens": 21,
+  "seconds": 10.420712958,
+  "text": "{\"status\": \"answered\", \"value\": 200, \"unit\": \"h\"}"
+ },
+ "8ecc02ab15b0272413408f515016fed2e0e11a0a7aa1ec188e9ef7de903225b2": {
+  "input_tokens": 4266,
+  "output_tokens": 20,
+  "seconds": 11.941362708,
+  "text": "{\"status\": \"answered\", \"value\": 11, \"unit\": \"bar\"}"
+ },
+ "8ee2fb8b82a792e2994b101e84e27de0ca7102eec8de07dded4ae26e5597dbe2": {
+  "input_tokens": 3730,
+  "output_tokens": 21,
+  "seconds": 2.623664916,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "8f04d05d8cb8007fefb607feeed12bdbea84313448ad7a81da99dd41b25c168a": {
+  "input_tokens": 4265,
+  "output_tokens": 20,
+  "seconds": 3.057401084,
+  "text": "{\"status\": \"answered\", \"value\": 28, \"unit\": \"Nm\"}"
+ },
+ "8fbad46c8d6288244be8430e1b5af4aa45449059904f159f59ed4fc67972a5f9": {
+  "input_tokens": 4343,
+  "output_tokens": 25,
+  "seconds": 2.892651708,
+  "text": "{\"status\": \"answered\", \"value\": 87.8, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "90722ea0f5a37cad149669fb30ce8c3b1d422f238b444d97b97f6321265e72f7": {
+  "input_tokens": 4247,
+  "output_tokens": 20,
+  "seconds": 11.630348875,
+  "text": "{\"status\": \"answered\", \"value\": 16, \"unit\": \"bar\"}"
+ },
+ "910c0c983de1728f554cbac0fa8c0328790371a5a6b9f122eba49b0742687f18": {
+  "input_tokens": 597,
+  "output_tokens": 22,
+  "seconds": 3.554589667,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "936fbbf9da4fc247b40abb3806387b9b467c2f8a986f68d2dd6a2ae407a68529": {
+  "input_tokens": 786,
+  "output_tokens": 27,
+  "seconds": 3.54225775,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 2000,\n\"unit\": \"h\"\n}"
+ },
+ "937ed6a5e8bc98f20e881d0d5513d3c72b0b5e3ee488c3bf02f9733a88e6f6af": {
+  "input_tokens": 2097,
+  "output_tokens": 21,
+  "seconds": 6.669335791,
+  "text": "{\"status\": \"answered\", \"value\": 450, \"unit\": \"h\"}"
+ },
+ "939bdf3ada300663a662251b9350be94db40093a54c88519249f20fcdb2b05b3": {
+  "input_tokens": 2011,
+  "output_tokens": 20,
+  "seconds": 7.092554542,
+  "text": "{\"status\": \"answered\", \"value\": 10, \"unit\": \"bar\"}"
+ },
+ "952214fdcc8fdb1a6993e651969f6386c3b42625a5484301284b7465cde7a8a8": {
+  "input_tokens": 583,
+  "output_tokens": 21,
+  "seconds": 3.289055667,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "953f530185a1694d54c25347f36a74d3e0e204e71edf1c6ab9d4956618b31bd9": {
+  "input_tokens": 4327,
+  "output_tokens": 20,
+  "seconds": 2.713686041,
+  "text": "{\"status\": \"answered\", \"value\": 34, \"unit\": \"Nm\"}"
+ },
+ "960380bd09e78b65242b8ffe4f1a53727e4b8dd735e90862fc5f0ef1b04f6c9c": {
+  "input_tokens": 3820,
+  "output_tokens": 18,
+  "seconds": 10.055164083,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "96b01376ef306565c30b3a2d85eb01cbf2df8105397ae612be566a8976a8a9f4": {
+  "input_tokens": 1185,
+  "output_tokens": 18,
+  "seconds": 3.839462625,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "96b9d3fc1d4e95f7f9f28aaa71689c88139e2e55d446c74abff9f488f6e6e7db": {
+  "input_tokens": 568,
+  "output_tokens": 22,
+  "seconds": 3.319306875,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "96efcca2dc77adbed427622cb92ce0f7bc02ce1a37fe9437cb2cf42bf9132be3": {
+  "input_tokens": 597,
+  "output_tokens": 18,
+  "seconds": 2.557513375,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "972b37a009c3f6ca82c86032468d4be42e078564e9659525969ec94d6345a8a0": {
+  "input_tokens": 568,
+  "output_tokens": 21,
+  "seconds": 2.565197958,
+  "text": "{\"status\": \"answered\", \"value\": 250, \"unit\": \"h\"}"
+ },
+ "974163074619f198f2373acd02dfb66aa318ef1f537c9ceb5d8be3355b247618": {
+  "input_tokens": 932,
+  "output_tokens": 20,
+  "seconds": 3.552868625,
+  "text": "{\"status\": \"answered\", \"value\": 95, \"unit\": \"Nm\"}"
+ },
+ "97933ed1f25747bcf080a098439db1ea5ac494e59f761d3720f6ad006693b932": {
+  "input_tokens": 764,
+  "output_tokens": 26,
+  "seconds": 3.48013775,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 750,\n\"unit\": \"h\"\n}"
+ },
+ "99ca9d4ee82ffcd66f79d9d2b27cf59371d391b11afd34db089498bb68a6af04": {
+  "input_tokens": 4182,
+  "output_tokens": 21,
+  "seconds": 2.7286105,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "9a779d893b2735b03b4b04545b9c003d3fcf8809abd41af6ce6b7f3095485c92": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 10.5933365,
+  "text": "{\"status\": \"answered\", \"value\": 3000, \"unit\": \"h\"}"
+ },
+ "9bb75c449e167769ff937e47c1fce7e935c6610fdf1522afa0e30b9f0087d417": {
+  "input_tokens": 4286,
+  "output_tokens": 18,
+  "seconds": 2.500502583,
+  "text": "{\"status\": \"undetermined\", \"value\": null, \"unit\": null}"
+ },
+ "9c20229d4ce1668619e5357f15fa50478cd7a676e53d4ed20a09b31a39984a3e": {
+  "input_tokens": 4247,
+  "output_tokens": 20,
+  "seconds": 11.944542166,
+  "text": "{\"status\": \"answered\", \"value\": 11, \"unit\": \"bar\"}"
+ },
+ "9ca2c0cc1c6190d7f61029bb5e77fa4d9c869a39905cae2fed1203e59344099d": {
+  "input_tokens": 572,
+  "output_tokens": 20,
+  "seconds": 2.447367875,
+  "text": "{\"status\": \"answered\", \"value\": 95, \"unit\": \"Nm\"}"
+ },
+ "9dcd3416fed4b18f4793a8ccdd2a74679f7137521bf54b3f330146302718e42e": {
+  "input_tokens": 786,
+  "output_tokens": 21,
+  "seconds": 3.010425333,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "9dfbec41dbd56a58150de3024f9a63ba5aef2abe1fff7d1c690b19830e997596": {
+  "input_tokens": 3841,
+  "output_tokens": 21,
+  "seconds": 11.052102208,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "9f270850205964535d8a2ed00529d564214d7420bf36afebca8be872cb2c5f9f": {
+  "input_tokens": 4286,
+  "output_tokens": 25,
+  "seconds": 12.173307375,
+  "text": "{\"status\": \"answered\", \"value\": 76.7, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "a041bd37cf08150959e3f72aeab86fda690c678e6c89e165e9a787c34068feba": {
+  "input_tokens": 928,
+  "output_tokens": 25,
+  "seconds": 4.200174667,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 10,\n\"unit\": \"bar\"\n}"
+ },
+ "a127b89f56c1c5329bf6f464472e7d2dc40c73e0ccdbc1dedb4b96bcf182699b": {
+  "input_tokens": 3730,
+  "output_tokens": 21,
+  "seconds": 10.344426042,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "a17a894865d7e063479acb7b8c4ab90479000141d3b2c70de91f038b0cd5b737": {
+  "input_tokens": 4362,
+  "output_tokens": 21,
+  "seconds": 12.1333745,
+  "text": "{\"status\": \"answered\", \"value\": 190, \"unit\": \"bar\"}"
+ },
+ "a28f7f624aec2c11a5795a2e4746630e69f32efb4090fae61c5a9679953f7a68": {
+  "input_tokens": 4247,
+  "output_tokens": 20,
+  "seconds": 11.756044167,
+  "text": "{\"status\": \"answered\", \"value\": 16, \"unit\": \"bar\"}"
+ },
+ "a295e63c03389b9c61a812e1be30cbbdc232a4046cdff9df0c2b78fd6710a170": {
+  "input_tokens": 4000,
+  "output_tokens": 22,
+  "seconds": 11.339895292,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "a2ecb00cae473ec4a2ab5e593f6d1148c137453b9074c76c45cf2ee6e80f8373": {
+  "input_tokens": 744,
+  "output_tokens": 26,
+  "seconds": 3.314035125,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 250,\n\"unit\": \"h\"\n}"
+ },
+ "a2ed9ee122978182ff8f2f2fad974c01d364ba9ae885109c9d6879f898ea34f0": {
+  "input_tokens": 3727,
+  "output_tokens": 22,
+  "seconds": 11.17420775,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "a6be9cd2bf98429e17e37e3aac2a97349a62fa3d0870e081aa3f6adfc924c289": {
+  "input_tokens": 4284,
+  "output_tokens": 20,
+  "seconds": 12.004048709,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "a7ddd40c864bedf98be536eb2fddfc00e7aadb74607a98376d04397566301cd0": {
+  "input_tokens": 4284,
+  "output_tokens": 20,
+  "seconds": 11.958597542,
+  "text": "{\"status\": \"answered\", \"value\": 20, \"unit\": \"Nm\"}"
+ },
+ "a8c4f1e38bff9fbbc5a8579dfdcf0ee69975ad4500a9c26f126a7589e72e0942": {
+  "input_tokens": 583,
+  "output_tokens": 22,
+  "seconds": 2.556978042,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "a9631620fae7acbe6300dea8c701a80aeb1621fec928be97594e0d31211ac2da": {
+  "input_tokens": 944,
+  "output_tokens": 21,
+  "seconds": 3.472339417,
+  "text": "{\"status\": \"answered\", \"value\": 120, \"unit\": \"bar\"}"
+ },
+ "aa2f7ef8f5979c8660586b109614b10a53fc3d6e3583766be5d5fcfd34da475f": {
+  "input_tokens": 3968,
+  "output_tokens": 22,
+  "seconds": 10.984481291,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "aa533a62b77c3f57336ed829282c489f0a3fe8733e0ff70043ad41c76d64c295": {
+  "input_tokens": 4286,
+  "output_tokens": 25,
+  "seconds": 3.813788125,
+  "text": "{\"status\": \"answered\", \"value\": 76.7, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "aab13eab194ef01f90c34a9993ac6811410a628f776e7f69fb12c2f631e7f4a4": {
+  "input_tokens": 3794,
+  "output_tokens": 22,
+  "seconds": 2.65913,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "aadc774c5ef3309988b63d0fe3aacba5b6a0922ca47fbdc8cf1157790957dacf": {
+  "input_tokens": 957,
+  "output_tokens": 25,
+  "seconds": 3.841745459,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 69,\n\"unit\": \"Nm\"\n}"
+ },
+ "ab27c0599a634b28cb3e08d78f2b036bed4a154ece7581eeec787d0538b86883": {
+  "input_tokens": 2027,
+  "output_tokens": 25,
+  "seconds": 6.745233042,
+  "text": "{\"status\": \"answered\", \"value\": 76.7, \"unit\": \"lbf\u00b7ft\"}"
+ },
+ "ab675cfe08a27d43c35f90e08647a01c3bd333ac043811edb2ddd70621c8009a": {
+  "input_tokens": 3713,
+  "output_tokens": 18,
+  "seconds": 2.307276042,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "ac263459ed76f74b840a99e808bc3900cefb41bd6327bb6739165e6a6019bd83": {
+  "input_tokens": 989,
+  "output_tokens": 21,
+  "seconds": 3.618615916,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "ad3dde6e56706a1423c49fa65bb0b9f82b47183e9d1ab6953619f79baa4e9459": {
+  "input_tokens": 3794,
+  "output_tokens": 22,
+  "seconds": 10.791550625,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "ad7b13e1b790b329b3550cc09a6cb5cc4153af286467253d64ae449e36d5a2a4": {
+  "input_tokens": 953,
+  "output_tokens": 26,
+  "seconds": 4.384982583,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 750,\n\"unit\": \"h\"\n}"
+ },
+ "ae5eb39c3a6f91c56c779774e1c2adf65bb54a54048bbd6532b8b15694ce1c23": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.643456042,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "aeaac878f473ddd3023f00072dc9e1ccab2a1655f482942d96ca70381d789b0a": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 3.313110541,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "aec4f6bf4839cd37ba72faa5cedf4ecc5e2fd17ec60aa920929cf1043f6dbca8": {
+  "input_tokens": 917,
+  "output_tokens": 26,
+  "seconds": 2.956416083,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 250,\n\"unit\": \"h\"\n}"
+ },
+ "afe89683d4372b68f836dc83870660586f57e12d0e2b6b6eea6d9513a99a72dc": {
+  "input_tokens": 1179,
+  "output_tokens": 18,
+  "seconds": 4.062569209,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "b0c0637a6ca420c1ed82d6362edeae22969e903e7cd0b8826abd7d86bacb9f14": {
+  "input_tokens": 3921,
+  "output_tokens": 22,
+  "seconds": 11.049392625,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "b29936a82078879fc2b51070e68a032cfbb79c240645cdccaaad6c5a4dbb4144": {
+  "input_tokens": 583,
+  "output_tokens": 27,
+  "seconds": 3.456042541,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 3000,\n\"unit\": \"h\"\n}"
+ },
+ "b2d1e1b2b8a2e3e987fd0dc8ad47a52af709fbc915f820f3a27c65d00a0e7807": {
+  "input_tokens": 3977,
+  "output_tokens": 18,
+  "seconds": 11.499885959,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "b34c9f49027097bf4b3127834cf8ae72a4ca04b209877a8f47d17e27bea0ce88": {
+  "input_tokens": 4286,
+  "output_tokens": 20,
+  "seconds": 11.900961708,
+  "text": "{\"status\": \"answered\", \"value\": 95, \"unit\": \"Nm\"}"
+ },
+ "b404118919b2708c35c0d2c58acfaa76c6be113433093159fa601cc108081a5f": {
+  "input_tokens": 600,
+  "output_tokens": 20,
+  "seconds": 2.591628958,
+  "text": "{\"status\": \"answered\", \"value\": 30, \"unit\": \"Nm\"}"
+ },
+ "b4d9e0e364e9b3f8a7d961c62343a08bee29db78d6f08ab041726df23a71c154": {
+  "input_tokens": 3905,
+  "output_tokens": 21,
+  "seconds": 10.595991375,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "b5201cb0c675cd18e2a9b6361401b1532f12994c7fa62e9d12faac0e9d4e6b06": {
+  "input_tokens": 1133,
+  "output_tokens": 21,
+  "seconds": 3.980438292,
+  "text": "{\"status\": \"answered\", \"value\": 120, \"unit\": \"bar\"}"
+ },
+ "b5b1a2629abaedb26d09b83aeae1e18ca6726da03b1f9c3a51c292e6acbe524a": {
+  "input_tokens": 1101,
+  "output_tokens": 27,
+  "seconds": 3.046234375,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 4000,\n\"unit\": \"h\"\n}"
+ },
+ "b76ad26991546b8b401ff5ac1e8c232b562192b56ad3a89218a278a4892efcb5": {
+  "input_tokens": 786,
+  "output_tokens": 18,
+  "seconds": 3.987311708,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "b89dff3431d53d803881431c45b54a5d47bdbe7e969b4af40ea517eda0cc826c": {
+  "input_tokens": 4284,
+  "output_tokens": 20,
+  "seconds": 12.960371333,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "b8df33a095f29cad8c99f7b09d6389f56654efe442cfd4e69f0a242527ea9ef6": {
+  "input_tokens": 4256,
+  "output_tokens": 21,
+  "seconds": 11.877581042,
+  "text": "{\"status\": \"answered\", \"value\": 102, \"unit\": \"bar\"}"
+ },
+ "ba947f327902d191ff8aacfc5fa560fe8855f39bb68dc35f4e190365f4826e6a": {
+  "input_tokens": 4284,
+  "output_tokens": 20,
+  "seconds": 11.929885292,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "bae68dffe7fa88c74be4c353ea6a7a2f91db5d0ff842bb4f1beee6289934d828": {
+  "input_tokens": 4182,
+  "output_tokens": 21,
+  "seconds": 12.376026583,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "bae7e83d080dd376fc12ca0f4477aa9d20004e9e7787376f862312e2bc8ccd9b": {
+  "input_tokens": 4256,
+  "output_tokens": 20,
+  "seconds": 11.785927333,
+  "text": "{\"status\": \"answered\", \"value\": 90, \"unit\": \"bar\"}"
+ },
+ "bcc8b16b28e97d380bc8e1a7d9617d3981bcd114ae6da55e363a7885e7bb9da2": {
+  "input_tokens": 1912,
+  "output_tokens": 20,
+  "seconds": 6.048959,
+  "text": "{\"status\": \"answered\", \"value\": 69, \"unit\": \"Nm\"}"
+ },
+ "bd54a06f8b10673cff3f0962e61b71414d7a0b3e7a37a20ea14472cf5d05a18e": {
+  "input_tokens": 597,
+  "output_tokens": 22,
+  "seconds": 2.84516475,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "bdb9037e0589f536c8a1ff7cb8e69df02629d176467365ca55dab3afac8ed31a": {
+  "input_tokens": 2097,
+  "output_tokens": 22,
+  "seconds": 6.866794083,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "bdba719a63d39443ef3cf75dda4b359dfce2151af4c6342170848c5301882ee3": {
+  "input_tokens": 4246,
+  "output_tokens": 20,
+  "seconds": 12.025375209,
+  "text": "{\"status\": \"answered\", \"value\": 10, \"unit\": \"bar\"}"
+ },
+ "bdc8fcc358a2374655d98a93b33f579990e1b480366c23dfd5a2b70c0de6dd65": {
+  "input_tokens": 764,
+  "output_tokens": 27,
+  "seconds": 3.811320417,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 3000,\n\"unit\": \"h\"\n}"
+ },
+ "be239f30b3ee681d9f9415722bf62c113bc3f545ff1de9100ab10184dcaf9bf1": {
+  "input_tokens": 4331,
+  "output_tokens": 21,
+  "seconds": 12.016115625,
+  "text": "{\"status\": \"answered\", \"value\": 125, \"unit\": \"bar\"}"
+ },
+ "bf4c8c655c6c57bd4d9ce12d8b3212f0f024e2e280de938172341a280b93deb3": {
+  "input_tokens": 3841,
+  "output_tokens": 21,
+  "seconds": 11.035213917,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "bf8f1db9864848201cbcee45f79492d6f9e8c0c0d56523b22a739e02141969ce": {
+  "input_tokens": 3905,
+  "output_tokens": 21,
+  "seconds": 10.759322459,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "bfb724bf5954a448705236ed6317fc7243e08685975b7e955531cbb7d2d9bc9c": {
+  "input_tokens": 765,
+  "output_tokens": 21,
+  "seconds": 3.0892635,
+  "text": "{\"status\": \"answered\", \"value\": 120, \"unit\": \"bar\"}"
+ },
+ "c02fee03df50741f84212ddf200db35fb5dcbf27a3ae8686ca8f9937e0d78d4e": {
+  "input_tokens": 744,
+  "output_tokens": 26,
+  "seconds": 3.390950167,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 250,\n\"unit\": \"h\"\n}"
+ },
+ "c19744cc13a512742cebe8deeb0aa4157189548c47d15f7ca42319354a367409": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.732660917,
+  "text": "{\"status\": \"answered\", \"value\": 450, \"unit\": \"h\"}"
+ },
+ "c1c734ea3b3eb1c7df346eb540ddd04631c7b54fec897417a0f8f0d0e03e1389": {
+  "input_tokens": 4277,
+  "output_tokens": 20,
+  "seconds": 11.456991834,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ },
+ "c26eaa637b0fc28b8c40870e386ca64508431861aa4826594e79d683007d437d": {
+  "input_tokens": 4000,
+  "output_tokens": 22,
+  "seconds": 2.746063041,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "c28bfc40a2b1ce52f4ea0760dccd92d25f985e4039397c34b42c4c5474242900": {
+  "input_tokens": 4357,
+  "output_tokens": 21,
+  "seconds": 13.346394417,
+  "text": "{\"status\": \"answered\", \"value\": 181, \"unit\": \"bar\"}"
+ },
+ "c2dc20cde50177a7b8ca8f75d7a2c3532b69cc78b11592b785baf812ea16f46a": {
+  "input_tokens": 3921,
+  "output_tokens": 22,
+  "seconds": 11.091090708,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "c3747a58f348d8c9e8176a014545abff61dbe8d8f802af6f7a46b8cc213d03d9": {
+  "input_tokens": 2183,
+  "output_tokens": 21,
+  "seconds": 6.686962042,
+  "text": "{\"status\": \"answered\", \"value\": 160, \"unit\": \"bar\"}"
+ },
+ "c3b705ad2cf34611ba71a366cb8fe966b0201639e2c9340e35ac0b42c5a775df": {
+  "input_tokens": 976,
+  "output_tokens": 21,
+  "seconds": 3.369878375,
+  "text": "{\"status\": \"answered\", \"value\": 160, \"unit\": \"bar\"}"
+ },
+ "c3e5559a69867cba718b70768dbc09a0ae7c6fde8e78c0185f97fc5729b7916c": {
+  "input_tokens": 977,
+  "output_tokens": 21,
+  "seconds": 3.496027167,
+  "text": "{\"status\": \"answered\", \"value\": 185, \"unit\": \"bar\"}"
+ },
+ "c4689f0be8133f2b8bb9bb5fe31c17ef21455cb5ba32ab92ba6b7bd285d76a88": {
+  "input_tokens": 4343,
+  "output_tokens": 20,
+  "seconds": 2.787080333,
+  "text": "{\"status\": \"answered\", \"value\": 69, \"unit\": \"Nm\"}"
+ },
+ "c5dae2dc664816da96219aef14f7120fe8a3dda33a74fcfe845b5cc5a68beb04": {
+  "input_tokens": 1114,
+  "output_tokens": 20,
+  "seconds": 5.301198833,
+  "text": "{\"status\": \"answered\", \"value\": 11, \"unit\": \"bar\"}"
+ },
+ "c60fa691f8060757b7b04bc7adfa94d63f60a22788f4df733a262e7b367cf651": {
+  "input_tokens": 4011,
+  "output_tokens": 18,
+  "seconds": 11.441997708,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "c655db052eddbe03c0a9f2625ad4ff740e8a149ed2b13a0a5a81562038faf038": {
+  "input_tokens": 3968,
+  "output_tokens": 22,
+  "seconds": 11.035913333,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "c6bc98c684edb36504ca8f21a4fc64b6fec92224486029bca5183899aa35df23": {
+  "input_tokens": 1827,
+  "output_tokens": 21,
+  "seconds": 6.222910334,
+  "text": "{\"status\": \"answered\", \"value\": 150, \"unit\": \"h\"}"
+ },
+ "c6fe2bb1d56f7b5c2ea8407681d6104fd46f88c40da71b8462c26f5d01f2c8b1": {
+  "input_tokens": 4327,
+  "output_tokens": 20,
+  "seconds": 2.801587042,
+  "text": "{\"status\": \"answered\", \"value\": 34, \"unit\": \"Nm\"}"
+ },
+ "c70c4f406a88ea2bb1ab454ccb56eafed8fb7db55fabd776da6afd5ea08c2278": {
+  "input_tokens": 4389,
+  "output_tokens": 20,
+  "seconds": 11.925647583,
+  "text": "{\"status\": \"answered\", \"value\": 80, \"unit\": \"Nm\"}"
+ },
+ "c722cbf61f233ff72257b8f43c6b75f1948ed01dc166c265c26ee1916e56f019": {
+  "input_tokens": 1908,
+  "output_tokens": 18,
+  "seconds": 5.94433925,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "c7812f5cc8dcd3ef2decc9ad1f28c60a2b72d16e894ccec3eee7486f22c9006c": {
+  "input_tokens": 2181,
+  "output_tokens": 20,
+  "seconds": 6.559828666,
+  "text": "{\"status\": \"answered\", \"value\": 80, \"unit\": \"Nm\"}"
+ },
+ "c7ab57a339e5c0d3158e3865aaf99568e47c2b1422fd75165a7c80934bd5cb0b": {
+  "input_tokens": 4000,
+  "output_tokens": 22,
+  "seconds": 11.533318667,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "c837f438d51ac79f1fbd05ec969d944f8924a6fd031654544e131a4aa16c3b17": {
+  "input_tokens": 4247,
+  "output_tokens": 20,
+  "seconds": 2.531020125,
+  "text": "{\"status\": \"answered\", \"value\": 16, \"unit\": \"bar\"}"
+ },
+ "c87f65c7bc1ba87f54a1c306bdaa0224cb6927e371e71b4967bfd24855c1d78a": {
+  "input_tokens": 3968,
+  "output_tokens": 22,
+  "seconds": 2.700260875,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "c8afd68c34fe6075e596c1aaec0220eb294ef39fad152e182809191892d85ecc": {
+  "input_tokens": 3912,
+  "output_tokens": 18,
+  "seconds": 11.236249458,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "c8c9db089174849efd1ecab72777b2441abed8598a2ecf36bea62d11bf9953cb": {
+  "input_tokens": 4343,
+  "output_tokens": 20,
+  "seconds": 2.731767584,
+  "text": "{\"status\": \"answered\", \"value\": 62, \"unit\": \"Nm\"}"
+ },
+ "c937878187f7cd8eaf8e7608a4d933f0de447d2c5f7ff7dd309fcce8696e0033": {
+  "input_tokens": 979,
+  "output_tokens": 20,
+  "seconds": 3.490920125,
+  "text": "{\"status\": \"answered\", \"value\": 30, \"unit\": \"Nm\"}"
+ },
+ "c9450b52f3d6728826ad6f79ce50ea9978883f214004a83f622f914cc44d6078": {
+  "input_tokens": 4256,
+  "output_tokens": 21,
+  "seconds": 11.853189583,
+  "text": "{\"status\": \"answered\", \"value\": 102, \"unit\": \"bar\"}"
+ },
+ "cb2be07e17847a2d6da4ff211da6d105d0b2a49482cabda0af19c79a47f2927a": {
+  "input_tokens": 3905,
+  "output_tokens": 21,
+  "seconds": 10.804825625,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "ccaba1d934230865b16c27bbba86b905c5db8ae4d26886b0debc41170e367cfa": {
+  "input_tokens": 943,
+  "output_tokens": 18,
+  "seconds": 5.047663375,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "cd6d6d9a1228e4404b3e5adfadcd776b2d33aa48c9925c4d58e431985bc321ca": {
+  "input_tokens": 4011,
+  "output_tokens": 18,
+  "seconds": 11.028546375,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "ce582db3e696ea759d1e5b5fb095fae1c585204437c751e5a793749cf9caf1b1": {
+  "input_tokens": 4374,
+  "output_tokens": 20,
+  "seconds": 12.061645625,
+  "text": "{\"status\": \"answered\", \"value\": 52, \"unit\": \"Nm\"}"
+ },
+ "ce820cea29cd4b1109faa918740ade4f61b32a6544aae2f3112614f1aa7686d9": {
+  "input_tokens": 583,
+  "output_tokens": 27,
+  "seconds": 3.26573525,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 3000,\n\"unit\": \"h\"\n}"
+ },
+ "cea364768a84e8655d3a66384cc2fa046be2502625167df16c2602187b0ece35": {
+  "input_tokens": 583,
+  "output_tokens": 22,
+  "seconds": 4.933491584,
+  "text": "{\"status\": \"answered\", \"value\": 3000, \"unit\": \"h\"}"
+ },
+ "ceed27c16c71a993629bccb2d1bb6d4d84df8fea86e24c40ca1804900bfc82af": {
+  "input_tokens": 768,
+  "output_tokens": 26,
+  "seconds": 3.370819459,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 110,\n\"unit\": \"Nm\"\n}"
+ },
+ "cfe420d287e0f17928a435e08d10fcaa8c3c5919606765c825bf5527905eaf62": {
+  "input_tokens": 4000,
+  "output_tokens": 22,
+  "seconds": 11.297868167,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "d0f815269a5b438f966d577a22a8418aad5e3640c3826134201f459e4fc8d57e": {
+  "input_tokens": 954,
+  "output_tokens": 21,
+  "seconds": 3.350188584,
+  "text": "{\"status\": \"answered\", \"value\": 120, \"unit\": \"bar\"}"
+ },
+ "d2ebbaa70e1aa6b32211efa06f49a3ec1d8318e9cf4c8db92df8698b496141c3": {
+  "input_tokens": 597,
+  "output_tokens": 21,
+  "seconds": 2.562687417,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "d54edfc61b58d9a5b72cdfa537a4434635b97e698cfe0d13a8e8b357aaea98f1": {
+  "input_tokens": 583,
+  "output_tokens": 20,
+  "seconds": 2.972967625,
+  "text": "{\"status\": \"answered\", \"value\": 90, \"unit\": \"bar\"}"
+ },
+ "d5f4546c3a35a45e7ae1cfc02c0196ab63b80482d4a782da98980be2b96cdbe7": {
+  "input_tokens": 4246,
+  "output_tokens": 19,
+  "seconds": 11.601301459,
+  "text": "{\"status\": \"answered\", \"value\": 8, \"unit\": \"bar\"}"
+ },
+ "d64b12dc0fd7e4a40f4bfd6907cc46959c20428cad18b18c249f9f59c3eb6d53": {
+  "input_tokens": 3794,
+  "output_tokens": 18,
+  "seconds": 10.302307542,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "d679fcfdb371cb556d8cdf74f1a40838de67c52a9a6f2dc3a33fc4c7663699ff": {
+  "input_tokens": 4277,
+  "output_tokens": 20,
+  "seconds": 11.802131875,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ },
+ "d6cf03a1ac6b6b4e28ccb3d7b9ea1d559868cb15642c436fc40470d257f8b918": {
+  "input_tokens": 1908,
+  "output_tokens": 22,
+  "seconds": 6.733300041,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "d755f6b1da5fda00436a2d0d008a8cc89b10429c3688c1adf7341d04ffa1db6b": {
+  "input_tokens": 744,
+  "output_tokens": 27,
+  "seconds": 3.848718708,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 4000,\n\"unit\": \"h\"\n}"
+ },
+ "d8143c6dbe511a6cbf0ffd825e4a88bac134c014197abb4869d114c9f8f87015": {
+  "input_tokens": 4258,
+  "output_tokens": 20,
+  "seconds": 2.865488333,
+  "text": "{\"status\": \"answered\", \"value\": 28, \"unit\": \"Nm\"}"
+ },
+ "d8552ced77f066d077e22950aedd4933017330d6aead8d1ec52ccb27f3662a14": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.683903583,
+  "text": "{\"status\": \"answered\", \"value\": 450, \"unit\": \"h\"}"
+ },
+ "d8c1baae92f746fb5189c9a739c17d3ea9d43db5cb51dbbf42760ed425688bb7": {
+  "input_tokens": 765,
+  "output_tokens": 21,
+  "seconds": 3.381960958,
+  "text": "{\"status\": \"answered\", \"value\": 120, \"unit\": \"bar\"}"
+ },
+ "d8f1fb9830ae1df72d301ac10f85bf7a14bf8a7bd29e1dfa9460c4b2ba94863f": {
+  "input_tokens": 976,
+  "output_tokens": 21,
+  "seconds": 3.371562083,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "d985b077baec273a0d9cc08c190fddc633d2057bd60cb2b166f1a57a2d7d83d9": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 10.262228917,
+  "text": "{\"status\": \"answered\", \"value\": 3000, \"unit\": \"h\"}"
+ },
+ "d9ae5241b7ff5d428c50ad5ad2e18f70f8a53af0344f94d29e49e652f81aa7a8": {
+  "input_tokens": 4389,
+  "output_tokens": 20,
+  "seconds": 11.871198917,
+  "text": "{\"status\": \"answered\", \"value\": 80, \"unit\": \"Nm\"}"
+ },
+ "db35c3308a01c7dbe9421ee0ba7b02f1a16ffe00f44bfd5cc81dd6d8ba054887": {
+  "input_tokens": 4357,
+  "output_tokens": 21,
+  "seconds": 13.524174125,
+  "text": "{\"status\": \"answered\", \"value\": 181, \"unit\": \"bar\"}"
+ },
+ "dbb853263e8b756c71df18b686ef5ce1e06621db59e5ceaed8a285e8d48ef18a": {
+  "input_tokens": 597,
+  "output_tokens": 22,
+  "seconds": 3.313486875,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "dbec8ce5666f745da10e28d5e863379a7d77f26c8f9a0e2c62467d9695b0a957": {
+  "input_tokens": 3921,
+  "output_tokens": 22,
+  "seconds": 11.110932708,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "dd30636a1442cffbc06b473f68751c9ddb6911ed87c6dce58bb22f55798e814c": {
+  "input_tokens": 3794,
+  "output_tokens": 22,
+  "seconds": 10.309633375,
+  "text": "{\"status\": \"answered\", \"value\": 4000, \"unit\": \"h\"}"
+ },
+ "dd7a197a0625ae541062ac3604b83a6b6aa31aaf1beea97210805b034e250031": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 10.979004583,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "ddef13f358bc6756dd4a248596b648aa976b22932223d19751bad4bb554984aa": {
+  "input_tokens": 3841,
+  "output_tokens": 21,
+  "seconds": 10.712506458,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "ddf94f49f0ad60b5792582eb9227ad463089f7e50a2fffbb96edee75de9b27df": {
+  "input_tokens": 790,
+  "output_tokens": 25,
+  "seconds": 3.276532833,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 80,\n\"unit\": \"Nm\"\n}"
+ },
+ "df1ec222b93156288804a9912270aeab5162b19e180ca63a1148c9b840967543": {
+  "input_tokens": 4246,
+  "output_tokens": 20,
+  "seconds": 11.756850667,
+  "text": "{\"status\": \"answered\", \"value\": 10, \"unit\": \"bar\"}"
+ },
+ "df8ee62a3bef894e0e581910b0f39ad4cc90aad0376a183aebed2dbb1aaed794": {
+  "input_tokens": 2026,
+  "output_tokens": 20,
+  "seconds": 6.247872292,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "e0a2088106abf77881d42300883ef439582faee60a0c8ae46666bc8e09ccceb5": {
+  "input_tokens": 587,
+  "output_tokens": 20,
+  "seconds": 2.857043375,
+  "text": "{\"status\": \"answered\", \"value\": 62, \"unit\": \"Nm\"}"
+ },
+ "e2d4e7f5e5ac8052892b363d5bebedc2bc7a0d3d75741ae58003bc872f59bf70": {
+  "input_tokens": 4009,
+  "output_tokens": 22,
+  "seconds": 11.581940875,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "e3551d084063139c49de3cf41ff18b83bf772dd6d9211af14f08f4b7eb5f7a3c": {
+  "input_tokens": 2014,
+  "output_tokens": 20,
+  "seconds": 6.457070083,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "e3d83d159e1451e9506658ea4b4e5389dd7cd5d3f7de9f8fada16cc809a05e8b": {
+  "input_tokens": 4000,
+  "output_tokens": 22,
+  "seconds": 11.059115375,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "e405349fb88dcd845d9b9e797a11e360d1841b484f32e4f37fdecb8315fb3e09": {
+  "input_tokens": 3841,
+  "output_tokens": 21,
+  "seconds": 10.870958875,
+  "text": "{\"status\": \"answered\", \"value\": 400, \"unit\": \"h\"}"
+ },
+ "e48209389fdd00c1187f70e7391a886e1cf22fabb547dd7d4175992ffbdd09b9": {
+  "input_tokens": 4247,
+  "output_tokens": 20,
+  "seconds": 2.576140792,
+  "text": "{\"status\": \"answered\", \"value\": 11, \"unit\": \"bar\"}"
+ },
+ "e4fb7d755a8d1c5e34edc3bd22be678b7bcf000f2fee5b5e9267f15516076944": {
+  "input_tokens": 583,
+  "output_tokens": 22,
+  "seconds": 2.565513667,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "e5bf1f4503f0c9ecbead799e1bc71b259c05626c22afd1f3d2d5062b3482f6ba": {
+  "input_tokens": 1104,
+  "output_tokens": 20,
+  "seconds": 4.284518792,
+  "text": "{\"status\": \"answered\", \"value\": 20, \"unit\": \"Nm\"}"
+ },
+ "e7f2b8a0b4a953db06137d8d631c632cca88a5b6b845499f623c71640599c439": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 10.781493291,
+  "text": "{\"status\": \"answered\", \"value\": 600, \"unit\": \"h\"}"
+ },
+ "e84bc77df74aa9acba70905fa1c790f773026d197b2362e0fe399e538a6ed519": {
+  "input_tokens": 790,
+  "output_tokens": 25,
+  "seconds": 3.296200292,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 80,\n\"unit\": \"Nm\"\n}"
+ },
+ "e94bdb5828ca2218264c46b1748a25009b13ad53868643139070317aee478a13": {
+  "input_tokens": 4331,
+  "output_tokens": 21,
+  "seconds": 2.647614209,
+  "text": "{\"status\": \"answered\", \"value\": 125, \"unit\": \"bar\"}"
+ },
+ "e9a63d2240da6c55013c53e3e028d2a4a5da100800f3aae2a133fe740f6b7f02": {
+  "input_tokens": 1132,
+  "output_tokens": 21,
+  "seconds": 4.074161833,
+  "text": "{\"status\": \"answered\", \"value\": 102, \"unit\": \"bar\"}"
+ },
+ "e9f7e4bff29113c9a0c0575517e6cb85e0811a1b10422b02cc475f74f7228eff": {
+  "input_tokens": 4263,
+  "output_tokens": 20,
+  "seconds": 12.027949417,
+  "text": "{\"status\": \"answered\", \"value\": 34, \"unit\": \"Nm\"}"
+ },
+ "ea49046976faa5e3ae99d5ab9575cb9713b4f9537410ef38394acbba04f7354d": {
+  "input_tokens": 4182,
+  "output_tokens": 21,
+  "seconds": 12.125955125,
+  "text": "{\"status\": \"answered\", \"value\": 750, \"unit\": \"h\"}"
+ },
+ "ea6982a88cd2fc1f2763b4ab096173121977406ef6c8507acca971eb16eaa5d8": {
+  "input_tokens": 1185,
+  "output_tokens": 22,
+  "seconds": 4.058851083,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "eaec453482db1a359d52b68d84ba7bd8aeaec7cf61761aedce23df25a504f8cb": {
+  "input_tokens": 4031,
+  "output_tokens": 18,
+  "seconds": 10.740716167,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "eaef2a072bf9cb5df0e67fab5613c29876fa40aea297ed334b0aec63e32b5c7b": {
+  "input_tokens": 1179,
+  "output_tokens": 21,
+  "seconds": 4.120970333,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "eba4a0f37007b8cce5a81bd13e48520fb23d6a3d573fbdc90fdcf6640d2fdac5": {
+  "input_tokens": 1142,
+  "output_tokens": 26,
+  "seconds": 4.356915917,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 750,\n\"unit\": \"h\"\n}"
+ },
+ "ebe60b72c01dc9e8eaddd7b6ab0b3fdc27840d8188d9e38d5920bc5be50d657f": {
+  "input_tokens": 786,
+  "output_tokens": 21,
+  "seconds": 3.299926542,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "ed8cd8518c3ccf30164c1a4ce86043e9abf99c0ac1f5a4ef585973e19600591c": {
+  "input_tokens": 946,
+  "output_tokens": 20,
+  "seconds": 3.375479167,
+  "text": "{\"status\": \"answered\", \"value\": 24, \"unit\": \"Nm\"}"
+ },
+ "ee3ecc452bc5d33147714773ca762769878d6510af04aef4b46069cb2c65ff51": {
+  "input_tokens": 928,
+  "output_tokens": 18,
+  "seconds": 4.237797167,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "eecced346966d3ae8a6c2507a613733507faa559bb13039e8dd3cf53ff2ab9c7": {
+  "input_tokens": 768,
+  "output_tokens": 25,
+  "seconds": 3.558569042,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 69,\n\"unit\": \"Nm\"\n}"
+ },
+ "f0b8095bf231fd087e4e76da105d2d1ecb9da5cf4888caec0c53ca2cc74c7f32": {
+  "input_tokens": 597,
+  "output_tokens": 21,
+  "seconds": 2.416275708,
+  "text": "{\"status\": \"answered\", \"value\": 160, \"unit\": \"bar\"}"
+ },
+ "f0d1f98754d965b2ce5026549924553b328408d0a1c5a7e0d1db48be4971ea76": {
+  "input_tokens": 1101,
+  "output_tokens": 26,
+  "seconds": 4.385879,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 250,\n\"unit\": \"h\"\n}"
+ },
+ "f129f7e09eb506444d2783ef505693b4b4ff519634cd8cf716a02ed5f9d769e7": {
+  "input_tokens": 744,
+  "output_tokens": 19,
+  "seconds": 3.043402166,
+  "text": "{\"status\": \"answered\", \"value\": 8, \"unit\": \"bar\"}"
+ },
+ "f2137b298ddf586b7c3c8f9beb1556d862f891b903aa966dc8da1a76f0866c7a": {
+  "input_tokens": 4011,
+  "output_tokens": 18,
+  "seconds": 11.083324,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "f2aa9e50427dfc8caf4f7d9a0d66cf05312b8a7466aeb41eedc105e3c4d5c91a": {
+  "input_tokens": 3798,
+  "output_tokens": 21,
+  "seconds": 11.172290334,
+  "text": "{\"status\": \"answered\", \"value\": 600, \"unit\": \"h\"}"
+ },
+ "f3258c37e4160631cdde16c032c465c0550fa6b48d0e9c34044ac8898d856658": {
+  "input_tokens": 4258,
+  "output_tokens": 20,
+  "seconds": 2.821744208,
+  "text": "{\"status\": \"answered\", \"value\": 28, \"unit\": \"Nm\"}"
+ },
+ "f32b2c0a00b7ebb18bc304b06b4f932f592aeb93d5d2b486f8452424b4b604b8": {
+  "input_tokens": 3794,
+  "output_tokens": 22,
+  "seconds": 10.399772792,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "f3482154e37c66b4d7159279ea85ce201308af893330d388d29b8e1420a02a26": {
+  "input_tokens": 3713,
+  "output_tokens": 22,
+  "seconds": 3.4299345,
+  "text": "{\"status\": \"answered\", \"value\": 1500, \"unit\": \"h\"}"
+ },
+ "f3cbf7cd1e43ad8943376fb02bcf2ab6699d6c721da70cbc9457861d2fc7ac71": {
+  "input_tokens": 4277,
+  "output_tokens": 20,
+  "seconds": 12.076075166,
+  "text": "{\"status\": \"answered\", \"value\": 38, \"unit\": \"Nm\"}"
+ },
+ "f42d6916026c8a20d043a08da1c8cfc74db84a735f57dcd37ec62341ad371bdd": {
+  "input_tokens": 976,
+  "output_tokens": 21,
+  "seconds": 3.527618458,
+  "text": "{\"status\": \"answered\", \"value\": 500, \"unit\": \"h\"}"
+ },
+ "f512ad210c086beb6a6a226939a5ecd4509b2583def3546883ca009766ba3313": {
+  "input_tokens": 748,
+  "output_tokens": 20,
+  "seconds": 2.953253875,
+  "text": "{\"status\": \"answered\", \"value\": 95, \"unit\": \"Nm\"}"
+ },
+ "f53a773bb663ff2dee18877831d0fc74cc098d52cccdab62d76f5d2d1b0c8b35": {
+  "input_tokens": 917,
+  "output_tokens": 27,
+  "seconds": 2.831851458,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 4000,\n\"unit\": \"h\"\n}"
+ },
+ "f53b4e71d65a1d0e6d58beefbfada6bd84671784bb3f8bf6be5a811d6b811b0b": {
+  "input_tokens": 786,
+  "output_tokens": 27,
+  "seconds": 3.443617625,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 2000,\n\"unit\": \"h\"\n}"
+ },
+ "f730ec660839a6311443d6435f0f72de174a401516898a6e663e676c1759639f": {
+  "input_tokens": 3820,
+  "output_tokens": 18,
+  "seconds": 10.187917834,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "f84d16173ef54b58c2d0f810371573024662410d4d061a9a647cbf4343ca3870": {
+  "input_tokens": 4246,
+  "output_tokens": 19,
+  "seconds": 12.15420825,
+  "text": "{\"status\": \"answered\", \"value\": 8, \"unit\": \"bar\"}"
+ },
+ "f858c84602438b57d7914e3f7a9965bc851a3f240ac7bb172ff3e3a273022ad4": {
+  "input_tokens": 4357,
+  "output_tokens": 21,
+  "seconds": 13.109088083,
+  "text": "{\"status\": \"answered\", \"value\": 181, \"unit\": \"bar\"}"
+ },
+ "f8f91d4763b93a50d83b24f876c8501bf20f5797bcb46a77cb43d15e44715077": {
+  "input_tokens": 947,
+  "output_tokens": 26,
+  "seconds": 3.651475084,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 110,\n\"unit\": \"Nm\"\n}"
+ },
+ "fafc9bc25fbe3d9878feed869424d12d459c6aa4e2ec11c06ee98ae62a9cddf0": {
+  "input_tokens": 568,
+  "output_tokens": 19,
+  "seconds": 2.497875708,
+  "text": "{\"status\": \"answered\", \"value\": 8, \"unit\": \"bar\"}"
+ },
+ "fb46a9df559418177b5f7597da2e62dc9f707296c3c2261d88847d5bfe8b1f87": {
+  "input_tokens": 587,
+  "output_tokens": 20,
+  "seconds": 3.083955125,
+  "text": "{\"status\": \"answered\", \"value\": 62, \"unit\": \"Nm\"}"
+ },
+ "fbbba1042450e5a6651d872f48277a4b6ab353aef439d5223dda952ca0102d71": {
+  "input_tokens": 4328,
+  "output_tokens": 21,
+  "seconds": 12.071751583,
+  "text": "{\"status\": \"answered\", \"value\": 185, \"unit\": \"bar\"}"
+ },
+ "fc4871944c15fae66b3da3b02de825ad673fcf947140c34512f3dae4166856ca": {
+  "input_tokens": 3905,
+  "output_tokens": 21,
+  "seconds": 10.644300333,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "fc5c4acc474aa833aebb0011bda709114e72e97d4b775f28a97d9bc13cdedebd": {
+  "input_tokens": 786,
+  "output_tokens": 22,
+  "seconds": 3.068334708,
+  "text": "{\"status\": \"answered\", \"value\": 1000, \"unit\": \"h\"}"
+ },
+ "fdf634c751dc7ffe7c75c8ade8c178eff383dd9f6b05f02ac57090e89c88e51e": {
+  "input_tokens": 2177,
+  "output_tokens": 21,
+  "seconds": 6.685476209,
+  "text": "{\"status\": \"answered\", \"value\": 300, \"unit\": \"h\"}"
+ },
+ "fdfd9bd2553f8ec2b8f599be0eb32af89a157e930ad0727e624420fa0005a3c2": {
+  "input_tokens": 4011,
+  "output_tokens": 18,
+  "seconds": 11.090486583,
+  "text": "{\"status\": \"not_found\", \"value\": null, \"unit\": null}"
+ },
+ "fe024c8c80346dae6bbe6737bd8a6a2d20efdd0d563461660bc0d6524521ebcc": {
+  "input_tokens": 4000,
+  "output_tokens": 22,
+  "seconds": 2.643429709,
+  "text": "{\"status\": \"answered\", \"value\": 2000, \"unit\": \"h\"}"
+ },
+ "fe0c0e856633ec3dcd6107f996365f3b5b91833a3173c39de5c0f4aeb13ccfa2": {
+  "input_tokens": 920,
+  "output_tokens": 20,
+  "seconds": 3.316371834,
+  "text": "{\"status\": \"answered\", \"value\": 20, \"unit\": \"Nm\"}"
+ },
+ "fe5ecec85e161a5c8dbce329706224d7f836443d82335534dd886c6dadd21c79": {
+  "input_tokens": 601,
+  "output_tokens": 20,
+  "seconds": 2.703837459,
+  "text": "{\"status\": \"answered\", \"value\": 80, \"unit\": \"Nm\"}"
+ },
+ "feddf559d725c8068bc26aaa9dda768bbc3a3f3998eb75bf3e63e247decf8305": {
+  "input_tokens": 789,
+  "output_tokens": 20,
+  "seconds": 2.920676459,
+  "text": "{\"status\": \"answered\", \"value\": 30, \"unit\": \"Nm\"}"
+ },
+ "ff7c2e4bf0bbde91a85dff9fe064ee6b1feb9e82a36546a7488f206d8a478f0b": {
+  "input_tokens": 790,
+  "output_tokens": 25,
+  "seconds": 3.236675042,
+  "text": "{\n\"status\": \"answered\",\n\"value\": 52,\n\"unit\": \"Nm\"\n}"
+ },
+ "fff566bffcdea476b8389840b071827c62dd50aa972d1ed34796af95eca67638": {
+  "input_tokens": 4277,
+  "output_tokens": 20,
+  "seconds": 11.346243791,
+  "text": "{\"status\": \"answered\", \"value\": 45, \"unit\": \"Nm\"}"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "machine": "arm64 Darwin",
+ "build": [
+  {
+   "name": "read PDFs",
+   "seconds": 0.20467741694301367,
+   "tokens": 0,
+   "cost": 0
+  },
+  {
+   "name": "link statements",
+   "seconds": 0.00019995798356831074,
+   "tokens": 0,
+   "cost": 0
+  }
+ ],
+ "questions": {
+  "VH-200": [
+   "What is the tightening torque of the cylinder head bolts on the Veltrun VH-200 hydraulic press?",
+   "What is the tightening torque of the motor mount bolts on the Veltrun VH-200 hydraulic press?",
+   "What is the tightening torque of the drain plug on the Veltrun VH-200 hydraulic press?",
+   "What is the nominal operating pressure on the Veltrun VH-200 hydraulic press?",
+   "What is the relief valve opening pressure on the Veltrun VH-200 hydraulic press?",
+   "What is the oil change interval on the Veltrun VH-200 hydraulic press?",
+   "What is the filter replacement interval on the Veltrun VH-200 hydraulic press?",
+   "What is the seal inspection interval on the Veltrun VH-200 hydraulic press?",
+   "What is the coolant flush interval on the Veltrun VH-200 hydraulic press?"
+  ],
+  "TC-40": [
+   "What is the tightening torque of the cylinder head bolts on the Tessivar TC-40 conveyor drive?",
+   "What is the tightening torque of the motor mount bolts on the Tessivar TC-40 conveyor drive?",
+   "What is the tightening torque of the drain plug on the Tessivar TC-40 conveyor drive?",
+   "What is the nominal operating pressure on the Tessivar TC-40 conveyor drive?",
+   "What is the relief valve opening pressure on the Tessivar TC-40 conveyor drive?",
+   "What is the oil change interval on the Tessivar TC-40 conveyor drive?",
+   "What is the filter replacement interval on the Tessivar TC-40 conveyor drive?",
+   "What is the seal inspection interval on the Tessivar TC-40 conveyor drive?",
+   "What is the coolant flush interval on the Tessivar TC-40 conveyor drive?"
+  ],
+  "OA-7": [
+   "What is the tightening torque of the cylinder head bolts on the Ombrel OA-7 air compressor?",
+   "What is the tightening torque of the motor mount bolts on the Ombrel OA-7 air compressor?",
+   "What is the tightening torque of the drain plug on the Ombrel OA-7 air compressor?",
+   "What is the nominal operating pressure on the Ombrel OA-7 air compressor?",
+   "What is the relief valve opening pressure on the Ombrel OA-7 air compressor?",
+   "What is the oil change interval on the Ombrel OA-7 air compressor?",
+   "What is the filter replacement interval on the Ombrel OA-7 air compressor?",
+   "What is the seal inspection interval on the Ombrel OA-7 air compressor?",
+   "What is the coolant flush interval on the Ombrel OA-7 air compressor?"
+  ]
+ },
+ "find_seconds": {
+  "What is the tightening torque of the cylinder head bolts on the Veltrun VH-200 hydraulic press?": 0.00808562501333654,
+  "What is the tightening torque of the motor mount bolts on the Veltrun VH-200 hydraulic press?": 0.007277833065018058,
+  "What is the tightening torque of the drain plug on the Veltrun VH-200 hydraulic press?": 0.007335666799917817,
+  "What is the nominal operating pressure on the Veltrun VH-200 hydraulic press?": 0.007133416831493378,
+  "What is the relief valve opening pressure on the Veltrun VH-200 hydraulic press?": 0.007258999859914184,
+  "What is the oil change interval on the Veltrun VH-200 hydraulic press?": 0.007499250117689371,
+  "What is the filter replacement interval on the Veltrun VH-200 hydraulic press?": 0.007184042129665613,
+  "What is the seal inspection interval on the Veltrun VH-200 hydraulic press?": 0.007918417220935225,
+  "What is the coolant flush interval on the Veltrun VH-200 hydraulic press?": 0.008362459018826485,
+  "What is the tightening torque of the cylinder head bolts on the Tessivar TC-40 conveyor drive?": 0.008833457948639989,
+  "What is the tightening torque of the motor mount bolts on the Tessivar TC-40 conveyor drive?": 0.009460749803110957,
+  "What is the tightening torque of the drain plug on the Tessivar TC-40 conveyor drive?": 0.009873749921098351,
+  "What is the nominal operating pressure on the Tessivar TC-40 conveyor drive?": 0.009921374963596463,
+  "What is the relief valve opening pressure on the Tessivar TC-40 conveyor drive?": 0.009987999917939305,
+  "What is the oil change interval on the Tessivar TC-40 conveyor drive?": 0.00891337520442903,
+  "What is the filter replacement interval on the Tessivar TC-40 conveyor drive?": 0.008579500019550323,
+  "What is the seal inspection interval on the Tessivar TC-40 conveyor drive?": 0.00931633310392499,
+  "What is the coolant flush interval on the Tessivar TC-40 conveyor drive?": 0.01131866592913866,
+  "What is the tightening torque of the cylinder head bolts on the Ombrel OA-7 air compressor?": 0.010410208022221923,
+  "What is the tightening torque of the motor mount bolts on the Ombrel OA-7 air compressor?": 0.01018641609698534,
+  "What is the tightening torque of the drain plug on the Ombrel OA-7 air compressor?": 0.00996729196049273,
+  "What is the nominal operating pressure on the Ombrel OA-7 air compressor?": 0.009098707931116223,
+  "What is the relief valve opening pressure on the Ombrel OA-7 air compressor?": 0.00891737500205636,
+  "What is the oil change interval on the Ombrel OA-7 air compressor?": 0.008792874868959188,
+  "What is the filter replacement interval on the Ombrel OA-7 air compressor?": 0.008985999971628189,
+  "What is the seal inspection interval on the Ombrel OA-7 air compressor?": 0.044781917007640004,
+  "What is the coolant flush interval on the Ombrel OA-7 air compressor?": 0.012079291045665741
+ }
+}

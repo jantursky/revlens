@@ -1,0 +1,1794 @@
+{
+ "documents": [
+  {
+   "id": "MM-OA7-A",
+   "revision": "A",
+   "model": "OA-7",
+   "issued": "2024-01-15",
+   "effective": "2024-01-15",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": true
+  },
+  {
+   "id": "MM-OA7-B",
+   "revision": "B",
+   "model": "OA-7",
+   "issued": "2025-08-01",
+   "effective": "2025-08-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [
+    "MM-OA7-A",
+    "SB-OA7-01"
+   ],
+   "is_manual": true
+  },
+  {
+   "id": "MM-TC40-A",
+   "revision": "A",
+   "model": "TC-40",
+   "issued": "2024-01-15",
+   "effective": "2024-01-15",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": true
+  },
+  {
+   "id": "MM-TC40-B",
+   "revision": "B",
+   "model": "TC-40",
+   "issued": "2025-08-01",
+   "effective": "2025-08-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [
+    "MM-TC40-A",
+    "SB-TC40-01"
+   ],
+   "is_manual": true
+  },
+  {
+   "id": "MM-VH200-A",
+   "revision": "A",
+   "model": "VH-200",
+   "issued": "2024-01-15",
+   "effective": "2024-01-15",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": true
+  },
+  {
+   "id": "MM-VH200-B",
+   "revision": "B",
+   "model": "VH-200",
+   "issued": "2025-08-01",
+   "effective": "2025-08-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [
+    "MM-VH200-A",
+    "SB-VH200-01"
+   ],
+   "is_manual": true
+  },
+  {
+   "id": "SB-OA7-01",
+   "revision": "1",
+   "model": "OA-7",
+   "issued": "2024-06-01",
+   "effective": "2024-06-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-OA7-02",
+   "revision": "1",
+   "model": "OA-7",
+   "issued": "2024-09-01",
+   "effective": "2024-09-01",
+   "serial_from": 6000,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-OA7-03",
+   "revision": "1",
+   "model": "OA-7",
+   "issued": "2025-02-01",
+   "effective": "2025-02-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-OA7-04",
+   "revision": "1",
+   "model": "OA-7",
+   "issued": "2025-05-01",
+   "effective": "2025-05-01",
+   "serial_from": null,
+   "serial_to": 5299,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-OA7-05",
+   "revision": "1",
+   "model": "OA-7",
+   "issued": "2025-10-01",
+   "effective": "2025-10-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-OA7-06",
+   "revision": "1",
+   "model": "OA-7",
+   "issued": "2025-11-01",
+   "effective": "2025-11-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-OA7-07",
+   "revision": "1",
+   "model": "OA-7",
+   "issued": "2026-01-10",
+   "effective": null,
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-TC40-01",
+   "revision": "1",
+   "model": "TC-40",
+   "issued": "2024-06-01",
+   "effective": "2024-06-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-TC40-02",
+   "revision": "1",
+   "model": "TC-40",
+   "issued": "2024-09-01",
+   "effective": "2024-09-01",
+   "serial_from": 800,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-TC40-03",
+   "revision": "1",
+   "model": "TC-40",
+   "issued": "2025-02-01",
+   "effective": "2025-02-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-TC40-04",
+   "revision": "1",
+   "model": "TC-40",
+   "issued": "2025-05-01",
+   "effective": "2025-05-01",
+   "serial_from": null,
+   "serial_to": 399,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-TC40-05",
+   "revision": "1",
+   "model": "TC-40",
+   "issued": "2025-10-01",
+   "effective": "2025-10-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-TC40-06",
+   "revision": "1",
+   "model": "TC-40",
+   "issued": "2025-11-01",
+   "effective": "2025-11-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-TC40-07",
+   "revision": "1",
+   "model": "TC-40",
+   "issued": "2026-01-10",
+   "effective": "2026-01-10",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "units fitted with the revised seal carrier",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-VH200-01",
+   "revision": "1",
+   "model": "VH-200",
+   "issued": "2024-06-01",
+   "effective": "2024-06-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-VH200-02",
+   "revision": "1",
+   "model": "VH-200",
+   "issued": "2024-09-01",
+   "effective": "2024-09-01",
+   "serial_from": 3000,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-VH200-03",
+   "revision": "1",
+   "model": "VH-200",
+   "issued": "2025-02-01",
+   "effective": "2025-02-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-VH200-04",
+   "revision": "1",
+   "model": "VH-200",
+   "issued": "2025-05-01",
+   "effective": "2025-05-01",
+   "serial_from": null,
+   "serial_to": 1999,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-VH200-05",
+   "revision": "1",
+   "model": "VH-200",
+   "issued": "2025-10-01",
+   "effective": "2025-10-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-VH200-06",
+   "revision": "1",
+   "model": "VH-200",
+   "issued": "2025-11-01",
+   "effective": "2025-11-01",
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  },
+  {
+   "id": "SB-VH200-07",
+   "revision": "1",
+   "model": "VH-200",
+   "issued": "2026-01-10",
+   "effective": null,
+   "serial_from": null,
+   "serial_to": null,
+   "serial_note": "",
+   "supersedes": [],
+   "is_manual": false
+  }
+ ],
+ "items": [
+  {
+   "model": "OA-7",
+   "label": "Tightening torques cylinder head bolts",
+   "statements": [
+    {
+     "document": "MM-OA7-A",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 38,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      217.05,
+      248.0
+     ],
+     "quote": "cylinder head bolts 38 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-OA7-B",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 45,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      242.0,
+      217.05,
+      260.0
+     ],
+     "quote": "cylinder head bolts 45 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-OA7-01",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 45,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      217.05,
+      248.0
+     ],
+     "quote": "cylinder head bolts 45 Nm",
+     "replaces_clause": "5.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "OA-7",
+   "label": "Tightening torques motor mount bolts",
+   "statements": [
+    {
+     "document": "MM-OA7-A",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 95,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      248.0,
+      217.05,
+      266.0
+     ],
+     "quote": "motor mount bolts 95 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-OA7-B",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 95,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      260.0,
+      217.05,
+      278.0
+     ],
+     "quote": "motor mount bolts 95 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-OA7-04",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 76.7,
+      "unit": "lbf\u00b7ft"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      223.17,
+      248.0
+     ],
+     "quote": "motor mount bolts 76.7 lbf\u00b7ft",
+     "replaces_clause": "5.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "OA-7",
+   "label": "Tightening torques drain plug",
+   "statements": [
+    {
+     "document": "MM-OA7-A",
+     "clause": "5.1",
+     "subject": "Tightening torques drain plug",
+     "quantity": {
+      "value": 20,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      266.0,
+      217.05,
+      284.0
+     ],
+     "quote": "drain plug 20 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-OA7-B",
+     "clause": "5.1",
+     "subject": "Tightening torques drain plug",
+     "quantity": {
+      "value": 24,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      278.0,
+      217.05,
+      296.0
+     ],
+     "quote": "drain plug 24 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "OA-7",
+   "label": "Nominal operating pressure",
+   "statements": [
+    {
+     "document": "MM-OA7-A",
+     "clause": "6.1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 8,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      334.07000000000005,
+      358.68,
+      344.07000000000005
+     ],
+     "quote": "For the nominal operating pressure, the required figure is 8 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-OA7-B",
+     "clause": "6.1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 8,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      346.07000000000005,
+      358.68,
+      356.07000000000005
+     ],
+     "quote": "For the nominal operating pressure, the required figure is 8 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-OA7-02",
+     "clause": "1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 10,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      263.08000000000004,
+      224.07000000000005
+     ],
+     "quote": "The nominal operating pressure is 10 bar.",
+     "replaces_clause": "6.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "OA-7",
+   "label": "Relief valve opening pressure",
+   "statements": [
+    {
+     "document": "MM-OA7-A",
+     "clause": "6.2",
+     "subject": "Relief valve opening pressure",
+     "quantity": {
+      "value": 11,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      382.07000000000005,
+      269.75000000000006,
+      392.07000000000005
+     ],
+     "quote": "The relief valve opening pressure is 11 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-OA7-B",
+     "clause": "6.2",
+     "subject": "Relief valve opening pressure",
+     "quantity": {
+      "value": 16,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      394.07000000000005,
+      269.75000000000006,
+      404.07000000000005
+     ],
+     "quote": "The relief valve opening pressure is 16 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "OA-7",
+   "label": "Oil change interval",
+   "statements": [
+    {
+     "document": "MM-OA7-A",
+     "clause": "7.1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 2000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      430.07000000000005,
+      240.32000000000002,
+      440.07000000000005
+     ],
+     "quote": "Set the oil change interval to 2000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-OA7-B",
+     "clause": "7.1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 2000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      442.07000000000005,
+      240.32000000000002,
+      452.07000000000005
+     ],
+     "quote": "Set the oil change interval to 2000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-OA7-03",
+     "clause": "1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 1500,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      224.74,
+      224.07000000000005
+     ],
+     "quote": "The oil change interval is 1500 h.",
+     "replaces_clause": "7.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "OA-7",
+   "label": "Filter replacement interval",
+   "statements": [
+    {
+     "document": "MM-OA7-A",
+     "clause": "7.2",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 250,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      478.07000000000005,
+      351.45000000000005,
+      488.07000000000005
+     ],
+     "quote": "For the filter replacement interval, the required figure is 250 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-OA7-B",
+     "clause": "7.2",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 250,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      490.07000000000005,
+      351.45000000000005,
+      500.07000000000005
+     ],
+     "quote": "For the filter replacement interval, the required figure is 250 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-OA7-05",
+     "clause": "1",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 200,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      250.29000000000002,
+      224.07000000000005
+     ],
+     "quote": "The filter replacement interval is 200 h.",
+     "replaces_clause": "7.2",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-OA7-06",
+     "clause": "1",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 150,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      250.29000000000002,
+      224.07000000000005
+     ],
+     "quote": "The filter replacement interval is 150 h.",
+     "replaces_clause": "7.2",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "OA-7",
+   "label": "Seal inspection interval",
+   "statements": [
+    {
+     "document": "MM-OA7-A",
+     "clause": "7.3",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 4000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      526.07,
+      245.30000000000004,
+      536.07
+     ],
+     "quote": "The seal inspection interval is 4000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-OA7-B",
+     "clause": "7.3",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 4000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      538.07,
+      245.30000000000004,
+      548.07
+     ],
+     "quote": "The seal inspection interval is 4000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-OA7-07",
+     "clause": "1",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 2000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      245.30000000000004,
+      224.07000000000005
+     ],
+     "quote": "The seal inspection interval is 2000 h.",
+     "replaces_clause": "7.3",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "TC-40",
+   "label": "Tightening torques cylinder head bolts",
+   "statements": [
+    {
+     "document": "MM-TC40-A",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 62,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      220.38,
+      248.0
+     ],
+     "quote": "cylinder head bolts 62 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-TC40-B",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 69,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      242.0,
+      220.38,
+      260.0
+     ],
+     "quote": "cylinder head bolts 69 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-TC40-01",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 69,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      217.05,
+      248.0
+     ],
+     "quote": "cylinder head bolts 69 Nm",
+     "replaces_clause": "5.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "TC-40",
+   "label": "Tightening torques motor mount bolts",
+   "statements": [
+    {
+     "document": "MM-TC40-A",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 110,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      248.0,
+      220.38,
+      266.0
+     ],
+     "quote": "motor mount bolts 110 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-TC40-B",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 110,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      260.0,
+      220.38,
+      278.0
+     ],
+     "quote": "motor mount bolts 110 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-TC40-04",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 87.8,
+      "unit": "lbf\u00b7ft"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      223.17,
+      248.0
+     ],
+     "quote": "motor mount bolts 87.8 lbf\u00b7ft",
+     "replaces_clause": "5.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "TC-40",
+   "label": "Tightening torques drain plug",
+   "statements": [
+    {
+     "document": "MM-TC40-A",
+     "clause": "5.1",
+     "subject": "Tightening torques drain plug",
+     "quantity": {
+      "value": 24,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      266.0,
+      220.38,
+      284.0
+     ],
+     "quote": "drain plug 24 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-TC40-B",
+     "clause": "5.1",
+     "subject": "Tightening torques drain plug",
+     "quantity": {
+      "value": 28,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      278.0,
+      220.38,
+      296.0
+     ],
+     "quote": "drain plug 28 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "TC-40",
+   "label": "Nominal operating pressure",
+   "statements": [
+    {
+     "document": "MM-TC40-A",
+     "clause": "6.1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 90,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      334.07000000000005,
+      263.08000000000004,
+      344.07000000000005
+     ],
+     "quote": "The nominal operating pressure is 90 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-TC40-B",
+     "clause": "6.1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 90,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      346.07000000000005,
+      263.08000000000004,
+      356.07000000000005
+     ],
+     "quote": "The nominal operating pressure is 90 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-TC40-02",
+     "clause": "1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 102,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      284.22,
+      224.07000000000005
+     ],
+     "quote": "Set the nominal operating pressure to 102 bar.",
+     "replaces_clause": "6.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "TC-40",
+   "label": "Relief valve opening pressure",
+   "statements": [
+    {
+     "document": "MM-TC40-A",
+     "clause": "6.2",
+     "subject": "Relief valve opening pressure",
+     "quantity": {
+      "value": 120,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      382.07000000000005,
+      290.89000000000004,
+      392.07000000000005
+     ],
+     "quote": "Set the relief valve opening pressure to 120 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-TC40-B",
+     "clause": "6.2",
+     "subject": "Relief valve opening pressure",
+     "quantity": {
+      "value": 125,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      394.07000000000005,
+      290.89000000000004,
+      404.07000000000005
+     ],
+     "quote": "Set the relief valve opening pressure to 125 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "TC-40",
+   "label": "Oil change interval",
+   "statements": [
+    {
+     "document": "MM-TC40-A",
+     "clause": "7.1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 1500,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      430.07000000000005,
+      325.9000000000001,
+      440.07000000000005
+     ],
+     "quote": "For the oil change interval, the required figure is 1500 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-TC40-B",
+     "clause": "7.1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 1500,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      442.07000000000005,
+      325.9000000000001,
+      452.07000000000005
+     ],
+     "quote": "For the oil change interval, the required figure is 1500 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-TC40-03",
+     "clause": "1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 1125,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      240.32000000000002,
+      224.07000000000005
+     ],
+     "quote": "Set the oil change interval to 1125 h.",
+     "replaces_clause": "7.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "TC-40",
+   "label": "Filter replacement interval",
+   "statements": [
+    {
+     "document": "MM-TC40-A",
+     "clause": "7.2",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 750,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      478.07000000000005,
+      250.29000000000002,
+      488.07000000000005
+     ],
+     "quote": "The filter replacement interval is 750 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-TC40-B",
+     "clause": "7.2",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 750,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      490.07000000000005,
+      250.29000000000002,
+      500.07000000000005
+     ],
+     "quote": "The filter replacement interval is 750 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-TC40-05",
+     "clause": "1",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 600,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      265.87,
+      224.07000000000005
+     ],
+     "quote": "Set the filter replacement interval to 600 h.",
+     "replaces_clause": "7.2",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-TC40-06",
+     "clause": "1",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 450,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      265.87,
+      224.07000000000005
+     ],
+     "quote": "Set the filter replacement interval to 450 h.",
+     "replaces_clause": "7.2",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "TC-40",
+   "label": "Seal inspection interval",
+   "statements": [
+    {
+     "document": "MM-TC40-A",
+     "clause": "7.3",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 3000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      526.07,
+      260.88,
+      536.07
+     ],
+     "quote": "Set the seal inspection interval to 3000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-TC40-B",
+     "clause": "7.3",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 3000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      538.07,
+      260.88,
+      548.07
+     ],
+     "quote": "Set the seal inspection interval to 3000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-TC40-07",
+     "clause": "1",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 1500,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      260.88,
+      224.07000000000005
+     ],
+     "quote": "Set the seal inspection interval to 1500 h.",
+     "replaces_clause": "7.3",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "VH-200",
+   "label": "Tightening torques cylinder head bolts",
+   "statements": [
+    {
+     "document": "MM-VH200-A",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 45,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      217.05,
+      248.0
+     ],
+     "quote": "cylinder head bolts 45 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-VH200-B",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 52,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      242.0,
+      217.05,
+      260.0
+     ],
+     "quote": "cylinder head bolts 52 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-VH200-01",
+     "clause": "5.1",
+     "subject": "Tightening torques cylinder head bolts",
+     "quantity": {
+      "value": 52,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      217.05,
+      248.0
+     ],
+     "quote": "cylinder head bolts 52 Nm",
+     "replaces_clause": "5.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "VH-200",
+   "label": "Tightening torques motor mount bolts",
+   "statements": [
+    {
+     "document": "MM-VH200-A",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 80,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      248.0,
+      217.05,
+      266.0
+     ],
+     "quote": "motor mount bolts 80 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-VH200-B",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 80,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      260.0,
+      217.05,
+      278.0
+     ],
+     "quote": "motor mount bolts 80 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-VH200-04",
+     "clause": "5.1",
+     "subject": "Tightening torques motor mount bolts",
+     "quantity": {
+      "value": 65.6,
+      "unit": "lbf\u00b7ft"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      230.0,
+      223.17,
+      248.0
+     ],
+     "quote": "motor mount bolts 65.6 lbf\u00b7ft",
+     "replaces_clause": "5.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "VH-200",
+   "label": "Tightening torques drain plug",
+   "statements": [
+    {
+     "document": "MM-VH200-A",
+     "clause": "5.1",
+     "subject": "Tightening torques drain plug",
+     "quantity": {
+      "value": 30,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      266.0,
+      217.05,
+      284.0
+     ],
+     "quote": "drain plug 30 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-VH200-B",
+     "clause": "5.1",
+     "subject": "Tightening torques drain plug",
+     "quantity": {
+      "value": 34,
+      "unit": "Nm"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      278.0,
+      217.05,
+      296.0
+     ],
+     "quote": "drain plug 34 Nm",
+     "replaces_clause": "",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "VH-200",
+   "label": "Nominal operating pressure",
+   "statements": [
+    {
+     "document": "MM-VH200-A",
+     "clause": "6.1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 160,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      334.07000000000005,
+      284.22,
+      344.07000000000005
+     ],
+     "quote": "Set the nominal operating pressure to 160 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-VH200-B",
+     "clause": "6.1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 160,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      346.07000000000005,
+      284.22,
+      356.07000000000005
+     ],
+     "quote": "Set the nominal operating pressure to 160 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-VH200-02",
+     "clause": "1",
+     "subject": "Nominal operating pressure",
+     "quantity": {
+      "value": 181,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      369.8,
+      224.07000000000005
+     ],
+     "quote": "For the nominal operating pressure, the required figure is 181 bar.",
+     "replaces_clause": "6.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "VH-200",
+   "label": "Relief valve opening pressure",
+   "statements": [
+    {
+     "document": "MM-VH200-A",
+     "clause": "6.2",
+     "subject": "Relief valve opening pressure",
+     "quantity": {
+      "value": 185,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      382.07000000000005,
+      376.47,
+      392.07000000000005
+     ],
+     "quote": "For the relief valve opening pressure, the required figure is 185 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-VH200-B",
+     "clause": "6.2",
+     "subject": "Relief valve opening pressure",
+     "quantity": {
+      "value": 190,
+      "unit": "bar"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      394.07000000000005,
+      376.47,
+      404.07000000000005
+     ],
+     "quote": "For the relief valve opening pressure, the required figure is 190 bar.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "VH-200",
+   "label": "Oil change interval",
+   "statements": [
+    {
+     "document": "MM-VH200-A",
+     "clause": "7.1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 1000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      430.07000000000005,
+      224.74,
+      440.07000000000005
+     ],
+     "quote": "The oil change interval is 1000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-VH200-B",
+     "clause": "7.1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 1000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      442.07000000000005,
+      224.74,
+      452.07000000000005
+     ],
+     "quote": "The oil change interval is 1000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-VH200-03",
+     "clause": "1",
+     "subject": "Oil change interval",
+     "quantity": {
+      "value": 750,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      320.34000000000003,
+      224.07000000000005
+     ],
+     "quote": "For the oil change interval, the required figure is 750 h.",
+     "replaces_clause": "7.1",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "VH-200",
+   "label": "Filter replacement interval",
+   "statements": [
+    {
+     "document": "MM-VH200-A",
+     "clause": "7.2",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 500,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      478.07000000000005,
+      265.87,
+      488.07000000000005
+     ],
+     "quote": "Set the filter replacement interval to 500 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-VH200-B",
+     "clause": "7.2",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 500,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      490.07000000000005,
+      265.87,
+      500.07000000000005
+     ],
+     "quote": "Set the filter replacement interval to 500 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-VH200-05",
+     "clause": "1",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 400,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      351.45000000000005,
+      224.07000000000005
+     ],
+     "quote": "For the filter replacement interval, the required figure is 400 h.",
+     "replaces_clause": "7.2",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-VH200-06",
+     "clause": "1",
+     "subject": "Filter replacement interval",
+     "quantity": {
+      "value": 300,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      351.45000000000005,
+      224.07000000000005
+     ],
+     "quote": "For the filter replacement interval, the required figure is 300 h.",
+     "replaces_clause": "7.2",
+     "unread_clause": ""
+    }
+   ]
+  },
+  {
+   "model": "VH-200",
+   "label": "Seal inspection interval",
+   "statements": [
+    {
+     "document": "MM-VH200-A",
+     "clause": "7.3",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 2000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      526.07,
+      346.46000000000004,
+      536.07
+     ],
+     "quote": "For the seal inspection interval, the required figure is 2000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "MM-VH200-B",
+     "clause": "7.3",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 2000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      538.07,
+      346.46000000000004,
+      548.07
+     ],
+     "quote": "For the seal inspection interval, the required figure is 2000 h.",
+     "replaces_clause": "",
+     "unread_clause": ""
+    },
+    {
+     "document": "SB-VH200-07",
+     "clause": "1",
+     "subject": "Seal inspection interval",
+     "quantity": {
+      "value": 1000,
+      "unit": "h"
+     },
+     "page": 1,
+     "box": [
+      78.0,
+      214.07000000000005,
+      346.46000000000004,
+      224.07000000000005
+     ],
+     "quote": "For the seal inspection interval, the required figure is 1000 h.",
+     "replaces_clause": "7.3",
+     "unread_clause": ""
+    }
+   ]
+  }
+ ]
+}

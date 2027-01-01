@@ -1,0 +1,13 @@
+{
+  "name": "revlens-docs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "blume dev",
+    "build": "blume build"
+  },
+  "devDependencies": {
+    "blume": "^2.3.2"
+  }
+}

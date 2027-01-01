@@ -1,0 +1,24 @@
+name: Revlens answer guard
+description: Fails when an answer to a critical question changes. Runs on recorded matches, without a model.
+inputs:
+  checks:
+    description: YAML file of critical questions with expected values
+    required: true
+  index:
+    description: Index written by `revlens index`
+    required: true
+  recordings:
+    description: Matches recorded with `revlens guard --record`
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+    - shell: bash
+      env:
+        CHECKS: ${{ inputs.checks }}
+        INDEX: ${{ inputs.index }}
+        RECORDINGS: ${{ inputs.recordings }}
+      run: |
+        uv run --quiet --frozen --no-dev --project "$GITHUB_ACTION_PATH/../packages/revlens" \
+          revlens guard "$CHECKS" --index "$INDEX" --recordings "$RECORDINGS"

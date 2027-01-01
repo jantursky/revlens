@@ -1,0 +1,1953 @@
+{
+ "systems": {
+  "A": {
+   "dev": {
+    "questions": 132,
+    "correct_answer": 60,
+    "correct_abstention": 12,
+    "stale": 44,
+    "wrong_machine": 12,
+    "wrong_value": 0,
+    "false_alarm": 4,
+    "invalid": 0,
+    "expected_abstentions": 24,
+    "exact_status": 116,
+    "input_tokens": 540116,
+    "output_tokens": 2753,
+    "latency_median_s": 10.99,
+    "latency_p95_s": 13.29
+   },
+   "held_out": {
+    "questions": 66,
+    "correct_answer": 34,
+    "correct_abstention": 6,
+    "stale": 20,
+    "wrong_machine": 2,
+    "wrong_value": 0,
+    "false_alarm": 4,
+    "invalid": 0,
+    "expected_abstentions": 12,
+    "exact_status": 56,
+    "input_tokens": 266205,
+    "output_tokens": 1354,
+    "latency_median_s": 11.06,
+    "latency_p95_s": 12.31
+   }
+  },
+  "B": {
+   "dev": {
+    "questions": 132,
+    "correct_answer": 108,
+    "correct_abstention": 12,
+    "stale": 12,
+    "wrong_machine": 0,
+    "wrong_value": 0,
+    "false_alarm": 0,
+    "invalid": 0,
+    "expected_abstentions": 24,
+    "exact_status": 120,
+    "input_tokens": 147677,
+    "output_tokens": 2898,
+    "latency_median_s": 3.9,
+    "latency_p95_s": 7.13
+   },
+   "held_out": {
+    "questions": 66,
+    "correct_answer": 53,
+    "correct_abstention": 6,
+    "stale": 7,
+    "wrong_machine": 0,
+    "wrong_value": 0,
+    "false_alarm": 0,
+    "invalid": 0,
+    "expected_abstentions": 12,
+    "exact_status": 60,
+    "input_tokens": 71922,
+    "output_tokens": 1437,
+    "latency_median_s": 3.73,
+    "latency_p95_s": 7.66
+   }
+  },
+  "C": {
+   "dev": {
+    "questions": 132,
+    "correct_answer": 108,
+    "correct_abstention": 24,
+    "stale": 0,
+    "wrong_machine": 0,
+    "wrong_value": 0,
+    "false_alarm": 0,
+    "invalid": 0,
+    "expected_abstentions": 24,
+    "exact_status": 132,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_median_s": 0.04,
+    "latency_p95_s": 0.08
+   },
+   "held_out": {
+    "questions": 66,
+    "correct_answer": 54,
+    "correct_abstention": 12,
+    "stale": 0,
+    "wrong_machine": 0,
+    "wrong_value": 0,
+    "false_alarm": 0,
+    "invalid": 0,
+    "expected_abstentions": 12,
+    "exact_status": 66,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_median_s": 0.04,
+    "latency_p95_s": 0.07
+   }
+  }
+ },
+ "failures": {
+  "A": [
+   {
+    "id": "VH200-head_bolt_torque-1000-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 45,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 52,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "VH200-mount_bolt_torque-1000-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 65.6,
+     "unit": "lbf\u00b7ft",
+     "documents": [
+      "SB-VH200-04"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 80,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "VH200-mount_bolt_torque-2500-2024-12-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 80,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 65.6,
+     "unit": "lbf\u00b7ft"
+    }
+   },
+   {
+    "id": "VH200-drain_plug_torque-2500-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 30,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 34,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "VH200-drain_plug_torque-4200-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 30,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 34,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "VH200-operating_pressure-1000-2024-12-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 160,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 181,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "VH200-operating_pressure-1000-2026-03-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 160,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 181,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "VH200-operating_pressure-2500-2024-12-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 160,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 181,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "VH200-operating_pressure-2500-2025-06-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 160,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 181,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "VH200-operating_pressure-4200-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 160,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 181,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "VH200-relief_pressure-2500-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 185,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 190,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "VH200-relief_pressure-4200-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 185,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 190,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "VH200-oil_interval-1000-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-oil_interval-1000-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-oil_interval-2500-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-oil_interval-4200-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-1000-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 500,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-1000-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-2500-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 500,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-2500-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 500,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 400,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-2500-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-4200-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 500,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-4200-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 500,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-4200-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-seal_interval-1000-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-seal_interval-2500-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-seal_interval-4200-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-head_bolt_torque-640-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 62,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 69,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "TC40-mount_bolt_torque-210-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 110,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 87.8,
+     "unit": "lbf\u00b7ft"
+    }
+   },
+   {
+    "id": "TC40-mount_bolt_torque-640-2025-06-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 110,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 87.8,
+     "unit": "lbf\u00b7ft"
+    }
+   },
+   {
+    "id": "TC40-mount_bolt_torque-930-2024-12-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 110,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 87.8,
+     "unit": "lbf\u00b7ft"
+    }
+   },
+   {
+    "id": "TC40-mount_bolt_torque-930-2025-06-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 110,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 87.8,
+     "unit": "lbf\u00b7ft"
+    }
+   },
+   {
+    "id": "TC40-mount_bolt_torque-930-2026-03-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 110,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 87.8,
+     "unit": "lbf\u00b7ft"
+    }
+   },
+   {
+    "id": "TC40-drain_plug_torque-210-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 28,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "TC40-drain_plug_torque-640-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 28,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "TC40-operating_pressure-210-2024-12-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 90,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 102,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "TC40-operating_pressure-640-2024-12-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 90,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 102,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "TC40-operating_pressure-640-2026-03-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 90,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 102,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "TC40-relief_pressure-210-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 120,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 125,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "TC40-relief_pressure-640-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 120,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 125,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "TC40-relief_pressure-640-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 120,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 125,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "TC40-relief_pressure-930-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 120,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 125,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "TC40-relief_pressure-930-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 120,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 125,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-210-2024-03-01",
+    "outcome": "false_alarm",
+    "expected": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "not_found",
+     "value": null,
+     "unit": null
+    }
+   },
+   {
+    "id": "TC40-filter_interval-210-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 600,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-210-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 600,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-210-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-640-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 600,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-640-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 600,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-640-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-930-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 600,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-930-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-930-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-seal_interval-210-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-seal_interval-640-2024-03-01",
+    "outcome": "false_alarm",
+    "expected": {
+     "status": "answered",
+     "value": 3000,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "not_found",
+     "value": null,
+     "unit": null
+    }
+   },
+   {
+    "id": "TC40-seal_interval-640-2024-12-01",
+    "outcome": "false_alarm",
+    "expected": {
+     "status": "answered",
+     "value": 3000,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "not_found",
+     "value": null,
+     "unit": null
+    }
+   },
+   {
+    "id": "TC40-seal_interval-640-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-seal_interval-930-2024-03-01",
+    "outcome": "false_alarm",
+    "expected": {
+     "status": "answered",
+     "value": 3000,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "not_found",
+     "value": null,
+     "unit": null
+    }
+   },
+   {
+    "id": "TC40-seal_interval-930-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 3000,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-seal_interval-930-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-mount_bolt_torque-5600-2025-06-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 95,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 76.7,
+     "unit": "lbf\u00b7ft"
+    }
+   },
+   {
+    "id": "OA7-mount_bolt_torque-6300-2024-03-01",
+    "outcome": "false_alarm",
+    "expected": {
+     "status": "answered",
+     "value": 95,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null
+    }
+   },
+   {
+    "id": "OA7-drain_plug_torque-5600-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 20,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "OA7-drain_plug_torque-6300-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 20,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm"
+    }
+   },
+   {
+    "id": "OA7-operating_pressure-5100-2024-12-01",
+    "outcome": "wrong_machine",
+    "expected": {
+     "status": "answered",
+     "value": 8,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 10,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "OA7-relief_pressure-5100-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 11,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 16,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "OA7-relief_pressure-5600-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 11,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 16,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "OA7-relief_pressure-6300-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 11,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 16,
+     "unit": "bar"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5100-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5100-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5100-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5100-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5600-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5600-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5600-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5600-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-6300-2024-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-6300-2024-12-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-6300-2025-06-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 250,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-6300-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-seal_interval-5100-2024-03-01",
+    "outcome": "false_alarm",
+    "expected": {
+     "status": "answered",
+     "value": 4000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "not_found",
+     "value": null,
+     "unit": null
+    }
+   },
+   {
+    "id": "OA7-seal_interval-5100-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-seal_interval-5600-2024-03-01",
+    "outcome": "false_alarm",
+    "expected": {
+     "status": "answered",
+     "value": 4000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "not_found",
+     "value": null,
+     "unit": null
+    }
+   },
+   {
+    "id": "OA7-seal_interval-5600-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-seal_interval-6300-2024-03-01",
+    "outcome": "false_alarm",
+    "expected": {
+     "status": "answered",
+     "value": 4000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "actual": {
+     "status": "not_found",
+     "value": null,
+     "unit": null
+    }
+   },
+   {
+    "id": "OA7-seal_interval-6300-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h"
+    }
+   }
+  ],
+  "B": [
+   {
+    "id": "VH200-filter_interval-1000-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-2500-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-filter_interval-4200-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-seal_interval-1000-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-seal_interval-2500-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "VH200-seal_interval-4200-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-210-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-640-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-filter_interval-930-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-seal_interval-210-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-seal_interval-640-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "TC40-seal_interval-930-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-oil_interval-5600-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-03"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5100-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-5600-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-filter_interval-6300-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-seal_interval-5100-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-seal_interval-5600-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h"
+    }
+   },
+   {
+    "id": "OA7-seal_interval-6300-2026-03-01",
+    "outcome": "stale",
+    "expected": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    },
+    "actual": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h"
+    }
+   }
+  ],
+  "C": []
+ },
+ "features": {
+  "timeline": {
+   "timelines": 72,
+   "correct": 72,
+   "correct_with_causing_documents": 72
+  },
+  "impact": {
+   "expected": 60,
+   "reported": 60,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "guard": {
+   "checks": 12,
+   "failed_on_unchanged": 0,
+   "planted_changes": 9,
+   "planted_caught": 9
+  }
+ }
+}

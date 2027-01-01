@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Values and their use are described in design/DESIGN.md. */
+:root {
+  --canvas: #f7f7f5;
+  --surface: #ffffff;
+  --raised: #edece7;
+  --field: #eeeeee;
+  --ink: #1b0624;
+  --text: #444444;
+  --subtle: #6b6570;
+  --line: #dddbd6;
+  --action: #160f0c;
+  --on-action: #ffffff;
+  --conflict: #a3261b;
+  --undetermined: #7a5200;
+  --outdated: #5c4d7d;
+  --answered: #1f6140;
+}
+
+.dark {
+  --canvas: #141110;
+  --surface: #1d1917;
+  --raised: #27221f;
+  --field: #2a2523;
+  --ink: #f4f1ee;
+  --text: #cfc9c5;
+  --subtle: #a49da7;
+  --line: #3a3431;
+  --action: #f4f1ee;
+  --on-action: #160f0c;
+  --conflict: #f0a199;
+  --undetermined: #e5bd6a;
+  --outdated: #bfb0e0;
+  --answered: #8fd0ac;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+
+  /* Names the generated components expect. */
+  --color-background: var(--canvas);
+  --color-foreground: var(--ink);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--ink);
+  --color-popover: var(--surface);
+  --color-popover-foreground: var(--ink);
+  --color-primary: var(--action);
+  --color-primary-foreground: var(--on-action);
+  --color-secondary: var(--raised);
+  --color-secondary-foreground: var(--ink);
+  --color-muted: var(--raised);
+  --color-muted-foreground: var(--subtle);
+  --color-accent: var(--raised);
+  --color-accent-foreground: var(--ink);
+  --color-destructive: var(--conflict);
+  --color-border: var(--line);
+  --color-input: var(--line);
+  --color-ring: var(--ink);
+
+  --color-field: var(--field);
+  --color-text: var(--text);
+  --color-conflict: var(--conflict);
+  --color-undetermined: var(--undetermined);
+  --color-outdated: var(--outdated);
+  --color-answered: var(--answered);
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--line);
+  }
+  body {
+    background: var(--canvas);
+    color: var(--text);
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3 {
+    color: var(--ink);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+}

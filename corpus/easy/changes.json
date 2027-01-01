@@ -1,0 +1,1439 @@
+[
+ {
+  "added": "MM-VH200-A",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [],
+  "unchanged_count": 24
+ },
+ {
+  "added": "SB-VH200-01",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [],
+  "unchanged_count": 24
+ },
+ {
+  "added": "SB-VH200-02",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 4200,
+    "parameter": "operating_pressure",
+    "before": {
+     "status": "answered",
+     "value": 160,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 181,
+     "unit": "bar",
+     "documents": [
+      "SB-VH200-02"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 23
+ },
+ {
+  "added": "SB-VH200-03",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 1000,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-03"
+     ]
+    }
+   },
+   {
+    "serial": 2500,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-03"
+     ]
+    }
+   },
+   {
+    "serial": 4200,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 1000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 750,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-03"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-VH200-04",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 1000,
+    "parameter": "mount_bolt_torque",
+    "before": {
+     "status": "answered",
+     "value": 80,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 65.6,
+     "unit": "lbf·ft",
+     "documents": [
+      "SB-VH200-04"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 23
+ },
+ {
+  "added": "MM-VH200-B",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 1000,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 30,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 34,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    }
+   },
+   {
+    "serial": 1000,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 185,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 190,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    }
+   },
+   {
+    "serial": 2500,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 30,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 34,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    }
+   },
+   {
+    "serial": 2500,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 185,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 190,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    }
+   },
+   {
+    "serial": 4200,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 30,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 34,
+     "unit": "Nm",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    }
+   },
+   {
+    "serial": 4200,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 185,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 190,
+     "unit": "bar",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 18
+ },
+ {
+  "added": "SB-VH200-05",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 1000,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    }
+   },
+   {
+    "serial": 2500,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    }
+   },
+   {
+    "serial": 4200,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 300,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-VH200-06",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 1000,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 400,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    }
+   },
+   {
+    "serial": 2500,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 400,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    }
+   },
+   {
+    "serial": 4200,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 400,
+     "unit": "h",
+     "documents": [
+      "SB-VH200-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-VH200-05",
+      "SB-VH200-06"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-VH200-07",
+  "model": "VH-200",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 1000,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    }
+   },
+   {
+    "serial": 2500,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    }
+   },
+   {
+    "serial": 4200,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h",
+     "documents": [
+      "MM-VH200-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-VH200-B",
+      "SB-VH200-07"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "MM-TC40-A",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [],
+  "unchanged_count": 24
+ },
+ {
+  "added": "SB-TC40-01",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [],
+  "unchanged_count": 24
+ },
+ {
+  "added": "SB-TC40-02",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 930,
+    "parameter": "operating_pressure",
+    "before": {
+     "status": "answered",
+     "value": 90,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 102,
+     "unit": "bar",
+     "documents": [
+      "SB-TC40-02"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 23
+ },
+ {
+  "added": "SB-TC40-03",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 210,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 1125,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-03"
+     ]
+    }
+   },
+   {
+    "serial": 640,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 1125,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-03"
+     ]
+    }
+   },
+   {
+    "serial": 930,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 1125,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-03"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-TC40-04",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 210,
+    "parameter": "mount_bolt_torque",
+    "before": {
+     "status": "answered",
+     "value": 110,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 87.8,
+     "unit": "lbf·ft",
+     "documents": [
+      "SB-TC40-04"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 23
+ },
+ {
+  "added": "MM-TC40-B",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 210,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 28,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    }
+   },
+   {
+    "serial": 210,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 120,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 125,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    }
+   },
+   {
+    "serial": 640,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 28,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    }
+   },
+   {
+    "serial": 640,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 120,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 125,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    }
+   },
+   {
+    "serial": 930,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 28,
+     "unit": "Nm",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    }
+   },
+   {
+    "serial": 930,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 120,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 125,
+     "unit": "bar",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 18
+ },
+ {
+  "added": "SB-TC40-05",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 210,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    }
+   },
+   {
+    "serial": 640,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    }
+   },
+   {
+    "serial": 930,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 450,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-TC40-06",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 210,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 600,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    }
+   },
+   {
+    "serial": 640,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 600,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    }
+   },
+   {
+    "serial": 930,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 600,
+     "unit": "h",
+     "documents": [
+      "SB-TC40-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-TC40-05",
+      "SB-TC40-06"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-TC40-07",
+  "model": "TC-40",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 210,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 3000,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    }
+   },
+   {
+    "serial": 640,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 3000,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    }
+   },
+   {
+    "serial": 930,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 3000,
+     "unit": "h",
+     "documents": [
+      "MM-TC40-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-TC40-B",
+      "SB-TC40-07"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "MM-OA7-A",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [],
+  "unchanged_count": 24
+ },
+ {
+  "added": "SB-OA7-01",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [],
+  "unchanged_count": 24
+ },
+ {
+  "added": "SB-OA7-02",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 6300,
+    "parameter": "operating_pressure",
+    "before": {
+     "status": "answered",
+     "value": 8,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 10,
+     "unit": "bar",
+     "documents": [
+      "SB-OA7-02"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 23
+ },
+ {
+  "added": "SB-OA7-03",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 5100,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-03"
+     ]
+    }
+   },
+   {
+    "serial": 5600,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-03"
+     ]
+    }
+   },
+   {
+    "serial": 6300,
+    "parameter": "oil_interval",
+    "before": {
+     "status": "answered",
+     "value": 2000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 1500,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-03"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-OA7-04",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 5100,
+    "parameter": "mount_bolt_torque",
+    "before": {
+     "status": "answered",
+     "value": 95,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 76.7,
+     "unit": "lbf·ft",
+     "documents": [
+      "SB-OA7-04"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 23
+ },
+ {
+  "added": "MM-OA7-B",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 5100,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 20,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    }
+   },
+   {
+    "serial": 5100,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 11,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 16,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    }
+   },
+   {
+    "serial": 5600,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 20,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    }
+   },
+   {
+    "serial": 5600,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 11,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 16,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    }
+   },
+   {
+    "serial": 6300,
+    "parameter": "drain_plug_torque",
+    "before": {
+     "status": "answered",
+     "value": 20,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 24,
+     "unit": "Nm",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    }
+   },
+   {
+    "serial": 6300,
+    "parameter": "relief_pressure",
+    "before": {
+     "status": "answered",
+     "value": 11,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-A"
+     ]
+    },
+    "after": {
+     "status": "answered",
+     "value": 16,
+     "unit": "bar",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 18
+ },
+ {
+  "added": "SB-OA7-05",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 5100,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    }
+   },
+   {
+    "serial": 5600,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    }
+   },
+   {
+    "serial": 6300,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 150,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-06"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-OA7-06",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 5100,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    }
+   },
+   {
+    "serial": 5600,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    }
+   },
+   {
+    "serial": 6300,
+    "parameter": "filter_interval",
+    "before": {
+     "status": "answered",
+     "value": 200,
+     "unit": "h",
+     "documents": [
+      "SB-OA7-05"
+     ]
+    },
+    "after": {
+     "status": "conflict",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "SB-OA7-05",
+      "SB-OA7-06"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ },
+ {
+  "added": "SB-OA7-07",
+  "model": "OA-7",
+  "date": "2026-03-01",
+  "invalidated": [
+   {
+    "serial": 5100,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 4000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    }
+   },
+   {
+    "serial": 5600,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 4000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    }
+   },
+   {
+    "serial": 6300,
+    "parameter": "seal_interval",
+    "before": {
+     "status": "answered",
+     "value": 4000,
+     "unit": "h",
+     "documents": [
+      "MM-OA7-B"
+     ]
+    },
+    "after": {
+     "status": "undetermined",
+     "value": null,
+     "unit": null,
+     "documents": [
+      "MM-OA7-B",
+      "SB-OA7-07"
+     ]
+    }
+   }
+  ],
+  "unchanged_count": 21
+ }
+]

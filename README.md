@@ -1,0 +1,119 @@
+# Revlens
+
+Revlens is a Python library and web app that answers maintenance questions from machine manuals and
+service bulletins using only the revision valid for a given machine and date, and shows why. When
+that cannot be decided, or sources conflict with no rule, it says so and gives no value.
+
+[Docs](https://revlens-docs.vercel.app) · [Demo](https://revlens.vercel.app) ·
+[PyPI](https://pypi.org/project/revlens/) · [Changelog](CHANGELOG.md)
+
+Version 1.0.0 is not on PyPI yet, and the docs and demo sites are not up. Until then, install from
+this repository:
+
+```sh
+pip install "revlens[local] @ git+https://github.com/jantursky/revlens#subdirectory=packages/revlens"
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/ask-dark.png">
+  <img alt="Ask page: machine, serial number and date, the value that is valid, and its source" src=".github/assets/ask-light.png">
+</picture>
+
+## Install
+
+```sh
+pip install "revlens[local]"
+```
+
+## Use
+
+```python
+from datetime import date
+from pathlib import Path
+
+from revlens.index import build_index
+from revlens.local import FastEmbedder, local_matcher
+from revlens.model import Machine
+
+embedder = FastEmbedder()
+index = build_index(Path("manuals"), embedder)
+
+answer = index.ask(
+    "What is the tightening torque of the cylinder head bolts?",
+    Machine("VH-200", 1000),
+    date(2026, 1, 10),
+    local_matcher(embedder),
+)
+print(answer.status, answer.quantity, [s.document for s in answer.sources])
+```
+
+The PDFs have to state their applicability in wording Revlens knows. See
+[what the documents must contain](https://revlens-docs.vercel.app/documents).
+
+## Run the demo
+
+```sh
+docker compose up --build
+```
+
+Open <http://127.0.0.1:8000>. It needs no API key: model matches are replayed from recordings and the
+page says "Recorded results". To type your own questions, run it with the local models:
+
+```sh
+uv sync --all-extras
+(cd apps/web && bun install && bun run build)
+REVLENS_MODE=live REVLENS_WEB=apps/web/dist uv run python -m revlens_api.serve
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/compare-dark.png">
+  <img alt="Compare page: two revisions of a manual with changed values marked, and both pages" src=".github/assets/compare-light.png">
+</picture>
+
+## How it works
+
+1. `extract.py` reads the header, clauses, table rows and sentences of each PDF, with positions.
+2. `linking.py` groups the statements that speak about the same item of a model.
+3. `matching.py` finds the item a question asks about with a local embedding model and a reranker.
+4. `validity.py` decides which statements count for the machine and date. Plain code, no model.
+5. `verify.py` looks up every citation on its page before a value is given.
+
+The files are in `packages/revlens/src/revlens/`.
+
+## Benchmark
+
+On synthetic manuals with planted traps, compared with plain vector RAG and vector RAG with a date
+and serial filter, Revlens gave no out-of-date and no wrong-machine value. It does not win
+everything: on the held-out machine of the harder suite the filtered RAG returned 51 correct values
+and Revlens 49. Tables, method and failures are in [benchmark/README.md](benchmark/README.md).
+
+## Limitations
+
+- Tested on synthetic documents only, written by the author of the code. Real manuals are messier.
+- Reads one header wording and a few supersession phrases. An override worded without a clause,
+  section or paragraph number is not detected.
+- Text PDFs in English. No OCR.
+- Items are linked by wording, so an unmarked synonym stays a separate item.
+- The web app has no login and no document upload. Use the command line for your own documents.
+- The GitHub Action has been run locally through its script, not yet on GitHub.
+- Do not use an answer for real work without reading the cited page.
+
+## Similar projects
+
+| Project | What it does | License |
+| --- | --- | --- |
+| [OddClause](https://github.com/giridhar1103/OddClause) | finds disagreements across documents and highlights the evidence | none stated |
+| [Graphiti](https://github.com/getzep/graphiti) | temporal knowledge graph with validity times on facts | Apache-2.0 |
+| [temporal-rag](https://github.com/Emmimal/temporal-rag) | validity filtering and time decay after retrieval | MIT |
+| [rag-sentinel](https://github.com/nati2126/rag-sentinel) | refuses stale or unsupported answers, flags conflicts | MIT |
+| [versionwise-ai](https://github.com/saiganesh-09/versionwise-ai) | answers with the document version in force on a date | none stated |
+| [version-aware-rag](https://github.com/shreenathacc22/version-aware-rag) | metadata filter that drops superseded chunks | none stated |
+| [promptfoo](https://github.com/promptfoo/promptfoo) | assertions on model output, cache, GitHub Action | MIT |
+
+Date-aware retrieval is not new. A limited search in December 2026 found no open-source tool that
+combines validity by date and serial range, abstention on unresolved conflicts and verified
+citations. The S1000D standard already models applicability by serial number.
+
+## License
+
+MIT

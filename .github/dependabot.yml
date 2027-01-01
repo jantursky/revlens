@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: uv
+    directory: /
+    schedule: {interval: weekly}
+    groups:
+      python:
+        patterns: ["*"]
+  - package-ecosystem: bun
+    directories: [/apps/web, /apps/docs]
+    schedule: {interval: weekly}
+    groups:
+      web:
+        patterns: ["*"]
