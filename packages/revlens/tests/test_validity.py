@@ -9,7 +9,15 @@ from revlens.validity import resolve
 
 def statement(doc: str, value: float, *, replaces: str = "") -> Statement:
     return Statement(
-        doc, "5.1", "head bolts", Quantity(value, "Nm"), 1, (0, 0, 1, 1), f"{value} Nm", replaces
+        doc,
+        "5.1",
+        "head bolts",
+        Quantity(value, "Nm"),
+        1,
+        (0, 0, 1, 1),
+        f"{value} Nm",
+        replaces,
+        replaces_document="MM" if replaces else "",
     )
 
 
@@ -80,7 +88,7 @@ def test_nothing_in_force_is_not_found() -> None:
 
 
 def test_a_reference_that_was_not_understood_leaves_a_differing_value_undetermined() -> None:
-    unread = replace(statement("SB", 55), unread_clause="5.1")
+    unread = replace(statement("SB", 55), unread_clauses=("5.1",))
 
     result = ask([info("MM"), info("SB")], [statement("MM", 40), unread])
 
@@ -89,7 +97,7 @@ def test_a_reference_that_was_not_understood_leaves_a_differing_value_undetermin
 
 
 def test_an_unread_reference_in_a_superseded_document_no_longer_matters() -> None:
-    unread = replace(statement("SB", 55), unread_clause="5.1")
+    unread = replace(statement("SB", 55), unread_clauses=("5.1",))
 
     result = ask([info("MM-B", supersedes=("SB",)), info("SB")], [statement("MM-B", 40), unread])
 

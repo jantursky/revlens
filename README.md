@@ -84,7 +84,9 @@ REVLENS_MODE=live REVLENS_WEB=apps/web/dist uv run python -m revlens_api.serve
 2. `linking.py` groups the statements that speak about the same item of a model.
 3. `matching.py` finds the item a question asks about with a local embedding model and a reranker.
 4. `validity.py` decides which statements count for the machine and date. Plain code, no model.
-5. `verify.py` looks up every citation on its page before a value is given.
+5. `verify.py` looks up every citation on its page. The web app, the LangGraph node and
+   `revlens ask --pdfs FOLDER` withdraw a value whose citation is not there. In your own code,
+   call `verify()`. The other commands work from the index alone.
 
 The files are in `packages/revlens/src/revlens/`.
 
@@ -98,10 +100,18 @@ and Revlens 49. Tables, method and failures are in [benchmark/README.md](benchma
 ## Limitations
 
 - Tested on synthetic documents only, written by the author of the code. Real manuals are messier.
-- Reads one header wording and a few supersession phrases. An override worded without a clause,
-  section or paragraph number is not detected.
+- Reads one header wording and a few supersession phrases. An override or a withdrawal worded
+  without a clause, section or paragraph number is not detected.
+- A question about something the documents do not cover can get the value of a similar item. Asked
+  for the torque of the wheel nuts, the sample documents answer with the motor mount bolts. A
+  gearbox oil change interval gets the general oil change interval. Read the item named with the
+  answer.
+- Plain numbers only, with `.` for decimals and `,` for thousands. Ranges, tolerances, fractions
+  and decimal commas give `undetermined`.
+- In a table with several value columns, a row with more than one value is not read.
 - Text PDFs in English. No OCR.
-- Items are linked by wording, so an unmarked synonym stays a separate item.
+- Items are linked by wording and embedding similarity, so an unmarked synonym can stay a separate
+  item.
 - The web app has no login and no document upload. Use the command line for your own documents.
 - The GitHub Action has been run locally through its script, not yet on GitHub.
 - Do not use an answer for real work without reading the cited page.

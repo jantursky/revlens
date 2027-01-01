@@ -172,3 +172,13 @@ test('an answer that is being replaced cannot be used', async ({ page }) => {
   await expect(page.getByTestId('answer')).toBeHidden()
   release()
 })
+
+test('a link opened in the same tab shows what it names', async ({ page }) => {
+  await askHead(page, '2024-03-01')
+  await expect(page.getByTestId('answer')).toHaveText('45 Nm')
+
+  await page.evaluate(() => (location.hash = location.hash.replace('date=2024-03-01', 'date=2026-03-01')))
+
+  await expect(page.getByTestId('answer')).toHaveText('52 Nm')
+  await expect(page.getByLabel('Date of the work')).toHaveValue('2026-03-01')
+})

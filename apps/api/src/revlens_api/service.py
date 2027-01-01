@@ -64,7 +64,7 @@ class Service:
     def ask(self, question: str, machine: Machine, on: date) -> dict[str, Any]:
         self._require_model(machine.model)
         stages: list[dict[str, Any]] = []
-        item = _timed(stages, "find item", lambda: self.index.item_for(question, machine.model, self.finder))
+        item = _timed(stages, "find item", lambda: self.index.item_for(question, machine, self.finder))
         found = _timed(stages, "resolve", lambda: item and self.index.resolve_item(item, machine, on))
         answer = _timed(stages, "verify citations", lambda: found and verify(found, self.folder))
         if self.mode == "recorded" and question in self.recorded_find:

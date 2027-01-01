@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import re
 from collections.abc import Callable, Sequence
 from pathlib import Path
 from typing import Protocol
@@ -11,6 +12,7 @@ import numpy as np
 from revlens.llm import RecordingMissing
 
 CANDIDATES = 20
+_OPPOSITES = (("opening", "closing"), ("minimum", "maximum"), ("inlet", "outlet"))
 
 Shortlist = Callable[[str, Sequence[str]], Sequence[int]]
 """The positions of the labels worth reranking for a question."""
@@ -51,13 +53,24 @@ class Matcher:
             return None
         scores = self._reranker.scores(question, [labels[i] for i in candidates])
         best = int(np.argmax(scores))
-        return candidates[best] if scores[best] >= self._min_score else None
+        if scores[best] < self._min_score or _opposite(question, labels[candidates[best]]):
+            return None
+        return candidates[best]
 
     def _nearest(self, question: str, labels: Sequence[str]) -> Sequence[int]:
         matrix = self._embedder.embed([question, *labels])
         unit = matrix / np.linalg.norm(matrix, axis=1, keepdims=True)
         order = np.argsort(-(unit[1:] @ unit[0]), kind="stable")[:CANDIDATES]
         return [int(i) for i in order]
+
+
+def _opposite(question: str, label: str) -> bool:
+    asked, named = (set(re.findall(r"[a-z]+", text.lower())) for text in (question, label))
+    return any(
+        (one in asked and other in named and other not in asked)
+        or (other in asked and one in named and one not in asked)
+        for one, other in _OPPOSITES
+    )
 
 
 class RecordedMatcher:

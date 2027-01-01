@@ -11,7 +11,8 @@ export interface Quantity {
 export interface Statement {
   document: string
   clause: string
-  quantity: Quantity
+  /** null when the document says something that could not be read as one value. */
+  quantity: Quantity | null
   page: number
   page_size: [number, number]
   box: [number, number, number, number]

@@ -1,5 +1,6 @@
 """Reads the YAML file of critical questions. The file is outside input and is validated fully."""
 
+import re
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -14,7 +15,8 @@ from revlens.units import Quantity
 
 def load_checks(path: Path) -> list[Check]:
     try:
-        entries = yaml.safe_load(path.read_text(encoding="utf-8"))["questions"]
+        # BaseLoader keeps every value as written: YAML would read 01000 as the octal number 512.
+        entries = yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)["questions"]  # noqa: S506 - text only
         checks = [_check(entry, number) for number, entry in enumerate(entries, start=1)]
     except (yaml.YAMLError, KeyError, TypeError, ValueError) as error:
         raise ValueError(f"{path}: not a valid guard file ({error!r})") from error
@@ -29,13 +31,15 @@ def _check(entry: dict[str, Any], number: int) -> Check:
     quantity = None
     if status is Status.ANSWERED:
         quantity = Quantity(float(expect["value"]), str(expect["unit"]))
-    day = entry["date"]
+    serial = str(entry["serial"])
+    if not re.fullmatch(r"[1-9]\d*", serial):
+        raise ValueError(f"serial {serial!r} is not a plain number")
     return Check(
         id=str(entry.get("id", number)),
         kind=str(entry.get("kind", "test")),
         question=str(entry["question"]),
-        machine=Machine(str(entry["model"]), int(entry["serial"])),
-        on=day if isinstance(day, date) else date.fromisoformat(str(day)),
+        machine=Machine(str(entry["model"]), int(serial)),
+        on=date.fromisoformat(str(entry["date"])),
         status=status,
         quantity=quantity,
     )

@@ -109,6 +109,21 @@ function Pages({ page, meta }: { page: Page; meta: Meta }) {
   const [date, setDate] = useState(() => parseRoute(location.hash).date ?? meta.default_date)
   const setModel = (model: string) => setTarget({ ...target, model })
 
+  // A link followed in the same tab changes only the address, so the picks follow it.
+  useEffect(
+    () =>
+      subscribe(() => {
+        const linked = parseRoute(location.hash)
+        const model = meta.machines.find((m) => m.model === linked.model)?.model
+        setTarget((current) => {
+          const next = { model: model ?? current.model, serial: linked.serial ?? current.serial }
+          return next.model === current.model && next.serial === current.serial ? current : next
+        })
+        if (linked.date) setDate(linked.date)
+      }),
+    [meta],
+  )
+
   // The picked machine and date are part of the address, so a link opens the same view.
   useEffect(() => {
     const picked = { page, model: target.model, ...(target.serial && { serial: target.serial }), ...(date && { date }) }

@@ -18,6 +18,7 @@ from revlens.features import Check
 from revlens.guard_file import load_checks
 from revlens.index import Index
 from revlens.matching import Embedder, ItemFinder, RecordedMatcher
+from revlens.model import Machine
 
 KINDS = ("answer", "procedure", "test")
 
@@ -58,11 +59,11 @@ def _record(
     variants = [index, *(index.without(d) for d in index.documents)]
     for variant in variants:
         for check in checks:
-            variant.item_for(check.question, check.machine.model, finder)
+            variant.item_for(check.question, check.machine, finder)
     seconds = {}
     for model, asked in questions.items():
         for question in asked:
-            index.item_for(question, model, finder)
+            index.item_for(question, Machine(model, 1), finder)  # samples name no serial
             labels = [i.label for i in index.items if i.model == model]
             durations = []
             for _ in range(3):

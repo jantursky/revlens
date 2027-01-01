@@ -5,7 +5,7 @@ replays recorded matches, so it calls no model and needs no key.
 
 ```yaml
 - uses: actions/checkout@v7
-- uses: jantursky/revlens/guard-action@v1.0.0
+- uses: jantursky/revlens/guard-action@v1.0.1
   with:
     checks: guard.yaml
     index: index.json

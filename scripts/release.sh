@@ -20,7 +20,7 @@ if ! curl -sfo /dev/null "https://pypi.org/pypi/revlens/$VERSION/json"; then
     uv publish dist/*
 fi
 
-git tag "v$VERSION"
+[ "$(git tag --points-at HEAD "v$VERSION")" ] || git tag "v$VERSION"
 git push origin main "v$VERSION"
 awk "/^## \[$VERSION\]/{found=1;next} /^## \[/{found=0} found" CHANGELOG.md |
     gh release create "v$VERSION" --title "v$VERSION" --notes-file -

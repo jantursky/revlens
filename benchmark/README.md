@@ -55,7 +55,7 @@ questions where the right reply was a conflict or "cannot determine".
 On the held-out machine of `hard`, B returns more correct values than Revlens (51 against 49) and
 raises no false alarms. Revlens gives no out-of-date value there and B gives 9.
 
-Median time per question was 0.04 to 0.31 s for C, which uses no language model, and 3.7 to 14 s
+Median time per question was 0.04 to 0.07 s for C, which uses no language model, and 3.6 to 14 s
 for A and B on a local model. No system costs money to run.
 
 ## Where Revlens falls short

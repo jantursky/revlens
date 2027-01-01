@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { dayNumber, dayFromNumber, formatAnswer, formatSerials, formatSeconds, highlight } from './format'
+import { dayNumber, dayFromNumber, formatAnswer, formatQuantity, formatSerials, formatSeconds, highlight } from './format'
 
 describe('formatting', () => {
   it('shows a value only for an answered question', () => {
@@ -32,4 +32,8 @@ describe('formatting', () => {
       height: '10%',
     })
   })
+})
+
+it('says when a value could not be read', () => {
+  expect(formatQuantity(null)).toBe('Value not read')
 })

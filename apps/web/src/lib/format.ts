@@ -9,8 +9,8 @@ const NO_VALUE: Record<Exclude<Status, 'answered'>, string> = {
   not_found: 'Not in the documents',
 }
 
-export function formatQuantity(quantity: Quantity): string {
-  return `${quantity.value} ${quantity.unit}`
+export function formatQuantity(quantity: Quantity | null): string {
+  return quantity ? `${quantity.value} ${quantity.unit}` : 'Value not read'
 }
 
 export function formatAnswer(status: Status, quantity: Quantity | null): string {

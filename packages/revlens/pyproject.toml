@@ -1,6 +1,6 @@
 [project]
 name = "revlens"
-version = "1.0.0"
+version = "1.0.1"
 description = "Answers from machine manuals using only the revision valid for a given machine and date."
 readme = "README.md"
 license = "MIT"

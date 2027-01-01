@@ -356,7 +356,9 @@
      ],
      "quote": "cylinder head bolts 38 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-OA7-B",
@@ -375,7 +377,9 @@
      ],
      "quote": "cylinder head bolts 45 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-OA7-01",
@@ -394,7 +398,9 @@
      ],
      "quote": "cylinder head bolts 45 Nm",
      "replaces_clause": "5.1",
-     "unread_clause": ""
+     "replaces_document": "MM-OA7",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -419,7 +425,9 @@
      ],
      "quote": "motor mount bolts 95 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-OA7-B",
@@ -438,7 +446,9 @@
      ],
      "quote": "motor mount bolts 95 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-OA7-04",
@@ -457,7 +467,9 @@
      ],
      "quote": "motor mount bolts 76.7 lbf\u00b7ft",
      "replaces_clause": "5.1",
-     "unread_clause": ""
+     "replaces_document": "MM-OA7",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -482,7 +494,9 @@
      ],
      "quote": "drain plug 20 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-OA7-B",
@@ -501,7 +515,9 @@
      ],
      "quote": "drain plug 24 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     }
    ]
   },
@@ -526,7 +542,9 @@
      ],
      "quote": "For the nominal operating pressure, the required figure is 8 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-OA7-B",
@@ -545,7 +563,9 @@
      ],
      "quote": "For the nominal operating pressure, the required figure is 8 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-OA7-02",
@@ -564,7 +584,9 @@
      ],
      "quote": "The nominal operating pressure is 10 bar.",
      "replaces_clause": "6.1",
-     "unread_clause": ""
+     "replaces_document": "MM-OA7",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -589,7 +611,9 @@
      ],
      "quote": "The relief valve opening pressure is 11 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-OA7-B",
@@ -608,7 +632,9 @@
      ],
      "quote": "The relief valve opening pressure is 16 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     }
    ]
   },
@@ -633,7 +659,9 @@
      ],
      "quote": "Set the oil change interval to 2000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-OA7-B",
@@ -652,7 +680,9 @@
      ],
      "quote": "Set the oil change interval to 2000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-OA7-03",
@@ -671,7 +701,9 @@
      ],
      "quote": "The oil change interval is 1500 h.",
      "replaces_clause": "7.1",
-     "unread_clause": ""
+     "replaces_document": "MM-OA7",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -696,7 +728,9 @@
      ],
      "quote": "For the filter replacement interval, the required figure is 250 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-OA7-B",
@@ -715,7 +749,9 @@
      ],
      "quote": "For the filter replacement interval, the required figure is 250 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-OA7-05",
@@ -734,7 +770,9 @@
      ],
      "quote": "The filter replacement interval is 200 h.",
      "replaces_clause": "7.2",
-     "unread_clause": ""
+     "replaces_document": "MM-OA7",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     },
     {
      "document": "SB-OA7-06",
@@ -753,7 +791,9 @@
      ],
      "quote": "The filter replacement interval is 150 h.",
      "replaces_clause": "7.2",
-     "unread_clause": ""
+     "replaces_document": "MM-OA7",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -778,7 +818,9 @@
      ],
      "quote": "The seal inspection interval is 4000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-OA7-B",
@@ -797,7 +839,9 @@
      ],
      "quote": "The seal inspection interval is 4000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-OA7-07",
@@ -816,7 +860,9 @@
      ],
      "quote": "The seal inspection interval is 2000 h.",
      "replaces_clause": "7.3",
-     "unread_clause": ""
+     "replaces_document": "MM-OA7",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -841,7 +887,9 @@
      ],
      "quote": "cylinder head bolts 62 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-TC40-B",
@@ -860,7 +908,9 @@
      ],
      "quote": "cylinder head bolts 69 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-TC40-01",
@@ -879,7 +929,9 @@
      ],
      "quote": "cylinder head bolts 69 Nm",
      "replaces_clause": "5.1",
-     "unread_clause": ""
+     "replaces_document": "MM-TC40",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -904,7 +956,9 @@
      ],
      "quote": "motor mount bolts 110 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-TC40-B",
@@ -923,7 +977,9 @@
      ],
      "quote": "motor mount bolts 110 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-TC40-04",
@@ -942,7 +998,9 @@
      ],
      "quote": "motor mount bolts 87.8 lbf\u00b7ft",
      "replaces_clause": "5.1",
-     "unread_clause": ""
+     "replaces_document": "MM-TC40",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -967,7 +1025,9 @@
      ],
      "quote": "drain plug 24 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-TC40-B",
@@ -986,7 +1046,9 @@
      ],
      "quote": "drain plug 28 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     }
    ]
   },
@@ -1011,7 +1073,9 @@
      ],
      "quote": "The nominal operating pressure is 90 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-TC40-B",
@@ -1030,7 +1094,9 @@
      ],
      "quote": "The nominal operating pressure is 90 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-TC40-02",
@@ -1049,7 +1115,9 @@
      ],
      "quote": "Set the nominal operating pressure to 102 bar.",
      "replaces_clause": "6.1",
-     "unread_clause": ""
+     "replaces_document": "MM-TC40",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1074,7 +1142,9 @@
      ],
      "quote": "Set the relief valve opening pressure to 120 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-TC40-B",
@@ -1093,7 +1163,9 @@
      ],
      "quote": "Set the relief valve opening pressure to 125 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     }
    ]
   },
@@ -1118,7 +1190,9 @@
      ],
      "quote": "For the oil change interval, the required figure is 1500 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-TC40-B",
@@ -1137,7 +1211,9 @@
      ],
      "quote": "For the oil change interval, the required figure is 1500 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-TC40-03",
@@ -1156,7 +1232,9 @@
      ],
      "quote": "Set the oil change interval to 1125 h.",
      "replaces_clause": "7.1",
-     "unread_clause": ""
+     "replaces_document": "MM-TC40",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1181,7 +1259,9 @@
      ],
      "quote": "The filter replacement interval is 750 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-TC40-B",
@@ -1200,7 +1280,9 @@
      ],
      "quote": "The filter replacement interval is 750 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-TC40-05",
@@ -1219,7 +1301,9 @@
      ],
      "quote": "Set the filter replacement interval to 600 h.",
      "replaces_clause": "7.2",
-     "unread_clause": ""
+     "replaces_document": "MM-TC40",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     },
     {
      "document": "SB-TC40-06",
@@ -1238,7 +1322,9 @@
      ],
      "quote": "Set the filter replacement interval to 450 h.",
      "replaces_clause": "7.2",
-     "unread_clause": ""
+     "replaces_document": "MM-TC40",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1263,7 +1349,9 @@
      ],
      "quote": "Set the seal inspection interval to 3000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-TC40-B",
@@ -1282,7 +1370,9 @@
      ],
      "quote": "Set the seal inspection interval to 3000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-TC40-07",
@@ -1301,7 +1391,9 @@
      ],
      "quote": "Set the seal inspection interval to 1500 h.",
      "replaces_clause": "7.3",
-     "unread_clause": ""
+     "replaces_document": "MM-TC40",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1326,7 +1418,9 @@
      ],
      "quote": "cylinder head bolts 45 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-VH200-B",
@@ -1345,7 +1439,9 @@
      ],
      "quote": "cylinder head bolts 52 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-VH200-01",
@@ -1364,7 +1460,9 @@
      ],
      "quote": "cylinder head bolts 52 Nm",
      "replaces_clause": "5.1",
-     "unread_clause": ""
+     "replaces_document": "MM-VH200",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1389,7 +1487,9 @@
      ],
      "quote": "motor mount bolts 80 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-VH200-B",
@@ -1408,7 +1508,9 @@
      ],
      "quote": "motor mount bolts 80 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-VH200-04",
@@ -1427,7 +1529,9 @@
      ],
      "quote": "motor mount bolts 65.6 lbf\u00b7ft",
      "replaces_clause": "5.1",
-     "unread_clause": ""
+     "replaces_document": "MM-VH200",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1452,7 +1556,9 @@
      ],
      "quote": "drain plug 30 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-VH200-B",
@@ -1471,7 +1577,9 @@
      ],
      "quote": "drain plug 34 Nm",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     }
    ]
   },
@@ -1496,7 +1604,9 @@
      ],
      "quote": "Set the nominal operating pressure to 160 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-VH200-B",
@@ -1515,7 +1625,9 @@
      ],
      "quote": "Set the nominal operating pressure to 160 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-VH200-02",
@@ -1534,7 +1646,9 @@
      ],
      "quote": "For the nominal operating pressure, the required figure is 181 bar.",
      "replaces_clause": "6.1",
-     "unread_clause": ""
+     "replaces_document": "MM-VH200",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1559,7 +1673,9 @@
      ],
      "quote": "For the relief valve opening pressure, the required figure is 185 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-VH200-B",
@@ -1578,7 +1694,9 @@
      ],
      "quote": "For the relief valve opening pressure, the required figure is 190 bar.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     }
    ]
   },
@@ -1603,7 +1721,9 @@
      ],
      "quote": "The oil change interval is 1000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-VH200-B",
@@ -1622,7 +1742,9 @@
      ],
      "quote": "The oil change interval is 1000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-VH200-03",
@@ -1641,7 +1763,9 @@
      ],
      "quote": "For the oil change interval, the required figure is 750 h.",
      "replaces_clause": "7.1",
-     "unread_clause": ""
+     "replaces_document": "MM-VH200",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1666,7 +1790,9 @@
      ],
      "quote": "Set the filter replacement interval to 500 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-VH200-B",
@@ -1685,7 +1811,9 @@
      ],
      "quote": "Set the filter replacement interval to 500 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-VH200-05",
@@ -1704,7 +1832,9 @@
      ],
      "quote": "For the filter replacement interval, the required figure is 400 h.",
      "replaces_clause": "7.2",
-     "unread_clause": ""
+     "replaces_document": "MM-VH200",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     },
     {
      "document": "SB-VH200-06",
@@ -1723,7 +1853,9 @@
      ],
      "quote": "For the filter replacement interval, the required figure is 300 h.",
      "replaces_clause": "7.2",
-     "unread_clause": ""
+     "replaces_document": "MM-VH200",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   },
@@ -1748,7 +1880,9 @@
      ],
      "quote": "For the seal inspection interval, the required figure is 2000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "MM-VH200-B",
@@ -1767,7 +1901,9 @@
      ],
      "quote": "For the seal inspection interval, the required figure is 2000 h.",
      "replaces_clause": "",
-     "unread_clause": ""
+     "replaces_document": "",
+     "replaces_all_revisions": false,
+     "unread_clauses": []
     },
     {
      "document": "SB-VH200-07",
@@ -1786,7 +1922,9 @@
      ],
      "quote": "For the seal inspection interval, the required figure is 1000 h.",
      "replaces_clause": "7.3",
-     "unread_clause": ""
+     "replaces_document": "MM-VH200",
+     "replaces_all_revisions": true,
+     "unread_clauses": []
     }
    ]
   }

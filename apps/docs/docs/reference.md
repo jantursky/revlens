@@ -20,7 +20,7 @@ sidebar:
 | `revlens.matching.Matcher(embedder, reranker, min_score=...)` | finds the item a question is about |
 | `revlens.matching.RecordedMatcher(path, live=None)` | replays recorded matches |
 | `revlens.llm.Model`, `OllamaModel`, `RecordedModel` | provider-neutral model interface |
-| `revlens.langgraph_adapter.answer_node(index, finder)` | a LangGraph node |
+| `revlens.langgraph_adapter.answer_node(index, folder, finder)` | a LangGraph node |
 
 `Embedder`, `Reranker`, `ItemFinder` and `Model` are protocols, so any provider can be plugged in.
 
@@ -29,7 +29,7 @@ sidebar:
 | Command | What it does |
 | --- | --- |
 | `revlens index FOLDER -o index.json` | reads the documents |
-| `revlens ask "question" --index index.json --model M --serial N [--date D]` | one answer |
+| `revlens ask "question" --index index.json --model M --serial N [--date D] [--pdfs FOLDER]` | one answer; with `--pdfs`, citations are checked |
 | `revlens timeline "question" --index index.json --model M --serial N` | how the answer changed |
 | `revlens impact checks.yaml --old a.json --new b.json` | what the new set changes |
 | `revlens guard checks.yaml --index index.json` | checks expected answers |

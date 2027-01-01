@@ -14,8 +14,8 @@
     "exact_status": 116,
     "input_tokens": 540116,
     "output_tokens": 2753,
-    "latency_median_s": 10.99,
-    "latency_p95_s": 13.29
+    "latency_median_s": 10.92,
+    "latency_p95_s": 12.99
    },
    "held_out": {
     "questions": 66,
@@ -30,8 +30,8 @@
     "exact_status": 56,
     "input_tokens": 266205,
     "output_tokens": 1354,
-    "latency_median_s": 11.06,
-    "latency_p95_s": 12.31
+    "latency_median_s": 11.07,
+    "latency_p95_s": 12.38
    }
   },
   "B": {
@@ -48,8 +48,8 @@
     "exact_status": 120,
     "input_tokens": 147677,
     "output_tokens": 2898,
-    "latency_median_s": 3.9,
-    "latency_p95_s": 7.13
+    "latency_median_s": 3.69,
+    "latency_p95_s": 6.8
    },
    "held_out": {
     "questions": 66,
@@ -64,8 +64,8 @@
     "exact_status": 60,
     "input_tokens": 71922,
     "output_tokens": 1437,
-    "latency_median_s": 3.73,
-    "latency_p95_s": 7.66
+    "latency_median_s": 3.56,
+    "latency_p95_s": 7.63
    }
   },
   "C": {
@@ -83,7 +83,7 @@
     "input_tokens": 0,
     "output_tokens": 0,
     "latency_median_s": 0.04,
-    "latency_p95_s": 0.08
+    "latency_p95_s": 0.1
    },
    "held_out": {
     "questions": 66,
@@ -99,7 +99,7 @@
     "input_tokens": 0,
     "output_tokens": 0,
     "latency_median_s": 0.04,
-    "latency_p95_s": 0.07
+    "latency_p95_s": 0.08
    }
   }
  },

@@ -18,8 +18,8 @@ A and B: model qwen3.5:9b, embeddings BAAI/bge-small-en-v1.5, chunks of 600 char
 | exact_status | 82 | 120 | 132 |
 | input_tokens | 564801 | 587308 | 0 |
 | output_tokens | 2619 | 2743 | 0 |
-| latency_median_s | 14.09 | 13.21 | 0.26 |
-| latency_p95_s | 15.26 | 15.19 | 0.63 |
+| latency_median_s | 13.94 | 13.2 | 0.07 |
+| latency_p95_s | 15.1 | 15.24 | 0.18 |
 
 ## held_out
 
@@ -37,8 +37,8 @@ A and B: model qwen3.5:9b, embeddings BAAI/bge-small-en-v1.5, chunks of 600 char
 | exact_status | 45 | 60 | 58 |
 | input_tokens | 269958 | 285020 | 0 |
 | output_tokens | 1309 | 1351 | 0 |
-| latency_median_s | 11.36 | 13.6 | 0.31 |
-| latency_p95_s | 12.9 | 16.28 | 0.64 |
+| latency_median_s | 11.3 | 13.51 | 0.06 |
+| latency_p95_s | 12.81 | 15.28 | 0.17 |
 
 ## Revlens features
 

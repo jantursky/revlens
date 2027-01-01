@@ -14,8 +14,9 @@ BOX_MARGIN = 1.0
 
 
 def is_on_page(statement: Statement, folder: Path) -> bool:
-    path = folder / f"{statement.document}.pdf"
-    if not path.is_file():
+    named = (p for p in folder.iterdir() if p.stem == statement.document and p.suffix.lower() == ".pdf")
+    path = next(named, None)
+    if path is None:
         return False
     with pdfplumber.open(path) as pdf:
         if not 0 < statement.page <= len(pdf.pages):
@@ -24,6 +25,8 @@ def is_on_page(statement: Statement, folder: Path) -> bool:
         page = pdf.pages[statement.page - 1]
         box = (x0 - BOX_MARGIN, top - BOX_MARGIN, x1 + BOX_MARGIN, bottom + BOX_MARGIN)
         text = " ".join(page.crop(box, strict=False).extract_text().split())
+    if statement.quantity is None:
+        return statement.quote.split()[0] in text.split()
     return statement.quantity in [q for q, _ in find_quantities(text)]
 
 

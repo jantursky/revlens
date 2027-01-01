@@ -151,7 +151,7 @@ def _bulletin(tmp_path: Path, closing: str) -> Path:
 def test_unknown_wording_about_a_clause_is_flagged_not_guessed(tmp_path: Path, closing: str) -> None:
     (statement,) = extract_document(_bulletin(tmp_path, closing)).statements
 
-    assert (statement.replaces_clause, statement.unread_clause) == ("", "5.1")
+    assert (statement.replaces_clause, statement.unread_clauses) == ("", ("5.1",))
 
 
 def test_understood_wording_is_not_flagged(tmp_path: Path) -> None:
@@ -159,4 +159,4 @@ def test_understood_wording_is_not_flagged(tmp_path: Path) -> None:
 
     (statement,) = extract_document(path).statements
 
-    assert (statement.replaces_clause, statement.unread_clause) == ("5.1", "")
+    assert (statement.replaces_clause, statement.unread_clauses) == ("5.1", ())

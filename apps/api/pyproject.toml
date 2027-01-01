@@ -1,6 +1,6 @@
 [project]
 name = "revlens-api"
-version = "1.0.0"
+version = "1.0.1"
 description = "HTTP API and demo data for the Revlens web app."
 requires-python = ">=3.12"
 dependencies = [

@@ -2044,7 +2044,7 @@ wheels = [
 
 [[package]]
 name = "revlens"
-version = "1.0.0"
+version = "1.0.1"
 source = { editable = "packages/revlens" }
 dependencies = [
     { name = "httpx" },
@@ -2076,7 +2076,7 @@ provides-extras = ["local", "langgraph"]
 
 [[package]]
 name = "revlens-api"
-version = "1.0.0"
+version = "1.0.1"
 source = { editable = "apps/api" }
 dependencies = [
     { name = "fastapi" },
@@ -2097,7 +2097,7 @@ requires-dist = [
 
 [[package]]
 name = "revlens-bench"
-version = "1.0.0"
+version = "1.0.1"
 source = { editable = "benchmark" }
 dependencies = [
     { name = "numpy" },
@@ -2118,7 +2118,7 @@ requires-dist = [
 
 [[package]]
 name = "revlens-workspace"
-version = "1.0.0"
+version = "1.0.1"
 source = { virtual = "." }
 dependencies = [
     { name = "revlens", extra = ["langgraph"] },

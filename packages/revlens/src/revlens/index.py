@@ -1,6 +1,7 @@
 """Everything read from a set of documents, and the answers it gives."""
 
 import json
+import re
 from collections.abc import Mapping, Sequence
 from dataclasses import asdict, dataclass
 from datetime import date
@@ -35,7 +36,11 @@ class Index:
     ) -> "Index":
         return cls(dict(documents), link(documents, statements, embedder))
 
-    def item_for(self, question: str, model: str, finder: ItemFinder) -> Item | None:
+    def item_for(self, question: str, machine: Machine, finder: ItemFinder) -> Item | None:
+        """None when the documents have nothing on it, or it asks about a machine other than the one."""
+        model = machine.model
+        if _names_another_machine(question, machine, {d.model for d in self.documents.values()}):
+            return None
         items = [i for i in self.items if i.model == model]
         position = finder.find(question, [i.label for i in items])
         return None if position is None else items[position]
@@ -45,7 +50,7 @@ class Index:
         return Answer(**vars(resolution), item=item.label)
 
     def ask(self, question: str, machine: Machine, on: date, finder: ItemFinder) -> Answer:
-        item = self.item_for(question, machine.model, finder)
+        item = self.item_for(question, machine, finder)
         return self.resolve_item(item, machine, on) if item else Answer(Status.NOT_FOUND)
 
     def without(self, *document_ids: str) -> "Index":
@@ -66,13 +71,31 @@ class Index:
 
     @classmethod
     def load(cls, path: Path) -> "Index":
-        content = json.loads(path.read_text(encoding="utf-8"))
-        documents = {d["id"]: _document(d) for d in content["documents"]}
-        items = tuple(
-            Item(i["model"], i["label"], tuple(_statement(s) for s in i["statements"]))
-            for i in content["items"]
-        )
+        try:
+            content = json.loads(path.read_text(encoding="utf-8"))
+            documents = {d["id"]: _document(d) for d in content["documents"]}
+            items = tuple(
+                Item(i["model"], i["label"], tuple(_statement(s) for s in i["statements"]))
+                for i in content["items"]
+            )
+        except (KeyError, TypeError, ValueError) as error:
+            reason = f"not an index of this version, build it again ({error!r})"
+            raise ValueError(f"{path}: {reason}") from error
         return cls(documents, items)
+
+
+def _names_another_machine(question: str, machine: Machine, models: set[str]) -> bool:
+    """A model or serial number written in the question that is not the selected one."""
+    text = question.lower()
+    selected = machine.model.lower()
+    family = selected.rsplit("-", 1)[0]
+    named = {m.lower() for m in models if re.search(rf"(?<![\w-]){re.escape(m.lower())}(?![\w-])", text)}
+    if "-" in selected:
+        named |= set(re.findall(rf"(?<![\w-]){re.escape(family)}-\w+", text))
+    if named - {selected}:
+        return True
+    serials = re.findall(r"\bserial(?: number| no\.?)?\s*#?\s*(\d+)", text)
+    return any(int(s) != machine.serial for s in serials)
 
 
 def _document(data: dict[str, Any]) -> DocumentInfo:
@@ -88,11 +111,22 @@ def _document(data: dict[str, Any]) -> DocumentInfo:
 
 
 def _statement(data: dict[str, Any]) -> Statement:
-    return Statement(**{**data, "quantity": Quantity(**data["quantity"]), "box": tuple(data["box"])})
+    quantity = data["quantity"]
+    return Statement(
+        **{
+            **data,
+            "quantity": Quantity(**quantity) if quantity else None,
+            "box": tuple(data["box"]),
+            "unread_clauses": tuple(data["unread_clauses"]),
+        }
+    )
 
 
 def build_index(folder: Path, embedder: Embedder | None = None) -> Index:
-    paths = sorted(folder.glob("*.pdf"))
+    found = sorted(p for p in folder.rglob("*") if p.is_file() and p.suffix.lower() == ".pdf")
+    if nested := [p for p in found if p.parent != folder]:
+        raise ValueError(f"{nested[0]}: PDF files in a subfolder are not read, move them to {folder}")
+    paths = found
     if not paths:
         raise ValueError(f"No PDF files in {folder}")
     read = [extract_document(p) for p in paths]

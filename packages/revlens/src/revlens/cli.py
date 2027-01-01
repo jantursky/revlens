@@ -40,6 +40,7 @@ def _finder(arguments: argparse.Namespace) -> ItemFinder:
 def _describe(answer: Answer) -> str:
     value = f" {answer.quantity.value:g} {answer.quantity.unit}" if answer.quantity else ""
     lines = [f"{answer.status}{value}"]
+    lines += [f"  item: {answer.item}"] if answer.item else []
     lines += [f'  source {s.document} page {s.page}: "{s.quote}"' for s in answer.sources]
     lines += [f"  not used {e.statement.document}: {e.reason}" for e in answer.excluded]
     return "\n".join(lines)
@@ -55,7 +56,12 @@ def _index(arguments: argparse.Namespace) -> int:
 def _ask(arguments: argparse.Namespace) -> int:
     machine = Machine(arguments.model, arguments.serial)
     index = Index.load(arguments.index)
-    print(_describe(index.ask(arguments.question, machine, arguments.date, _finder(arguments))))
+    answer = index.ask(arguments.question, machine, arguments.date, _finder(arguments))
+    if arguments.pdfs:
+        from revlens.verify import verify  # noqa: PLC0415 - reads PDFs
+
+        answer = verify(answer, arguments.pdfs)
+    print(_describe(answer))
     return 0
 
 
@@ -106,6 +112,7 @@ def _parser() -> argparse.ArgumentParser:
         command.add_argument("--serial", type=int, required=True)
         if name == "ask":
             command.add_argument("--date", type=date.fromisoformat, default=date.today())
+            command.add_argument("--pdfs", type=Path, help="look up every citation in this folder")
         command.set_defaults(run=run)
 
     change = commands.add_parser("impact", parents=[shared], help="what a new set of documents changes")

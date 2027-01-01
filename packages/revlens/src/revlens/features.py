@@ -54,7 +54,7 @@ def _same(status: Status, quantity: Quantity | None, answer: Answer) -> bool:
 
 
 def timeline(index: Index, question: str, machine: Machine, finder: ItemFinder) -> list[Period]:
-    item = index.item_for(question, machine.model, finder)
+    item = index.item_for(question, machine, finder)
     if item is None:
         return []
     own = [d for d in index.documents.values() if d.model == machine.model]

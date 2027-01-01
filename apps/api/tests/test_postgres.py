@@ -1,6 +1,7 @@
 """Runs against a real PostgreSQL with pgvector. scripts/check.sh starts one."""
 
 import os
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -10,8 +11,9 @@ from fakes import CoverageReranker, words
 
 from revlens.index import Index, build_index
 from revlens.matching import Matcher
+from revlens.model import Machine
 from revlens_api.decisions import Decision
-from revlens_api.postgres import PostgresDecisions, PostgresShortlist
+from revlens_api.postgres import PostgresDecisions, PostgresShortlist, connect
 
 URL = os.environ.get("REVLENS_TEST_DATABASE_URL", "")
 pytestmark = pytest.mark.skipif(not URL, reason="REVLENS_TEST_DATABASE_URL is not set")
@@ -51,6 +53,15 @@ def test_decisions_persist_and_undo_step_by_step() -> None:
     assert store.current() == {}
 
 
+def test_the_first_connections_can_arrive_together() -> None:
+    for _ in range(5):
+        with psycopg.connect(URL) as connection:
+            connection.execute("DROP TABLE IF EXISTS decisions, labels")
+        with ThreadPoolExecutor(4) as pool:
+            for connection in pool.map(connect, [URL] * 4):
+                connection.close()
+
+
 def test_candidates_come_from_pgvector_and_only_from_the_asked_labels() -> None:
     shortlist = PostgresShortlist(URL, HashEmbedder(), limit=1)
     labels = ["filter replacement interval", "cylinder head bolt torque"]
@@ -63,7 +74,7 @@ def test_the_matcher_works_on_the_database_shortlist(index: Index) -> None:
     embedder = HashEmbedder()
     finder = Matcher(embedder, CoverageReranker(), min_score=0.7, shortlist=PostgresShortlist(URL, embedder))
 
-    item = index.item_for("What is the filter replacement interval?", "VH-200", finder)
+    item = index.item_for("What is the filter replacement interval?", Machine("VH-200", 1000), finder)
 
     assert item is not None
     assert "filter" in item.label.lower()

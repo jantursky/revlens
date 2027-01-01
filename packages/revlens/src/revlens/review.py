@@ -85,12 +85,18 @@ def _problems(answer: Answer) -> Iterator[tuple[Kind, tuple[Statement, ...]]]:
         yield Kind.UNDETERMINED, answer.sources
     elif answer.quantity is not None:
         for exclusion in answer.excluded:
-            if exclusion.outdated and not same_quantity(exclusion.statement.quantity, answer.quantity):
+            value = exclusion.statement.quantity
+            if exclusion.outdated and value and not same_quantity(value, answer.quantity):
                 yield Kind.OUTDATED, (exclusion.statement, *answer.sources)
 
 
 def _finding_id(item: Item, kind: Kind, statements: tuple[Statement, ...]) -> str:
-    parts = sorted(f"{s.document}:{s.clause}:{s.quantity.value}:{s.quantity.unit}" for s in statements)
+    parts = sorted(
+        f"{s.document}:{s.clause}:{s.quantity.value}:{s.quantity.unit}"
+        if s.quantity
+        else f"{s.document}:{s.clause}:unread"
+        for s in statements
+    )
     text = "|".join((item.model, item.label, kind, *parts))
     return hashlib.sha256(text.encode()).hexdigest()[:ID_LENGTH]
 

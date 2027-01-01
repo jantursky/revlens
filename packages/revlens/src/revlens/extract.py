@@ -18,11 +18,23 @@ from revlens.units import Quantity
 MAX_PAGES = 200
 HEADING_MIN_SIZE = 12.0
 _UNIT = r"(?:lbf·ft|lbf\.ft|ft·lbf|Nm|N·m|MPa|kPa|bar|psi|operating hours|hours|h)"
-_QUANTITY = re.compile(rf"(?<![\w.-])(\d+(?:\.\d+)?)\s*({_UNIT})(?![\w·])")
-_CLAUSE = re.compile(r"^(\d+(?:\.\d+)?)\s+(.+)$")
+_NUMBER = r"(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?"
+_QUANTITY = re.compile(rf"(?<![\w.,/±-])({_NUMBER})\s*({_UNIT})(?![\w·])")
+_ANY_NUMBER_WITH_UNIT = re.compile(rf"\d\s*(?:{_UNIT})(?![\w·])")
+# Text before a number that makes it the tail of a range, tolerance, fraction or spaced number.
+_NUMBER_GOES_ON = re.compile(r"\d\s*(?:to|±|\+/-|[-\u2013\u2014/,])?\s*$")
+_CLAUSE = re.compile(r"^(\d+(?:\.\d+)*)\s+(.+)$")
 _SENTENCE_END = re.compile(r"(?<=\.)\s+(?=[A-Z])")
-_REPLACES = re.compile(r"(?:supersedes|replaces) clause (\d+(?:\.\d+)?) of \S+")
-_REFERS = re.compile(r"\b(?:clause|section|paragraph) (\d+(?:\.\d+)?)\b", re.IGNORECASE)
+_REPLACES = re.compile(
+    r"\b(?:supersedes|replaces) clause (\d+(?:\.\d+)*) of ([\w-]+(?:\.[\w-]+)*)"
+    r"(,? all revisions| in every revision)?",
+    re.IGNORECASE,
+)
+_REFERS = re.compile(
+    r"\b(?:clauses?|sections?|paragraphs?) (\d+(?:\.\d+)*(?:(?:\s*,|\s+and|\s+or)\s*\d+(?:\.\d+)*)*)",
+    re.IGNORECASE,
+)
+_NEGATION = re.compile(r"\b(?:not|nothing|never|neither|no)\b", re.IGNORECASE)
 _DOCUMENT = re.compile(r"^Document (\S+), revision (\S+)$", re.MULTILINE)
 _DATES = re.compile(r"^Issued (\S+)\. Effective from: (\d{4}-\d{2}-\d{2}|not stated)$", re.MULTILINE)
 _APPLIES = re.compile(r"^Applies to model (\S+), (.+)$", re.MULTILINE)
@@ -52,7 +64,7 @@ class _Line:
 @dataclass(frozen=True)
 class _Row:
     label: str
-    value: str
+    values: tuple[str, ...]
     page: int
     box: Box
 
@@ -66,33 +78,89 @@ class _Section:
 
 
 def find_quantities(text: str) -> list[tuple[Quantity, tuple[int, int]]]:
-    return [
-        (Quantity(float(m[1]) if "." in m[1] else int(m[1]), m[2]), m.span())
-        for m in _QUANTITY.finditer(text)
-    ]
+    """Plain numbers with a known unit. A part of a longer numeric expression is not one."""
+    found = []
+    for match in _QUANTITY.finditer(text):
+        if _NUMBER_GOES_ON.search(text[: match.start()]):
+            continue
+        number = match[1].replace(",", "")
+        value = float(number) if "." in number else int(number)
+        found.append((Quantity(value, match[2]), match.span()))
+    return found
+
+
+def _has_unread_number(text: str) -> bool:
+    ends = {end for _, (_, end) in find_quantities(text)}
+    return any(m.end() not in ends for m in _ANY_NUMBER_WITH_UNIT.finditer(text))
 
 
 def extract_document(path: Path) -> Document:
     header, sections = _read(path)
     info = _info(path, header)
-    body = " ".join(line.text for section in sections for line in section.lines)
-    replaces, unread = _relation(info, body)
-    statements = [
-        replace(statement, replaces_clause=replaces, unread_clause=unread)
-        for section in sections
-        for statement in _statements(info.id, section)
-    ]
+    if not sections:
+        raise ValueError(f"{path.name}: no numbered clause headings")
+    whole = _relation(" ".join(line.text for section in sections for line in section.lines))
+    statements: list[Statement] = []
+    for section in sections:
+        found = _statements(info.id, section)
+        if not info.is_manual:
+            own = _relation(" ".join(line.text for line in section.lines))
+            found = _related(info.id, section, found, own if own.refers else whole)
+        statements += found
     return Document(info, tuple(statements))
 
 
-def _relation(info: DocumentInfo, body: str) -> tuple[str, str]:
-    """The clause a bulletin supersedes, or else the clause it mentions without saying how."""
-    if info.is_manual:
-        return "", ""
-    if replaced := _REPLACES.search(body):
-        return replaced[1], ""
-    referred = _REFERS.search(body)
-    return "", referred[1] if referred else ""
+@dataclass(frozen=True)
+class _Relation:
+    """How a part of a bulletin relates to the manual."""
+
+    clause: str = ""
+    document: str = ""
+    all_revisions: bool = False
+    unread: tuple[str, ...] = ()
+
+    @property
+    def refers(self) -> bool:
+        return bool(self.clause or self.unread)
+
+
+def _relation(body: str) -> _Relation:
+    """The one clause a text supersedes, or else the clauses it mentions without saying how."""
+    mentioned = dict.fromkeys(
+        number for match in _REFERS.finditer(body) for number in re.findall(r"\d+(?:\.\d+)*", match[1])
+    )
+    stated = [
+        match
+        for sentence in _SENTENCE_END.split(body)
+        if not _NEGATION.search(sentence)
+        for match in _REPLACES.finditer(sentence)
+    ]
+    if len(mentioned) == 1 and stated:
+        return _Relation(stated[0][1], stated[0][2], bool(stated[0][3]))
+    return _Relation(unread=tuple(mentioned))
+
+
+def _related(
+    document: str, section: "_Section", found: list[Statement], relation: _Relation
+) -> list[Statement]:
+    # A bulletin that names a clause and states no value we can read still says something about it.
+    if not found and relation.refers and section.lines:
+        text = " ".join(line.text for line in section.lines)
+        first = section.lines[0]
+        box = _union(section.lines)
+        found = [Statement(document, section.clause, section.title, None, first.page, box, text)]
+        if relation.clause:
+            relation = _Relation(unread=(relation.clause,))
+    return [
+        replace(
+            statement,
+            replaces_clause=relation.clause,
+            replaces_document=relation.document,
+            replaces_all_revisions=relation.all_revisions,
+            unread_clauses=relation.unread,
+        )
+        for statement in found
+    ]
 
 
 def _read(path: Path) -> tuple[str, list[_Section]]:
@@ -122,7 +190,8 @@ def _page_items(page: Any, number: int) -> list[_Line | _Row]:
     for table in tables:
         # Header rows state no quantity. A table continued on the next page has none at all.
         for row, cells in zip(table.rows, table.extract(), strict=True):
-            items.append(_Row(cells[0] or "", cells[1] or "", number, tuple(row.bbox)))
+            values = tuple(cell or "" for cell in cells[1:])
+            items.append(_Row(cells[0] or "", values, number, tuple(row.bbox)))
     for line in page.extract_text_lines():
         box = (line["x0"], line["top"], line["x1"], line["bottom"])
         if not any(t.bbox[1] <= line["top"] < t.bbox[3] for t in tables):
@@ -135,8 +204,12 @@ def _info(path: Path, header: str) -> DocumentInfo:
     document, dates, applies = (p.search(header) for p in (_DOCUMENT, _DATES, _APPLIES))
     if not (document and dates and applies):
         raise ValueError(f"{path.name}: no readable header (document, dates and applicability)")
+    superseded, unknown = _other_lines(header[document.end() :])
     serial_from, serial_to, note = _serials(applies[2].strip())
-    supersedes = _SUPERSEDES.search(header)
+    if unknown:
+        # A line we do not understand may limit where the document applies.
+        serial_from, serial_to, note = None, None, " ".join([applies[2], *unknown])
+    title = header[: document.start()].lower()
     return DocumentInfo(
         id=document[1],
         revision=document[2],
@@ -146,9 +219,23 @@ def _info(path: Path, header: str) -> DocumentInfo:
         serial_from=serial_from,
         serial_to=serial_to,
         serial_note=note,
-        supersedes=tuple(s.strip() for s in supersedes[1].split(",")) if supersedes else (),
-        is_manual="manual" in header.split("Document ", maxsplit=1)[0].lower(),
+        supersedes=superseded,
+        is_manual="manual" in title and "bulletin" not in title,
     )
+
+
+def _other_lines(rest: str) -> tuple[tuple[str, ...], list[str]]:
+    """The superseded documents, and the header lines that none of the patterns explain."""
+    superseded = ""
+    unknown: list[str] = []
+    for line in filter(None, rest.split("\n")):
+        if match := _SUPERSEDES.match(line):
+            superseded = match[1]
+        elif superseded.endswith(","):
+            superseded = f"{superseded} {line}"
+        elif not (_DATES.match(line) or _APPLIES.match(line)):
+            unknown.append(line)
+    return tuple(s.strip() for s in superseded.split(",") if s.strip()), unknown
 
 
 def _serials(wording: str) -> tuple[int | None, int | None, str]:
@@ -161,29 +248,35 @@ def _serials(wording: str) -> tuple[int | None, int | None, str]:
 
 def _statements(document: str, section: _Section) -> list[Statement]:
     found: list[Statement] = []
+
+    def add(subject: str, quantity: Quantity | None, page: int, box: Box, quote: str) -> None:
+        found.append(Statement(document, section.clause, subject, quantity, page, box, quote))
+
     for row in section.rows:
-        for quantity, _ in find_quantities(row.value):
-            subject = f"{section.title} {row.label}"
-            quote = f"{row.label} {row.value}"
-            found.append(Statement(document, section.clause, subject, quantity, row.page, row.box, quote))
-    sentences = [(s, lines, find_quantities(s)) for s, lines in _sentences(section.lines)]
-    valued = [(s, lines, q) for s, lines, q in sentences if q]
-    for sentence, lines, quantities in valued:
+        subject = f"{section.title} {row.label}"
+        quote = " ".join(filter(None, (row.label, *row.values)))
+        stated = [q for value in row.values for q, _ in find_quantities(value)]
+        unread = any(_has_unread_number(value) for value in row.values)
+        # With several value columns, which one applies depends on headers that are not read.
+        if unread or (len(row.values) > 1 and len(stated) > 1):
+            add(subject, None, row.page, row.box, quote)
+        else:
+            for quantity in stated:
+                add(subject, quantity, row.page, row.box, quote)
+    sentences = [
+        (s, lines, find_quantities(s), _has_unread_number(s)) for s, lines in _sentences(section.lines)
+    ]
+    valued = [entry for entry in sentences if entry[2] or entry[3]]
+    for sentence, lines, quantities, unread in valued:
+        alone = len(valued) == 1 and len(quantities) <= 1 and not section.rows
+        if unread:
+            subject = section.title if alone else sentence.rstrip(" .")
+            add(subject, None, lines[0].page, _union(lines), sentence)
+            continue
         for quantity, (start, end) in quantities:
             # A clause with a single value is best named by its heading.
-            alone = len(valued) == 1 and len(quantities) == 1 and not section.rows
             subject = section.title if alone else _without(sentence, start, end)
-            found.append(
-                Statement(
-                    document,
-                    section.clause,
-                    subject,
-                    quantity,
-                    lines[0].page,
-                    _union(lines),
-                    sentence,
-                )
-            )
+            add(subject, quantity, lines[0].page, _union(lines), sentence)
     return found
 
 

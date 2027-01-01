@@ -30,6 +30,7 @@ def resolve(
 ) -> Resolution:
     in_force = _superseded_by(documents.values(), machine, on)
     certain: list[Statement] = []
+    unread: list[Statement] = []
     unclear: list[Statement] = []
     excluded: list[Exclusion] = []
     for statement in statements:
@@ -41,30 +42,56 @@ def resolve(
             excluded.append(Exclusion(statement, unknown))
         elif newer := in_force.get(document.id):
             excluded.append(Exclusion(statement, f"superseded by {newer}", outdated=True))
-        elif statement.unread_clause:
-            unclear.append(statement)
-            reason = f"cannot tell how it relates to clause {statement.unread_clause}"
+        elif statement.unread_clauses:
+            unread.append(statement)
+            reason = f"cannot tell how it relates to clause {', '.join(statement.unread_clauses)}"
             excluded.append(Exclusion(statement, reason))
         else:
             certain.append(statement)
 
     certain, replaced = _apply_replacements(documents, certain)
     excluded += replaced
-    return _decide(certain, unclear, tuple(excluded))
+    resolution = _decide(certain, unclear, unread, tuple(excluded))
+    if _may_be_dropped(documents, statements, certain, machine, on):
+        return Resolution(Status.UNDETERMINED, None, resolution.sources, resolution.excluded)
+    return resolution
 
 
 def _decide(
-    certain: list[Statement], unclear: list[Statement], excluded: tuple[Exclusion, ...]
+    certain: list[Statement],
+    unclear: list[Statement],
+    unread: list[Statement],
+    excluded: tuple[Exclusion, ...],
 ) -> Resolution:
+    # A document that may not apply matters only if it says something else. A statement whose meaning
+    # was not read matters whatever value it quotes.
     differing = [u for u in unclear if not any(same_quantity(u.quantity, c.quantity) for c in certain)]
-    if differing:
-        return Resolution(Status.UNDETERMINED, None, (*certain, *differing), excluded)
+    blocking = [*differing, *unread]
+    if blocking or any(s.quantity is None for s in certain):
+        return Resolution(Status.UNDETERMINED, None, (*certain, *blocking), excluded)
     if not certain:
         return Resolution(Status.NOT_FOUND, excluded=excluded)
     first = certain[0].quantity
     if all(same_quantity(first, s.quantity) for s in certain):
         return Resolution(Status.ANSWERED, first, tuple(certain), excluded)
     return Resolution(Status.CONFLICT, None, tuple(certain), excluded)
+
+
+def _may_be_dropped(
+    documents: Mapping[str, DocumentInfo],
+    statements: Sequence[Statement],
+    certain: Sequence[Statement],
+    machine: Machine,
+    on: date,
+) -> bool:
+    """A successor that may apply and says nothing about the item may have removed it."""
+    speaking = {s.document for s in statements}
+    relied_on = {s.document for s in certain}
+    return any(
+        relied_on & set(d.supersedes)
+        for d in documents.values()
+        if d.id not in speaking and not _out_of_force(d, machine, on) and _unknown(d)
+    )
 
 
 def _out_of_force(document: DocumentInfo, machine: Machine, on: date) -> str:
@@ -100,10 +127,21 @@ def _superseded_by(documents: Iterable[DocumentInfo], machine: Machine, on: date
 def _apply_replacements(
     documents: Mapping[str, DocumentInfo], statements: list[Statement]
 ) -> tuple[list[Statement], list[Exclusion]]:
-    """A statement that says it supersedes the manual clause removes the manual's values."""
-    replacing = next((s for s in statements if s.replaces_clause), None)
-    if replacing is None:
-        return statements, []
-    kept = [s for s in statements if not documents[s.document].is_manual]
-    reason = f"replaced by {replacing.document}"
-    return kept, [Exclusion(s, reason, outdated=True) for s in statements if documents[s.document].is_manual]
+    """A statement that says it supersedes a manual clause removes that manual's values."""
+    replacing = [s for s in statements if s.replaces_clause]
+    kept: list[Statement] = []
+    removed: list[Exclusion] = []
+    for statement in statements:
+        manual = documents[statement.document]
+        by = next((r for r in replacing if manual.is_manual and _names(r, manual)), None)
+        if by is None:
+            kept.append(statement)
+        else:
+            removed.append(Exclusion(statement, f"replaced by {by.document}", outdated=True))
+    return kept, removed
+
+
+def _names(bulletin: Statement, manual: DocumentInfo) -> bool:
+    """A named revision is only that one. "All revisions" is the whole family, later ones included."""
+    target = bulletin.replaces_document
+    return manual.id == target or (bulletin.replaces_all_revisions and manual.id.startswith(f"{target}-"))

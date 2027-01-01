@@ -41,11 +41,15 @@ class Statement:
     document: str
     clause: str
     subject: str
-    quantity: Quantity
+    quantity: Quantity | None
+    """None when the document says something about the item that could not be read as one value."""
     page: int
     box: Box
     quote: str
     replaces_clause: str = ""
     """Manual clause this document says it supersedes, if any."""
-    unread_clause: str = ""
-    """Clause a bulletin refers to in wording that was not understood, if any."""
+    replaces_document: str = ""
+    """The manual named as superseded."""
+    replaces_all_revisions: bool = False
+    unread_clauses: tuple[str, ...] = ()
+    """Clauses a bulletin refers to in wording that was not understood, if any."""

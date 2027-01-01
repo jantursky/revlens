@@ -19,6 +19,8 @@ _SCHEMA = (
 def connect(url: str) -> psycopg.Connection:
     """A connection with the schema in place. Closing its context commits."""
     connection = psycopg.connect(url)
+    # Concurrent "IF NOT EXISTS" can still collide, so one connection creates at a time.
+    connection.execute("SELECT pg_advisory_xact_lock(hashtext('revlens_schema'))")
     for statement in _SCHEMA:
         connection.execute(statement)
     # Without this the new tables stay locked until the caller's transaction ends.
